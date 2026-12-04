@@ -1,0 +1,21 @@
+﻿VEA 전담 전달용 GPU 실행 조정 계약 (2026-12-04 KST)
+
+EWELD와 VEA는 저장소·tools·환경·.local을 각각 관리합니다.
+동일 PC GPU 학습은 합산 1개씩 순차 실행합니다.
+
+EWELD 쪽 협력식 잠금:
+Windows named mutex: Global\JEET_GPU0_SINGLE_WORKER_V1
+GPU 사용 전에 timeout 0으로 획득, 작업 종료/오류 때 release+close.
+다른 프로세스가 점유 중이면 GPU worker를 시작하지 않습니다.
+비정상 종료로 abandoned mutex이면 새 소유자가 취득 여부를 기록합니다.
+EWELD의 현재 적용 범위는 Preflight CUDA 연산과 8모델 생성 점검입니다.
+향후 실제 학습/예측 runner에도 동일 수명주기를 적용해야 합니다.
+
+VEA 쪽도 자체 저장소에서 같은 OS mutex를 취득하도록 구현/검증하면 두 저장소가 직접 쓰기 파일을 공유하지 않고 협력할 수 있습니다.
+이 전달문은 VEA 수정 완료 또는 자동 배타 실행 검증을 뜻하지 않습니다.
+VEA 참여가 확인되기 전에는 사용자가 두 프로젝트 GPU 작업을 순서대로 실행해야 합니다.
+NVIDIA 프로세스 목록은 보조 관측이며 다른 세션/권한의 모든 작업을 배제했다는 증거가 아닙니다.
+
+각 프로젝트의 작업 잠금은 각자 .local/WORK.lock을 사용합니다.
+코드/환경/데이터/결과의 PC 인계는 각자 Git HEAD와 해시로 확인합니다.
+VEA HEAD와 EWELD HEAD 사이에 일치 조건을 만들지 않습니다.

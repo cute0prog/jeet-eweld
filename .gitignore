@@ -1,0 +1,32 @@
+# BEGIN JEET PORTABLE DATA EXCLUSIONS
+# Track EWELD code/configuration only; data and machine state stay local.
+/.local/
+/inputs/
+**/inputs/
+**/cache/
+**/results/
+**/runs/
+**/checkpoints/
+**/prediction_banks/
+**/hourly_pretest/
+**/hourly_test2021/
+**/.venv*/
+**/venv/
+**/envs/
+**/node_modules/
+**/__pycache__/
+**/.pytest_cache/
+**/*.py[cod]
+**/*.ckpt
+**/*.pt
+**/*.pth
+**/*.npz
+**/*.npy
+**/*.parquet
+**/*.zip
+**/local.json
+**/.env
+**/.env.*
+**/*.pem
+**/*.key
+# END JEET PORTABLE DATA EXCLUSIONS

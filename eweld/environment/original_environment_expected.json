@@ -1,0 +1,24 @@
+﻿{
+    "project_root":  "C:\\Users\\user\\source\\jeet_final",
+    "data_root":  "C:\\Users\\user\\greendata_jeet",
+    "base_python":  "C:\\Users\\user\\source\\green_nf\\.venv_run55a_nf319_py310\\Scripts\\python.exe",
+    "venv_python":  "C:\\Users\\user\\source\\jeet_final\\.venv\\Scripts\\python.exe",
+    "python_major_minor":  "3.10",
+    "torch":  "2.5.1+cu121",
+    "torch_cuda":  "12.1",
+    "pytorch_lightning":  "2.5.6",
+    "neuralforecast":  "3.1.9",
+    "numpy":  "1.26.4",
+    "pandas":  "2.2.3",
+    "pyarrow":  "18.1.0",
+    "scikit_learn":  "1.7.2",
+    "weather_inputs_required":  false,
+    "raw_files":  [
+                      "company_2023.xlsx",
+                      "company_2024.xlsx",
+                      "company_2025.xlsx",
+                      "power_2023.csv",
+                      "power_2024.csv",
+                      "power_2025.csv"
+                  ]
+}

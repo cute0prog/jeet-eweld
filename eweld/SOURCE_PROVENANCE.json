@@ -1,0 +1,97 @@
+{
+  "schema": "JEET_EWELD_SOURCE_PROVENANCE_V2",
+  "original_archive_sha256": "187a92e21b4d0b7a0fc7aa6a868a5d160f5eee20bba41a57c3e5aa418821fbfe",
+  "recovered_eweld_source_archive_sha256": "7cd0df0622c5c5e31a55ae8cbf93653e97068f77bbccd16fac05393ad58adb3c",
+  "vendor_files_unmodified": true,
+  "b5_runner_included_for_execution": false,
+  "source_reference_usage": "Original KEPCO stage files only constructor helpers; no original stage main is invoked.",
+  "files": [
+    {
+      "path": "code/vendor/eweld_b2/__init__.py",
+      "bytes": 22,
+      "sha256": "5f15e1bbcf909ee0fd840f00874597e6b829b7f0f0390980c1c2be16da678324"
+    },
+    {
+      "path": "code/vendor/eweld_b2/partitions.py",
+      "bytes": 18722,
+      "sha256": "9cb8061606804c326fa9219b388c54a093a7a1dbfd87bd1b9c4c25e96c19966a"
+    },
+    {
+      "path": "code/vendor/eweld_b2/preparation.py",
+      "bytes": 40457,
+      "sha256": "709723c878a197cb8a5757a119836185b30e904ea574da2cff3a7017bc9a661a"
+    },
+    {
+      "path": "code/vendor/jeet_original/config/stage07_adaptive_global.json",
+      "bytes": 4931,
+      "sha256": "edc8ec4008a89b41f7423ede8f563d84a3b815102c313054657290427afdbc86"
+    },
+    {
+      "path": "code/vendor/jeet_original/config/stage08_adaptation_shrinkage.json",
+      "bytes": 18283,
+      "sha256": "e185c1e7bf8a2320decc8a209794d10ab5d55e4482a66bd2a986b54a23687353"
+    },
+    {
+      "path": "code/vendor/jeet_original/src/jeet_final/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "code/vendor/jeet_original/src/jeet_final/stage07_adaptive_global.py",
+      "bytes": 58768,
+      "sha256": "af3669c9fc5c708d0dd584da3f3ef13ea117b5abeea7f1addd71892857de8410"
+    },
+    {
+      "path": "code/vendor/jeet_original/src/jeet_final/stage08_adaptation_shrinkage.py",
+      "bytes": 40016,
+      "sha256": "0b01be4c7db58511cbde739c893f12adfb9d3ddceecf699aedf3b0948601114d"
+    },
+    {
+      "path": "code/vendor/jeet_original/stages/stage_08_training_worker.py",
+      "bytes": 56540,
+      "sha256": "a194e86c1663e3bb2dc9234006df78f25fe7e3ddfb08b3f27a7cbdb7b20d9f21"
+    },
+    {
+      "path": "environment/environment_comparison.json",
+      "bytes": 2671,
+      "sha256": "0f646c8a4d42e68083a4341317de239323d5c82b45496633715e4ee811a8fec9"
+    },
+    {
+      "path": "environment/original_environment_expected.json",
+      "bytes": 924,
+      "sha256": "ce97de3a15233de11ebcf2e4e9df4b1b03b9917f1c7d5a4997f77106b4f54507"
+    },
+    {
+      "path": "environment/original_requirements-reproduced.txt",
+      "bytes": 295,
+      "sha256": "9c10218428b414c9dc5f0238833e9ac4f3cbd4e0723fec33f532cc18cf704ece"
+    },
+    {
+      "path": "environment/original_successful_environment_versions.txt",
+      "bytes": 288,
+      "sha256": "41fc408d59189e461c84c14afcdbefce6f55405443dfc654ece73c89c608b7f8"
+    },
+    {
+      "path": "environment/personal_pc_declared_freeze.txt",
+      "bytes": 1613,
+      "sha256": "714ebeb17637ca594736fee339c5e6d17ba9557fe62e11b1e0cbd90f7f41b834"
+    },
+    {
+      "path": "environment/requirements-core.txt",
+      "bytes": 203,
+      "sha256": "2e79a0933ad62bf3859151762c53ae96384403daa6adccd5cb2f8f67b8c2aff9"
+    },
+    {
+      "path": "docs/directives/JEET_R1_SEPARATE_REPOSITORY_AND_WORKSPACE_PLAN_V2_20261204.txt",
+      "bytes": 15917,
+      "sha256": "1e69659137821ef46e254cc3c7679b158673a6209055191928f725070c278ab1"
+    },
+    {
+      "path": "docs/directives/PROMPT_TO_EWELD_SEPARATE_WORKSPACE_V2_20261204.txt",
+      "bytes": 2976,
+      "sha256": "2851a096cc16cc8050b1a001a892a1d3c398a9609831160aad60af1df796f7d0"
+    }
+  ],
+  "dataset": "EWELD",
+  "v1_vendor_bytes_preserved": true
+}

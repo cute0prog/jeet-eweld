@@ -1,0 +1,3 @@
+# Preserve the exact bytes of audited source snapshots on every computer.
+# This rule applies only within eweld/; it does not change VEA or global Git settings.
+* -text

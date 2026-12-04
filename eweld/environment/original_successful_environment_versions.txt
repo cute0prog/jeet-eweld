@@ -1,0 +1,9 @@
+﻿python= 3.10.10 (tags/v3.10.10:aad5f6a, Feb  7 2023, 17:20:36) [MSC v.1929 64 bit (AMD64)]
+torch 2.5.1+cu121
+neuralforecast 3.1.9
+pytorch_lightning 2.5.6
+lightning ERROR ModuleNotFoundError("No module named 'lightning'")
+numpy 1.26.4
+pandas 2.2.3
+pyarrow 18.1.0
+sklearn 1.7.2

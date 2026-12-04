@@ -1,0 +1,210 @@
+﻿# JEET VEA·EWELD 별도 저장소·작업공간 적용안 V2
+
+작성일: 2026-12-04 (Asia/Seoul)
+목적: 두 전담의 독립적인 소스 수정, 환경 관리, 실험과 PC 이관을 단순하게 만들기 위한 구성 검토와 적용 절차.
+상태: 분리 운영 권고안과 인수인계 기준. 사용자 PC의 파일 이동·GitHub 생성·이름 변경·코드 변경을 실행한 결과가 아니다.
+
+## 1. 검토 결론
+
+현재 사용 목적에는 VEA와 EWELD를 각각 별도 로컬 작업공간과 별도 GitHub 저장소로 관리하는 편을 권장한다.
+
+근거는 다음과 같다.
+
+- 두 전담이 각자의 소스와 관리 스크립트를 수정한다.
+- 환경·원본·캐시·결과와 장시간 실험을 프로젝트별로 이어가려 한다.
+- 현재 V1 관리 도구는 VEA 전용이며 공유 저장소에서 EWELD까지 처리하려면 프로젝트 선택·Git 등록·환경·인계를 함께 확장해야 한다.
+- 공유 저장소에서는 한 프로젝트의 commit도 다른 프로젝트의 인계 시 HEAD 일치 조건에 영향을 준다.
+- 현재 VEA Git 등록은 초기 관리 파일 단계이므로, 큰 실험 결과와 의존 관계가 더 쌓이기 전에 분리하는 것이 관리하기 쉽다.
+
+저장소 분리는 코드와 버전 기록의 범위를 나눈다. 패키지 충돌을 줄이려면 가상환경도 분리해야 하며, 같은 PC의 GPU·메모리는 여전히 공유한다.
+동일 PC에서는 VEA와 EWELD 합산 GPU 학습 1개라는 운영 기준을 유지한다.
+
+## 2. 권장 최종 구성 — 기존 VEA 이력 재사용
+
+| 항목 | VEA | EWELD |
+|---|---|---|
+| 로컬 저장소 최상위 | D:\jeet_vea | D:\jeet_eweld |
+| GitHub 저장소 | 기존 https://github.com/cute0prog/jeet.git 를 VEA 전용으로 사용 | 새 저장소 jeet-eweld 생성 |
+| 예상 원격 URL | 기존 URL 그대로 | https://github.com/cute0prog/jeet-eweld.git (생성 후 확인) |
+| 내부 프로젝트 폴더 | D:\jeet_vea\vea | D:\jeet_eweld\eweld |
+| 관리 스크립트 | D:\jeet_vea\tools | D:\jeet_eweld\tools |
+| Git 기록 | D:\jeet_vea\.git | D:\jeet_eweld\.git |
+| PC별 설정·로그 | D:\jeet_vea\.local | D:\jeet_eweld\.local |
+| 담당 | VEA 전담이 해당 저장소 전체 관리 | EWELD 전담이 해당 저장소 전체 관리 |
+
+새로 생성해야 하는 GitHub 저장소는 EWELD용 하나면 충분하다. 기존 jeet 저장소를 삭제하거나 새 VEA 저장소에 이력을 다시 만들 필요가 없다.
+현재 확인된 VEA commit 4bca904cf17c1de9751d89ac1471c328cc540b35 및 환경 기준 파일을 그대로 보존한다. 이후 commit을 이 값으로 강제 되돌리지 않는다.
+GitHub 저장소 이름이 jeet여도 다른 EWELD 저장소와 독립적으로 관리할 수 있다. 이름은 분리 여부를 결정하는 조건이 아니다.
+
+### 내부 vea/eweld 폴더를 한 단계 유지하는 이유
+
+VEA의 현재 도구는 저장소 최상위 아래의 tools와 vea를 기준으로 동작한다.
+따라서 D:\jeet_vea\tools와 D:\jeet_vea\vea를 유지하면 외부 작업공간 이름만 바꾸면서 기존 경로 계약을 보존할 수 있다.
+이번 분리 과정에서 내부 vea를 없애고 code/inputs/results를 저장소 바로 아래로 올리면 관리 도구의 경로를 다시 수정해야 한다. 주말 준비에서는 이 추가 변경을 하지 않는 구성을 권장한다.
+EWELD도 같은 형태로 tools와 eweld를 둔다. 두 저장소 사이에 공통 쓰기 가능한 tools 폴더나 가상환경을 두지 않는다.
+
+## 3. 이름까지 jeet-vea로 맞추고 싶은 경우
+
+이는 선택 사항이며 기본 권고안에는 포함하지 않는다.
+
+기존 GitHub의 jeet를 jeet-vea로 이름 변경하면 기존 저장소의 이력을 유지하며 이름을 명확히 할 수 있다.
+GitHub 공식 문서는 저장소 이름 변경 후 기존 Git URL의 요청이 전달되지만, 로컬 원격 URL도 새 주소로 갱신하도록 권장한다.[W1]
+
+다만 현재 V1에는 원격을 검사하는 별도 설정이 있으므로 다음을 함께 맞춰야 한다.
+
+1. Git의 origin URL.
+2. 저장소 로컬 설정 jeet.expectedRemote.
+3. tools/JEET.ps1의 기본 Remote.
+4. tools/jeet_git.py의 DEFAULT_REMOTE와 관련 안내서.
+
+이름만 바꾸고 기존 GitSetup을 반복하거나 origin만 바꾸면 원격 불일치 검사에 걸릴 수 있다.
+그래서 현재 권고안은 기존 jeet 이름을 유지하여 정상 연결을 최대한 재사용하는 것이다.
+두 저장소를 새로 생성하거나 기존 저장소를 삭제하는 방법은 필요하지 않다.
+
+## 4. Python과 프로젝트 내부 구조
+
+| 용도 | VEA | EWELD |
+|---|---|---|
+| 과학 소스 | vea/code | eweld/code |
+| 실행 진입점 | vea/scripts | eweld/scripts |
+| 설정 | vea/configs | eweld/configs |
+| 환경 기준 | vea/environment | eweld/environment |
+| 운영 문서 | vea/docs/operations | eweld/docs/operations |
+| 지시서·참고 묶음 | vea/docs/directives | eweld/docs/directives |
+| 원본·캐시·결과 | vea/inputs, vea/cache, vea/results | eweld/inputs, eweld/cache, eweld/results |
+| 새 위치에서 만들 가상환경 | vea/.venv_paper310 | eweld/.venv_paper310 |
+
+각 표의 상대 경로는 해당 프로젝트의 별도 저장소 최상위 기준이다.
+소스·설정·환경 기준·정리된 운영 문서는 각 GitHub 저장소로 관리하고, 원본·캐시·checkpoint·예측·결과·가상환경은 Git에 올리지 않는 원칙을 유지한다.
+
+이전 사용자 로그에서 확인한 개인 PC VEA 기준:
+
+- Python 3.10.10, 64bit.
+- PyTorch 2.5.1+cu121, CUDA runtime 12.1, CUDA available=True.
+- NVIDIA GeForce GTX 1080.
+- NeuralForecast 3.1.9, PyTorch Lightning 2.5.6.
+
+최신 사용자 로그로 VEA의 environment_contract.json, requirements.lock.txt, requirements.torch.txt가 Git에 등록된 것이 확인됐다.
+EWELD의 실제 패키지 버전과 Python 경로는 EWELD 전담에서 별도로 확인하고 자신의 environment에 기록한다.
+동일한 기본 Python 설치는 활용할 수 있지만, 패키지를 설치하는 가상환경은 두 프로젝트별로 나눈다.
+
+현재 유효한 C: VEA 환경은 새 D: 작업공간에서도 계속 사용할 수 있다. 이 환경은 VEA용으로 사용하고 EWELD 패키지 설치 대상으로 쓰지 않는다.
+가상환경을 다른 위치 또는 다른 PC로 통째로 옮기지 않고, 저장한 버전 기준으로 재생성한다.[W2]
+현재 선택 Python이 옛 D:\jeet 내부에 있다면 새 위치에 환경을 다시 만들어 옛 작업공간에 대한 실행 의존성을 해소한다.
+옛 .local의 machine 설정·환경 생성 상태를 새 위치에 무조건 복사하지 않는다. 내부에 절대 경로가 있을 수 있으므로 새 위치에서 확인·연결한다.
+
+## 5. 기존 자료를 보존하는 이전 순서
+
+### 5.1 공통 원칙
+
+- 기존 D:\jeet는 새 위치 검증이 끝날 때까지 그대로 보존한다.
+- 실제 작업은 검증 후 각 새 위치 하나로 통일한다. 옛 작업폴더와 새 작업폴더를 동시에 수정하지 않는다.
+- 진행 중인 학습·파일 기록을 마친 뒤 이관한다.
+- 이미 있는 대상 폴더에 내용을 강제로 덮거나 git clone하지 않는다. Git clone의 기존 대상 폴더는 비어 있어야 한다.[W3]
+- 이동하려고 .git을 삭제하거나 git init을 다시 하지 않는다.
+
+### 5.2 VEA — 기존 인계 도구와 Git 이력 활용
+
+1. 기존 D:\jeet의 현재 HEAD, 변경 상태, 실제 Python.exe 경로를 기록한다.
+2. 전달할 VEA 코드 변경이 있으면 검토 후 Save/Push한다. 변경이 없다면 같은 Save를 반복할 필요가 없다.
+3. 기존 VEA Export를 이용해 작업공간 밖(예: D:\JEET_TRANSFER\VEA)에 -IncludeInputs 인계 폴더를 만든다.
+4. 기존 https://github.com/cute0prog/jeet.git 를 없거나 비어 있는 D:\jeet_vea에 clone한다. 이렇게 하면 기존 Git 이력과 등록된 환경 기준이 유지된다.
+5. 새 clone에서 GitSetup을 수행해 그 PC의 저장소 설정을 기록한다. 사용자명·이메일 같은 저장소 로컬 설정은 clone으로 자동 복사되지 않으므로 다음 commit 전에 설정한다.
+6. 현재 실제 Python을 새 위치에서 선택한다. 유효한 C: 환경은 그대로 사용하고, 옛 D: 내부 환경이면 새 위치에서 재생성한다.
+7. 새 위치에서 인계 폴더 Verify/Import를 수행한다. receiving HEAD가 인계 manifest의 HEAD와 같은지 확인한다.
+8. 새 위치의 EnvCheck, 입력 크기·해시, Git 상태를 확인한다. 새 위치에 바인딩된 Python 경로를 기록한다.
+9. 이후 VEA 작업은 D:\jeet_vea에서만 진행한다. 옛 D:\jeet는 이전 원본으로 보존하고 활성 작업폴더로 사용하지 않는다.
+
+인계 도구는 VEA 범위만 취급하므로 기존 D:\jeet\eweld 자료가 새 VEA 작업공간으로 자동 유입되지 않는다.
+다만 V1의 -IncludeInputs는 VEA inputs 전체를 포함한다. 현재 part_001.csv~part_010.csv와 분할 ZIP도 복사되므로 원본만 전달하는 기능으로 오해하지 않는다.
+인계 성공은 파일 복사·검증 성공이며, 학습 완료나 checkpoint 재개 성공을 뜻하지 않는다.
+
+### 5.3 EWELD — 새 저장소와 전용 도구
+
+1. GitHub에서 cute0prog 계정의 새 저장소 jeet-eweld를 만든다. 생성 결과의 URL을 확인한다.
+2. 기존 로컬 소스를 나중에 등록할 예정이므로 초기 README/.gitignore/license 자동 추가 옵션은 선택하지 않는 구성이 간단하다.[W4]
+3. 없거나 비어 있는 D:\jeet_eweld를 새 저장소의 최상위로 구성한다.
+4. 기존 D:\jeet\eweld 또는 이전 C: 경로의 실제 소스·입력·결과를 EWELD 전담이 확인하고 새 eweld 하위 구조로 복사·검증한다. 기존 원본은 보존한다.
+5. EWELD 전담이 자신의 저장소에서 관리 도구를 EWELD 전용으로 맞춘다. VEA V1을 그대로 실행하지 않는다.
+6. EWELD의 Python을 확인·생성하고 자신의 environment에 기준 파일을 저장한다.
+7. Git에 소스·설정·환경 기준만 저장되는지 확인하고 첫 Save/Push를 수행한다.
+8. 짧은 전 과정 실행과 별도 파일 인계를 점검한다.
+
+기존 EWELD 폴더 안에 .git이 있으면 삭제하지 않고 이력·원격부터 확인한다. 신규 독립 저장소로 어떻게 보존·반영할지 EWELD 전담에서 정한다.
+
+### GitHub 새 저장소 생성 화면에서 할 일
+
+1. GitHub 우측 위 + → New repository.
+2. Owner: cute0prog.
+3. Repository name: jeet-eweld.
+4. 공개 범위를 선택한다. 기존 저장소의 공개 범위가 무엇인지 이 문서에서 단정하지 않는다.
+5. README/.gitignore/license 초기 추가는 선택하지 않는다.
+6. Create repository를 누르고 표시된 HTTPS URL을 확인한다.[W4]
+
+이 문서 작성 시 실제 새 저장소는 생성하거나 확인하지 않았다.
+
+## 6. EWELD 전담에 필요한 도구 변경
+
+저장소를 분리하므로 VEA/EWELD를 한 명령에서 고르는 복잡한 다중 프로젝트 기능은 이번 범위에서 필요하지 않다.
+각 전담이 자기 저장소 안의 관리 도구를 관리한다. 같은 기능이 두 곳에 일부 중복되지만 각 프로젝트의 변경 영향을 제한할 수 있다.
+
+EWELD 도구는 최소한 다음 항목을 자기 저장소에 맞춰야 한다.
+
+- 기본 GitHub remote 및 expectedRemote 검증.
+- eweld의 소스·설정·운영 문서 허용 경로.
+- EWELD Python 자동 탐색과 machine 설정.
+- eweld/environment 및 eweld/.venv_paper310.
+- EWELD 환경 생성 상태와 실행 표식.
+- eweld의 inputs/cache/results/directives 인계 범위.
+- 프로젝트명과 인계 manifest 검증.
+
+현재 VEA V1에서 -PythonExe를 EWELD 것으로 바꾸는 것은 이 작업을 대신하지 못한다. 경로만 바꾸면 여전히 vea/environment 또는 VEA machine 설정에 기록할 수 있다.
+EWELD 소스가 VEA의 실제 .local이나 가상환경을 직접 참조하지 않도록 한다.
+두 전담 사이에 공통 tools 폴더를 링크하거나 공용 가상환경을 만들어 다시 결합하지 않는다.
+
+## 7. 분리 후 운영 규칙
+
+| 작업 | 운영 방식 |
+|---|---|
+| VEA 변경·Save·Push·Pull | VEA 저장소 안에서 수행 |
+| EWELD 변경·Save·Push·Pull | EWELD 저장소 안에서 수행 |
+| 각 프로젝트의 원본·결과 인계 | 해당 프로젝트 commit을 기준으로 독립 수행 |
+| 동일 PC GPU 사용 | 두 프로젝트 합산 학습 1개 |
+| 패키지 설치 | 해당 프로젝트 가상환경에만 설치 |
+| 동일 프로젝트를 두 PC에서 수정 | 먼저 Save/Push하고 다른 PC에서 반영한 뒤 수정 |
+| 최종 논문 근거 통합 | vea_commit와 eweld_commit, 각 환경·데이터 identity를 따로 기록 |
+
+저장소 분리 후에는 EWELD commit 때문에 VEA repository HEAD가 바뀌지 않는다. 두 프로젝트가 같은 commit을 맞출 필요도 없다.
+각 프로젝트 내부에서는 파일 인계와 코드의 commit 일치 검사를 유지한다.
+관리 스크립트의 오류 수정이 두 저장소에 모두 필요한 경우 각 전담에서 검토해 반영한다. 한 저장소의 tools를 다른 저장소 위에 일괄 덮어쓰지 않는다.
+주말 목표인 모델별 최소 실행, seed 1개 우선·여유 시 2~3개, 월요일 장시간 실행 준비는 그대로 유지한다.
+
+## 8. 이전 인수인계 문서와의 관계
+
+본 분리안을 적용할 때 아래 기존 문서의 단일 공유 저장소 운영·공통 tools 통합 담당·다중 프로젝트 확장 계획은 대체한다.
+
+- JEET_R1_VEA_EWELD_SHARED_WORKSPACE_HANDOVER_V1_20261204.txt
+- PROMPT_TO_EWELD_SHARED_WORKSPACE_HANDOVER_V1_20261204.txt
+
+기존 문서의 사용자 환경 근거, 현재 V1이 VEA 전용이라는 사실, 데이터 중복 로딩 방지, 원본 보존, 가상환경 재생성, GPU 한도는 계속 유효하다.
+이전 문서를 이미 EWELD에 전달했다면 이번 V2와 새 전달문을 보내 운영 방향이 바뀌었음을 명시한다.
+과학 실험 조건, 승인된 논문 결과, 기존 EWELD 결과에 대한 권위는 변경하지 않는다.
+
+## 9. 근거와 확인 범위
+
+- 사용자 최신 Status: D:\jeet, origin cute0prog/jeet, main...origin/main, HEAD 4bca904cf17c1de9751d89ac1471c328cc540b35, 환경 파일 등록, VEA 입력 목록.
+- 사용자 이전 Python/GPU 로그: Python 3.10.10, torch 2.5.1+cu121, CUDA 12.1/True, GTX1080, NeuralForecast 3.1.9, Lightning 2.5.6.
+- 제공한 V1 관리 소스: JEET.ps1, PYTHON_LOCATOR.ps1, jeet_git.py, jeet_env.py, jeet_handover.py의 실제 경로·원격·인계 검사.
+- 분리가 더 적합하다는 판단은 위 구현과 사용자의 독립 전담·PC 이관 요구에 근거한 운영 설계 판단이다. 모든 프로젝트에 별도 저장소가 항상 더 안전하다는 일반 법칙을 주장하지 않는다.
+
+공식 문서 확인: 2026-12-04.
+[W1] GitHub 저장소 이름 변경과 원격 URL 갱신:
+https://docs.github.com/en/repositories/creating-and-managing-repositories/renaming-a-repository
+[W2] Python venv의 독립 환경과 비이동성:
+https://docs.python.org/3.10/library/venv.html
+[W3] Git clone의 대상 디렉터리 조건:
+https://git-scm.com/docs/git-clone
+[W4] GitHub 새 저장소 생성과 초기 파일 옵션:
+https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository
+
+이번 작업은 검토·문서 작성이다. 실제 새 로컬 폴더, EWELD GitHub 저장소, 원격 변경, 파일 이관, EWELD 전용 도구 실행은 아직 수행하지 않았다.

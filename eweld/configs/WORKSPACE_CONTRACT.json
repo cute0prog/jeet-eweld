@@ -1,0 +1,63 @@
+{
+  "schema": "JEET_EWELD_WORKSPACE_CONTRACT_V2",
+  "dataset": "EWELD",
+  "default_repository_root_windows": "D:\\jeet_eweld",
+  "expected_remote": "https://github.com/cute0prog/jeet-eweld.git",
+  "git_local_expected_remote_key": "jeet.expectedRemote",
+  "layout": {
+    "tools": "tools",
+    "code": "eweld/code",
+    "scripts": "eweld/scripts",
+    "configs": "eweld/configs",
+    "environment": "eweld/environment",
+    "operations": "eweld/docs/operations",
+    "directives": "eweld/docs/directives",
+    "inputs": "eweld/inputs",
+    "cache": "eweld/cache",
+    "results": "eweld/results",
+    "virtual_environment": "eweld/.venv_paper310",
+    "machine_state": ".local"
+  },
+  "initial_user_inputs": "inputs",
+  "one_time_layout_action": "same-drive directory rename inputs -> eweld/inputs; refuse when both exist",
+  "git_history_policy": "clone through unique sibling stage, preserve original history; never git init/reset/force/delete .git",
+  "git_tracks": [
+    "tools",
+    "eweld/code",
+    "eweld/scripts",
+    "eweld/configs",
+    "eweld/environment",
+    "eweld/docs",
+    "eweld/tests",
+    "README_KO.md",
+    ".gitignore",
+    ".gitattributes",
+    "eweld/SOURCE_PROVENANCE.json"
+  ],
+  "git_excludes": [
+    "inputs",
+    "eweld/inputs",
+    "eweld/cache",
+    "eweld/results",
+    "eweld/.venv_paper310",
+    ".local"
+  ],
+  "other_workspaces_modified": false,
+  "vea_repository_read_or_written": false,
+  "transfer_requires_clean_committed_eweld_head": true,
+  "transfer_requires_receiving_same_eweld_head": true,
+  "vea_head_equality_required": false,
+  "machine_settings_transferred": false,
+  "workspace_bundle_contains_virtual_environment": false,
+  "gpu": {
+    "windows_named_mutex": "Global\\JEET_GPU0_SINGLE_WORKER_V1",
+    "cooperative_only": true,
+    "vea_participation_verified": false,
+    "manual_serial_scheduling_required": true,
+    "combined_worker_limit": 1
+  },
+  "scope": "PREPARATION_ONLY",
+  "full_eight_model_fit_evaluate_runner": "NOT_IMPLEMENTED",
+  "fit_count": 0,
+  "supersedes": "V1 shared D:/jeet code/workspace organization; scientific experiment contracts are unchanged"
+}

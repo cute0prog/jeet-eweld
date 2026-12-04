@@ -1,0 +1,113 @@
+{
+  "schema": "JEET_PERSONAL_ENVIRONMENT_ATTACHMENT_REVIEW_V1",
+  "status": "PACKAGE_DECLARATIONS_MATCH_RUNTIME_UNVERIFIED",
+  "freeze_sha256": "714ebeb17637ca594736fee339c5e6d17ba9557fe62e11b1e0cbd90f7f41b834",
+  "declared_packages": 87,
+  "source": "jeet_final_20260903_v2.zip/environment/requirements-reproduced.txt",
+  "rows": [
+    {
+      "package": "duckdb",
+      "source_expected": "1.5.4",
+      "personal_freeze": "1.5.4",
+      "match": true
+    },
+    {
+      "package": "joblib",
+      "source_expected": "1.5.3",
+      "personal_freeze": "1.5.3",
+      "match": true
+    },
+    {
+      "package": "matplotlib",
+      "source_expected": "3.9.4",
+      "personal_freeze": "3.9.4",
+      "match": true
+    },
+    {
+      "package": "neuralforecast",
+      "source_expected": "3.1.9",
+      "personal_freeze": "3.1.9",
+      "match": true
+    },
+    {
+      "package": "numba",
+      "source_expected": "0.66.0",
+      "personal_freeze": "0.66.0",
+      "match": true
+    },
+    {
+      "package": "numpy",
+      "source_expected": "1.26.4",
+      "personal_freeze": "1.26.4",
+      "match": true
+    },
+    {
+      "package": "openpyxl",
+      "source_expected": "3.1.5",
+      "personal_freeze": "3.1.5",
+      "match": true
+    },
+    {
+      "package": "pandas",
+      "source_expected": "2.2.3",
+      "personal_freeze": "2.2.3",
+      "match": true
+    },
+    {
+      "package": "pyarrow",
+      "source_expected": "18.1.0",
+      "personal_freeze": "18.1.0",
+      "match": true
+    },
+    {
+      "package": "pytorch-lightning",
+      "source_expected": "2.5.6",
+      "personal_freeze": "2.5.6",
+      "match": true
+    },
+    {
+      "package": "PyYAML",
+      "source_expected": "6.0.3",
+      "personal_freeze": "6.0.3",
+      "match": true
+    },
+    {
+      "package": "scikit-learn",
+      "source_expected": "1.7.2",
+      "personal_freeze": "1.7.2",
+      "match": true
+    },
+    {
+      "package": "scipy",
+      "source_expected": "1.14.1",
+      "personal_freeze": "1.14.1",
+      "match": true
+    },
+    {
+      "package": "statsmodels",
+      "source_expected": "0.14.6",
+      "personal_freeze": "0.14.6",
+      "match": true
+    },
+    {
+      "package": "tqdm",
+      "source_expected": "4.68.4",
+      "personal_freeze": "4.68.4",
+      "match": true
+    },
+    {
+      "package": "tslearn",
+      "source_expected": "0.9.0",
+      "personal_freeze": "0.9.0",
+      "match": true
+    }
+  ],
+  "torch": {
+    "source_expected": "2.5.1+cu121",
+    "personal_freeze": "2.5.1+cu121",
+    "match": true
+  },
+  "pytest_declared_range": ">=8.0,<9",
+  "pytest_personal": "8.4.2",
+  "python_gpu_driver_path_memory_runtime_verified": false
+}

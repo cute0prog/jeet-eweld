@@ -1,0 +1,77 @@
+{
+  "schema": "JEET_EWELD_EIGHT_MODEL_WEEKEND_PLAN_V1",
+  "status": "PLANNING_ONLY_RUNNER_IMPLEMENTATION_REQUIRED",
+  "date_kst": "2026-12-04",
+  "initial_seed": 42,
+  "additional_seeds": [
+    123,
+    777
+  ],
+  "models": [
+    "dlinear",
+    "nlinear",
+    "tide",
+    "tsmixer",
+    "itransformer",
+    "patchtst",
+    "nbeats",
+    "nhits"
+  ],
+  "history_hours": 504,
+  "horizon_hours": 24,
+  "original_global_adaptive_policy": {
+    "screening_cap": 5000,
+    "pilot_caps": [
+      5000,
+      7000,
+      9000,
+      10000
+    ],
+    "production_caps": [
+      5000,
+      7000,
+      9000,
+      10000
+    ],
+    "hit_cap_margin_steps": 20,
+    "best_step_boundary_ratio": 0.9,
+    "recent_gain_window_steps": 1000,
+    "minimum_recent_relative_gain": 0.001,
+    "minimum_seed_votes": 2,
+    "ceiling_tie_tolerance_pct": 0.1,
+    "allow_10000_only_with_pilot_support": true
+  },
+  "original_local_max_steps": {
+    "dlinear": 2000,
+    "nlinear": 2000,
+    "tide": 3000,
+    "tsmixer": 3000,
+    "itransformer": 3000,
+    "patchtst": 4500,
+    "nbeats": 4000,
+    "nhits": 4000
+  },
+  "weekend_smoke": {
+    "max_steps_suggestion": 40,
+    "first_stage_global_fits_per_seed": 8,
+    "one_cluster_methods_fits_per_seed": 32,
+    "all_k3_methods_fits_per_seed": 80,
+    "all_k3_three_seed_fits": 240,
+    "alpha_candidates_assumed": 1,
+    "calibration_and_evaluation_separate": true,
+    "ranking_or_convergence_evidence": false
+  },
+  "formal_run": {
+    "max_steps_locked": false,
+    "reason": "Select model-specific ceilings from development monitoring, not test performance; do not treat an earlier KEPCO ceiling as EWELD optimum."
+  },
+  "series_dependent_models": [
+    "tsmixer",
+    "itransformer"
+  ],
+  "claims": {
+    "eight_constructor_probe_is_e2e": false,
+    "2021_test_unseen": false,
+    "b5_continuation": false
+  }
+}
