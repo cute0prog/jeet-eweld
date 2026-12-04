@@ -1,0 +1,167 @@
+{
+  "project_root": "C:\\Users\\user\\source\\jeet_final",
+  "data_root": "C:\\Users\\user\\greendata_jeet",
+  "audit_root": "C:\\Users\\user\\greendata_jeet\\audit\\06e_k5_partition_bank",
+  "results_root": "C:\\Users\\user\\greendata_jeet\\results\\06e_k5_partition_bank",
+  "processed_root": "C:\\Users\\user\\greendata_jeet\\processed\\06e_k5_partition_bank",
+  "stage06b_approval": "C:\\Users\\user\\greendata_jeet\\audit\\06b_analysis_group_lock\\analysis_group_lock_approved.json",
+  "stage06c_approval": "C:\\Users\\user\\greendata_jeet\\audit\\06c_w168_cluster_profiles\\w168_cluster_profile_approved.json",
+  "stage06d_proposal": "C:\\Users\\user\\greendata_jeet\\audit\\06d_clustering_model_selection\\clustering_model_selection_proposal.json",
+  "expected_profile_year": 2023,
+  "expected_profile_kind": "w168_norm_mean",
+  "expected_profile_dimension": 168,
+  "expected_population_count": 1289,
+  "expected_forecast_group_count": 666,
+  "feature_prefix": "prof_w168_norm_mean_",
+  "primary_k": 5,
+  "sensitivity_k": 6,
+  "run_k6_sensitivity": true,
+  "random_seeds": [
+    42,
+    123,
+    777,
+    2024,
+    2025
+  ],
+  "methods": {
+    "refined_bisect_sse": {
+      "enabled": true,
+      "family": "hierarchical_centroid",
+      "n_init": 50,
+      "max_iter": 1000,
+      "split_rule": "largest_sse"
+    },
+    "refined_bisect_size": {
+      "enabled": true,
+      "family": "hierarchical_centroid",
+      "n_init": 50,
+      "max_iter": 1000,
+      "split_rule": "largest_size"
+    },
+    "pca09_kmeans": {
+      "enabled": true,
+      "family": "representation_centroid",
+      "n_components": 9,
+      "n_init": 50,
+      "max_iter": 1000
+    },
+    "pca16_kmeans": {
+      "enabled": true,
+      "family": "representation_centroid",
+      "n_components": 16,
+      "n_init": 50,
+      "max_iter": 1000
+    },
+    "pca16_gmm_tied": {
+      "enabled": true,
+      "family": "probabilistic",
+      "n_components": 16,
+      "covariance_type": "tied",
+      "n_init": 5,
+      "max_iter": 1000,
+      "reg_covar": 1e-06
+    },
+    "kmedoids_correlation": {
+      "enabled": true,
+      "family": "robust_distance",
+      "n_init": 5,
+      "max_iter": 100
+    },
+    "z_kmeans": {
+      "enabled": true,
+      "family": "shape_no_shift",
+      "n_init": 50,
+      "max_iter": 1000
+    },
+    "spectral_nn": {
+      "enabled": true,
+      "family": "graph",
+      "n_neighbors": 20,
+      "assign_labels": "kmeans",
+      "n_init": 20
+    },
+    "kshape": {
+      "enabled": false,
+      "family": "shape_shift",
+      "n_init": 5,
+      "max_iter": 100
+    },
+    "softdtw": {
+      "enabled": false,
+      "family": "warping",
+      "screen_k": 5,
+      "gammas": [
+        0.01,
+        0.1,
+        1.0
+      ],
+      "screen_seeds": [
+        42,
+        123
+      ],
+      "full_seeds": [
+        42,
+        123,
+        777
+      ],
+      "screen_max_iter": 15,
+      "full_max_iter": 40,
+      "n_init": 1
+    }
+  },
+  "stability": {
+    "subsample_fraction": 0.8,
+    "repeats": 5,
+    "seeds": [
+      31415,
+      27182,
+      16180,
+      14142,
+      17320
+    ],
+    "minimum_overlap": 100,
+    "shape_method_repeats": 3,
+    "softdtw_mode": "seed_only_due_cost"
+  },
+  "hard_gates": {
+    "k5": {
+      "minimum_population_cluster_size": 80,
+      "maximum_population_cluster_fraction": 0.4,
+      "minimum_forecast_cluster_size": 40,
+      "maximum_forecast_cluster_fraction": 0.45,
+      "minimum_stability_ari": 0.8,
+      "minimum_silhouette": 0.0
+    },
+    "k6": {
+      "minimum_population_cluster_size": 60,
+      "maximum_population_cluster_fraction": 0.35,
+      "minimum_forecast_cluster_size": 30,
+      "maximum_forecast_cluster_fraction": 0.4,
+      "minimum_stability_ari": 0.75,
+      "minimum_silhouette": 0.0
+    }
+  },
+  "primary_priority": [
+    "refined_bisect_sse_k05",
+    "refined_bisect_size_k05",
+    "spectral_nn_k05",
+    "pca16_kmeans_k05",
+    "kmedoids_correlation_k05"
+  ],
+  "alternative_family_priority": [
+    "graph",
+    "representation_centroid",
+    "robust_distance",
+    "shape_no_shift",
+    "probabilistic",
+    "shape_shift",
+    "warping"
+  ],
+  "maximum_recommended_alternatives": 4,
+  "maximum_pairwise_ari_for_distinct_alternative": 0.95,
+  "outlier_policy": "audit_only_no_removal",
+  "2024_values_used": false,
+  "2025_values_used": false,
+  "2025_forecast_errors_used": false,
+  "resume": true
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "JEET_EWELD_CLUSTER_COMPARE_SOURCE_MANIFEST_V1",
+  "files": {
+    "eweld/code/jeet_cluster_review/__init__.py": {
+      "sha256": "a0fe4a5533c954a11d0e8f5e83698d48e43873ea970aff238466f52328ed37fc",
+      "size": 96
+    },
+    "eweld/code/jeet_cluster_review/cli.py": {
+      "sha256": "cbe751e4beff53751213e497c544317e17f618c538447a4f1aaba3395a0bfe99",
+      "size": 24133
+    },
+    "eweld/code/jeet_cluster_review/compute.py": {
+      "sha256": "2e61d131b67e78c0e4df0f513b33e5e851bb443cf5ff8d6436d6ecb68e45b1ec",
+      "size": 27799
+    },
+    "eweld/code/jeet_cluster_review/inputs.py": {
+      "sha256": "f4c3943d39393022e4434b6c4992d09e190a6437f46a1e0f941ea0e027ed0948",
+      "size": 27000
+    },
+    "eweld/code/jeet_cluster_review/reporting.py": {
+      "sha256": "e718284d11546c25995203eb9a88b37d1cf2513e7d43159bb8c4e0691c5f50f0",
+      "size": 14705
+    },
+    "eweld/code/vendor/jeet_stage06e/__init__.py": {
+      "sha256": "1cbc0491ff7bceb61d273dbdecaa047a9f0566dd38c5f8d7249371462a8770a9",
+      "size": 67
+    },
+    "eweld/code/vendor/jeet_stage06e/k5_partition_bank.py": {
+      "sha256": "408a1572ade3a3909f169e8b08e6959ca429f2ce14b5b4d6e0dc9925ce3b2987",
+      "size": 61076
+    },
+    "eweld/configs/CLUSTER_COMPARE_V1.json": {
+      "sha256": "1aa6cfe7df80193238922101a23dd6395f5d1e82d7ab465702042caf619e9e62",
+      "size": 3265
+    },
+    "eweld/configs/source_reference/stage06e_k5_partition_bank.json": {
+      "sha256": "c9fb13fb67c9a69d49082b96a32b1e50a326db8c81778ef23ab857556a2c5479",
+      "size": 4378
+    },
+    "eweld/docs/operations/CLUSTER_COMPARE_V1_KO.md": {
+      "sha256": "a1ba41963c50ac3d80340ba97326b1bd346f542fd8f075e2603439335322d392",
+      "size": 8391
+    },
+    "eweld/docs/operations/CLUSTER_COMPARE_V1_SOURCE_REVIEW_KO.md": {
+      "sha256": "1d99d88677aa62f2b2b8f5361e6614c12888aa9bea51b9ebf2baca6417d7bcdb",
+      "size": 11285
+    },
+    "eweld/scripts/14_CLUSTER_COMPARE.ps1": {
+      "sha256": "93ec8ecc69f1be69223b02c5b2bfb932b8a2b31c12fcac2dbd01329198d1ed9a",
+      "size": 6008
+    },
+    "eweld/tests/test_cluster_compare.py": {
+      "sha256": "2aac92b67721ae04dbba8c0e6c91dea10ac8dde31ea231e1ac2f0a7809595c39",
+      "size": 29776
+    }
+  }
+}

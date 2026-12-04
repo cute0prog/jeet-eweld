@@ -1,0 +1,90 @@
+{
+  "schema": "JEET_EWELD_CLUSTER_COMPARE_V1",
+  "scope": "GROUPING_REVIEW_ONLY",
+  "methods": [
+    "spectral_nn",
+    "z_kmeans",
+    "kmedoids_correlation"
+  ],
+  "k": 5,
+  "seeds": [
+    42,
+    123,
+    777
+  ],
+  "representative_seed": 42,
+  "minimum_cluster_customers": 20,
+  "representative_selection_policy": "fixed_seed42_predeclared",
+  "diagnostic_results_change_membership": false,
+  "subsample_stability": "NOT_RUN",
+  "automatic_method_selection": false,
+  "automatic_partition_activation": false,
+  "expected_preparation_relative_path": "eweld/cache/preparation/2620879bb86bcdc1e322eeaf/preparation",
+  "anchor": {
+    "preparation_fingerprint": "e0e9e2a55704f776e54db75845049f665398f1228d54cb52e0797ace97f33929",
+    "cohort_fingerprint": "9fe4f1dec54b61f6a8e1dbcd8aec754561b4cf2b24fae8252ad00a5837e0aea4",
+    "partition_fingerprint": "6ed65f67cfbc79d0ee8390a20e1ffe3fa3816e077bc0433fce937af482f30d9c",
+    "portable_preparation_fingerprint": "2620879bb86bcdc1e322eeaf243da6a06973bf15b3fca326457b9698fe64bd3b",
+    "expected_n": 156,
+    "selected_k": 3,
+    "cluster_sizes": {
+      "0": 66,
+      "1": 48,
+      "2": 42
+    }
+  },
+  "original_source": {
+    "zip_name": "jeet_final_20260903_v2.zip",
+    "zip_sha256": "187a92e21b4d0b7a0fc7aa6a868a5d160f5eee20bba41a57c3e5aa418821fbfe",
+    "module_relative_path": "eweld/code/vendor/jeet_stage06e/k5_partition_bank.py",
+    "module_sha256": "408a1572ade3a3909f169e8b08e6959ca429f2ce14b5b4d6e0dc9925ce3b2987",
+    "config_relative_path": "eweld/configs/source_reference/stage06e_k5_partition_bank.json",
+    "config_sha256": "c9fb13fb67c9a69d49082b96a32b1e50a326db8c81778ef23ab857556a2c5479",
+    "entry_point": "fit_method(method,k,seed,x,cfg)",
+    "original_random_seeds": [
+      42,
+      123,
+      777,
+      2024,
+      2025
+    ],
+    "original_representative_policy": "maximum_mean_pairwise_ARI_tie_lower_seed",
+    "external_adaptation_representative_policy_differs": true,
+    "original_stage_CLI_called": false
+  },
+  "expected_runtime": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scipy": "1.14.1",
+    "scikit-learn": "1.7.2"
+  },
+  "git_baseline_evidence": {
+    "commit": "741a05a3402508ce8126ef7fe3f58b1a04c225c6",
+    "local_save_verified": true,
+    "push_verified": false,
+    "evidence_zip_sha256": "7b71ace690b81dda0a9dd97d0e85e6264f86d8b4771f88a4023e995cca012f16"
+  },
+  "expected_supporting_sources": {
+    "eweld/code/jeet_portable/common.py": "c482c7e957dd52cecc283ec6857327ad77f6d38cee083d6e17bdfc6ebf62056e",
+    "tools/COMMON.ps1": "62046ae887423da2e25e83e47ddfd9462fafb12b7cdf5ae3d3e08977fbc2d26a",
+    "eweld/code/vendor/eweld_b2/partitions.py": "9cb8061606804c326fa9219b388c54a093a7a1dbfd87bd1b9c4c25e96c19966a"
+  },
+  "input_policy": {
+    "feature_period": [
+      "2018-01-01",
+      "2020-01-01"
+    ],
+    "fixed_cohort_uses_pretest_presence": true,
+    "read_value_files_2020_2021": false,
+    "read_original_csv": false,
+    "run_forecasting_fit": false,
+    "all_raw_cache_revalidated": false
+  },
+  "return_policy": {
+    "include_training_W168": true,
+    "include_per_company_membership": true,
+    "include_original_module_and_exact_configs": true,
+    "exclude_hourly_windows_and_raw": true,
+    "next_stage": "MAIN_SELECTION_PENDING"
+  }
+}
