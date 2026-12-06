@@ -1,0 +1,9 @@
+method,K5_MAE_lower,K5_MAE_higher,equal
+full_ft_fixed,8,0,0
+full_ft_hierarchical,3,5,0
+full_ft_raw,8,0,0
+global,0,0,8
+l2sp_fixed,8,0,0
+l2sp_hierarchical,2,6,0
+l2sp_raw,8,0,0
+scratch,7,1,0

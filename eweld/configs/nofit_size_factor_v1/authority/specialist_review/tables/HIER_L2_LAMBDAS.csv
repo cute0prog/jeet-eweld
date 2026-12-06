@@ -1,0 +1,9 @@
+﻿model,lambda_hierarchical_c0,lambda_hierarchical_c1,lambda_hierarchical_c2,lambda_hierarchical_c3,lambda_hierarchical_c4
+dlinear,0.25,0.30000000000000004,0.25,0.2,0.15000000000000002
+nlinear,0.2,0.25,0.2,0.15000000000000002,0.1
+tide,0.2,0.2,0.15000000000000002,0.1,0.1
+tsmixer,0.0,0.05,0.0,0.0,0.0
+itransformer,0.25,0.25,0.2,0.1,0.05
+patchtst,0.15000000000000002,0.25,0.2,0.15000000000000002,0.1
+nbeats,0.25,0.25,0.25,0.1,0.1
+nhits,0.2,0.25,0.2,0.15000000000000002,0.1

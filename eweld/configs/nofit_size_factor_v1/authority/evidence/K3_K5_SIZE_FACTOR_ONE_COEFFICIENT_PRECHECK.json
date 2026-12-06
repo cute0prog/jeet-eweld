@@ -1,0 +1,39 @@
+{
+  "status": "METADATA_COEFFICIENT_DERIVATION_ONLY",
+  "original_formula_reconstruction": "PASS",
+  "performance_computed": false,
+  "new_fit_or_predict": false,
+  "new_fixed_lambda_selection": false,
+  "partitions": {
+    "K3": {
+      "cells": 48,
+      "changed": 44,
+      "official_hier_range": [
+        0.0,
+        0.35
+      ],
+      "size1_expected_range": [
+        0.0,
+        0.8500000000000001
+      ],
+      "official_zero_cells": 6,
+      "size1_zero_cells": 4,
+      "source_sha256": "f0b8381421ca3c9de168f8ae45e050be21b841b6f7bcc0e3cebb7cafaee9f2dc"
+    },
+    "K5": {
+      "cells": 80,
+      "changed": 78,
+      "official_hier_range": [
+        0.0,
+        0.3
+      ],
+      "size1_expected_range": [
+        0.0,
+        0.9
+      ],
+      "official_zero_cells": 8,
+      "size1_zero_cells": 2,
+      "source_sha256": "a21a4c7665885e8d7392f203e8c1d08904ddef25b08422d1fece6b11c62c093c"
+    }
+  }
+}

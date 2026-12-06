@@ -1,0 +1,83 @@
+{
+  "K3_full_runtime_metadata_fixture_tested": false,
+  "additional_K5_metadata_check": "264 required job/bank metadata accepted; missing NPZ existence/size and one absent shared source explicitly stubbed. See SOURCE_INPUT_REVIEW.md.",
+  "build_host": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "platform": "linux",
+    "python": "3.12.16"
+  },
+  "coefficient_precheck": {
+    "cells": 128,
+    "partitions": {
+      "K3": {
+        "cells": 48,
+        "changed_cells": 44,
+        "lambda_size1_max": 0.8500000000000001,
+        "lambda_size1_min": 0.0
+      },
+      "K5": {
+        "cells": 80,
+        "changed_cells": 78,
+        "lambda_size1_max": 0.9,
+        "lambda_size1_min": 0.0
+      }
+    },
+    "scope": "Attached accepted metadata only; no production prediction or score was evaluated.",
+    "status": "PASS"
+  },
+  "errors": 0,
+  "expected_test_count": 68,
+  "failures": 0,
+  "full_size_production_transfer_executed": false,
+  "issue_date_local": "2026-12-06",
+  "issue_timezone": "Asia/Seoul",
+  "limits": [
+    "Small numerical tests used the stated Linux build runtime, not the Windows production runtime.",
+    "Real input hashes, pointwise support and official score reconciliation are checked by Check and Run on the user PC.",
+    "No new scientific accuracy/risk improvement is claimed by this tools build."
+  ],
+  "master_manifest_payload_files_verified": 129,
+  "master_manifest_sha256": "3d0eebbb250acc5088a074047c72aa8bc616e53797c6d650eb7c5c4a9fcba8cb",
+  "native_parser_checked_on_user_PC_before_install": true,
+  "new_model_fit_calls": 0,
+  "new_model_forward_calls": 0,
+  "new_performance_results_produced": false,
+  "no_model_framework_imported_during_tests": true,
+  "own_python_and_tests_parse_for_python310": [
+    "payload/eweld/code/jeet_size_nofit_v1/source_statistics.py",
+    "payload/eweld/code/jeet_size_nofit_v1/reporting.py",
+    "payload/eweld/code/jeet_size_nofit_v1/cli.py",
+    "payload/eweld/code/jeet_size_nofit_v1/coordinator.py",
+    "payload/eweld/code/jeet_size_nofit_v1/common.py",
+    "payload/eweld/code/jeet_size_nofit_v1/inputs.py",
+    "payload/eweld/code/jeet_size_nofit_v1/__init__.py",
+    "payload/eweld/code/jeet_size_nofit_v1/compute.py",
+    "tests/test_coordinator.py",
+    "tests/test_powershell_static.py",
+    "tests/test_inputs.py",
+    "tests/test_reporting_cli.py",
+    "tests/test_compute.py"
+  ],
+  "powershell_native_parser_execution": false,
+  "production_numeric_runtime_required": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "python_major_minor": "3.10"
+  },
+  "production_prediction_arrays_evaluated": false,
+  "schema": "JEET_EWELD_NOFIT_BUILD_VERIFICATION_V1",
+  "skipped": 0,
+  "status": "PASS",
+  "synthetic_resume_evidence": "One failed unit preserved; 47 verified reuse + 1 computed; subsequent 48 verified reuse.",
+  "test_count": 68,
+  "test_groups": {
+    "coordinator": 8,
+    "export_transfer_cli": 20,
+    "input_and_coefficient": 18,
+    "numerical": 13,
+    "powershell_static_contract": 9
+  },
+  "unmodified_statistics_sha256": "e55a5600ea20e02c31d03678911ce5aaea6b28753279a5c777324a0b8a573f37",
+  "windows_native_execution": false
+}

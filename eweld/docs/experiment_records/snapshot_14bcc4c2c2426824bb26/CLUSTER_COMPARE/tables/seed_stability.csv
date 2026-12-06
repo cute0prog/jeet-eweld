@@ -1,0 +1,4 @@
+﻿partition_id,method,planned_seeds,available_seeds,complete_k5_seeds,pair_count,mean_seed_ari,minimum_seed_ari,fixed_representative_seed,automatic_seed_selection
+spectral_nn_k05,spectral_nn,3,3,3,3,1,1,42,False
+z_kmeans_k05,z_kmeans,3,3,3,3,0.9497552889454961,0.92509798121143216,42,False
+kmedoids_correlation_k05,kmedoids_correlation,3,3,3,3,0.84294887652706685,0.77759796505948531,42,False

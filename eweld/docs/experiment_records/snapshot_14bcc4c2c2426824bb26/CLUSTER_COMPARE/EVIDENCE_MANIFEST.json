@@ -1,0 +1,223 @@
+{
+  "schema": "JEET_EWELD_CLUSTER_COMPARE_RETURN_MANIFEST_V1",
+  "files": {
+    "AUDIT.json": {
+      "sha256": "d81b20318a9775ec46c524bc658540cf55a851c41b810051d4f0eddfab75daec",
+      "size": 4028
+    },
+    "COMPARISON_POLICY.json": {
+      "sha256": "acdaa673baa1e7e13ce8cfd435949d1cb94289812462e59ae8093d629061fc64",
+      "size": 1059
+    },
+    "CPU_THREADPOOLS.json": {
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "size": 3
+    },
+    "diagnostics/fit_errors.json": {
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+      "size": 4
+    },
+    "diagnostics/fit_warnings.csv": {
+      "sha256": "2c1edc305666989d657d6addc4545f4ea63f31c6dafa2dc174c2df3a99a5cfc8",
+      "size": 39
+    },
+    "diagnostics/geometry.json": {
+      "sha256": "0732bc4b2824a92d54101581ebe6667a17fde812d599382c8ba001f11792bc45",
+      "size": 5139
+    },
+    "figures/primary_cluster_sizes.png": {
+      "sha256": "fed26108e34924c9d918b28e79ecbe0af9d0785b556679017d941b1f97e5fb1d",
+      "size": 58034
+    },
+    "figures/w168_cluster_mean_profiles.png": {
+      "sha256": "8e7f01089c4fd09d45db78be2c3f5c3b04acead1254fecccb169046bdbf891d7",
+      "size": 899194
+    },
+    "GIT_CONTEXT.json": {
+      "sha256": "e14d97576ddeb7cdde320770e3d85d6bea4668f6d6f1b5811864fca57890dff2",
+      "size": 911
+    },
+    "input_evidence/.local/CURRENT_PREPARATION.json": {
+      "sha256": "020f941a2e480bcba8cadb01b36e0fa7d3a3f38965ab7967c38309fa0975b6e7",
+      "size": 4235
+    },
+    "input_evidence/eweld/cache/preparation/2620879bb86bcdc1e322eeaf/preparation/cohort.csv": {
+      "sha256": "149378e74747c2a3545b148966b0181d0b1e2f359a96ff7c160cd22a99f75d53",
+      "size": 23065
+    },
+    "input_evidence/eweld/cache/preparation/2620879bb86bcdc1e322eeaf/preparation/partition/membership.csv": {
+      "sha256": "80a6c44cafee2a737a6a3ae3e768d1e382c28c8eada0c0e96850064faf6d0bec",
+      "size": 1859
+    },
+    "input_evidence/eweld/cache/preparation/2620879bb86bcdc1e322eeaf/preparation/partition/partition_summary.json": {
+      "sha256": "1237c68f61df5c9551e6a978f670321d9023c7ecaac242db89685b3460da1405",
+      "size": 14114
+    },
+    "input_evidence/eweld/cache/preparation/2620879bb86bcdc1e322eeaf/preparation/partition/stability_diagnostics.json": {
+      "sha256": "2ba070c0cfcd1d97728b8e08f821ec88bb56aaec8d2fd2c7b3caac739b4659cd",
+      "size": 7338
+    },
+    "input_evidence/eweld/cache/preparation/2620879bb86bcdc1e322eeaf/preparation/preparation_identity.json": {
+      "sha256": "25da619589756cce626e7c239814426b624c5d8516c5b46df67a01267a39bc47",
+      "size": 2101
+    },
+    "input_evidence/eweld/cache/preparation/2620879bb86bcdc1e322eeaf/preparation/preparation_manifest.json": {
+      "sha256": "4d078620a12bafb91075bbcd92ffd825fab93e2ed39fceb1c84f3054cad95d08",
+      "size": 88491
+    },
+    "input_evidence/eweld/cache/preparation/2620879bb86bcdc1e322eeaf/preparation/preparation_summary.json": {
+      "sha256": "bb45c3fc67eac7a8ee12f1c39161f32e05e7f5c01f31a9b0d17495462b0e9944",
+      "size": 13300
+    },
+    "input_evidence/eweld/cache/preparation/2620879bb86bcdc1e322eeaf/preparation/W168.csv": {
+      "sha256": "8570930907fd563b4b819bb3432200404175196ad129a8d20f9c7715052fec76",
+      "size": 497678
+    },
+    "INPUT_SNAPSHOTS.json": {
+      "sha256": "a2784e4622a817db5359260a3139e3fc6d7b04ae80288744a278060e1aaa1408",
+      "size": 1720
+    },
+    "MASTER_DECISION_TEMPLATE.json": {
+      "sha256": "9533711b59f76eeda3ec37156125c3677a6cc2859b7945cc2e9334ad6265cc84",
+      "size": 881
+    },
+    "MASTER_REVIEW_KO.md": {
+      "sha256": "c9015914a99156bc316c9e328f0d647c5571c7ce895498fa179748da3e7c3b7c",
+      "size": 10035
+    },
+    "PROMPT_TO_MASTER_KO.txt": {
+      "sha256": "6e6807b691b1c280b7ffb4bd20908cf40d0a9bbba46f46a55452305511c717dc",
+      "size": 1065
+    },
+    "REPORT.html": {
+      "sha256": "090e0ebf64dc5732950bdfb4606bf7aa3239e017b0f0f76ce014b25ba4e34ef2",
+      "size": 11553
+    },
+    "RESULT.json": {
+      "sha256": "fb17407b195c5bdb517434ba4e38a0ea3e5b2f2f9140b5de97eb34a7b181f12c",
+      "size": 36841
+    },
+    "RUN_CONSOLE.txt": {
+      "sha256": "b290a94a6aee2af4552068b2766f476dad49cca1856cbb1db0f168db0ced1f32",
+      "size": 2457
+    },
+    "RUNTIME.json": {
+      "sha256": "4fac9d40c15878c690648cadfb8371ac882e46a17353052114339ca9f5b07c10",
+      "size": 1060
+    },
+    "SOURCE_SNAPSHOTS.json": {
+      "sha256": "8cf82522e450e879201e767c732b77a318033264a0886a01e8a8b4276e67038a",
+      "size": 2630
+    },
+    "tables/all_seed_summary.csv": {
+      "sha256": "49f03c82fc65b76c981f4d03b8c3bc8dc92db49b5791993d57f039405f0e71f9",
+      "size": 4237
+    },
+    "tables/centroids_w168_all_seeds.csv": {
+      "sha256": "94e06014d9afab5661aa688af262600c7334eeaaf68a1f4dd5b96cdc03cbb6b8",
+      "size": 149931
+    },
+    "tables/cluster_sizes_all_seeds.csv": {
+      "sha256": "ce8ed39561abeb19ccffa108a391ab60c33e4bd65ea0499dfdb60eefb0a42584",
+      "size": 3684
+    },
+    "tables/customer_memberships_seed42.csv": {
+      "sha256": "01cfe49bd9446b5ae866d20420025c0dc10b6615a6f78c5938a09587a0e05e2d",
+      "size": 2216
+    },
+    "tables/memberships_all_seeds.csv": {
+      "sha256": "948ed1b9a66ec8dcd64d4f105352b0bc72bd44679f7cb4256f3eb0ec3f72269a",
+      "size": 96943
+    },
+    "tables/pairwise_crosstabs.csv": {
+      "sha256": "e5aee0f6142fd75a5a5cffd70f649a10a1dcb7b2eb7c72b3a8d8b63df02fdf30",
+      "size": 5391
+    },
+    "tables/primary_pairwise_comparison.csv": {
+      "sha256": "aad8aad0ab7c6e3f22ab67d2db58457e545fedf74e72544c84d39d3dce642fa3",
+      "size": 601
+    },
+    "tables/primary_summary.csv": {
+      "sha256": "ef1dc98fcaa2090790f1c8c988cc70840a74c9f41c81370533709298e6419781",
+      "size": 1799
+    },
+    "tables/seed_pairwise_ari.csv": {
+      "sha256": "b9c2b7cb81610f45e8bcc4fbaf6dd4cdcfe4e0efe353b1a4b44a1e428f2f7640",
+      "size": 660
+    },
+    "tables/seed_stability.csv": {
+      "sha256": "39c8791196d00e838cf6ff66f3013753e87005a64eba8ddde3a858eef75dc8cc",
+      "size": 398
+    },
+    "tool_source/eweld/code/jeet_cluster_review/__init__.py": {
+      "sha256": "a0fe4a5533c954a11d0e8f5e83698d48e43873ea970aff238466f52328ed37fc",
+      "size": 96
+    },
+    "tool_source/eweld/code/jeet_cluster_review/cli.py": {
+      "sha256": "cbe751e4beff53751213e497c544317e17f618c538447a4f1aaba3395a0bfe99",
+      "size": 24133
+    },
+    "tool_source/eweld/code/jeet_cluster_review/compute.py": {
+      "sha256": "2e61d131b67e78c0e4df0f513b33e5e851bb443cf5ff8d6436d6ecb68e45b1ec",
+      "size": 27799
+    },
+    "tool_source/eweld/code/jeet_cluster_review/inputs.py": {
+      "sha256": "f4c3943d39393022e4434b6c4992d09e190a6437f46a1e0f941ea0e027ed0948",
+      "size": 27000
+    },
+    "tool_source/eweld/code/jeet_cluster_review/reporting.py": {
+      "sha256": "e718284d11546c25995203eb9a88b37d1cf2513e7d43159bb8c4e0691c5f50f0",
+      "size": 14705
+    },
+    "tool_source/eweld/code/jeet_portable/common.py": {
+      "sha256": "c482c7e957dd52cecc283ec6857327ad77f6d38cee083d6e17bdfc6ebf62056e",
+      "size": 14544
+    },
+    "tool_source/eweld/code/vendor/eweld_b2/partitions.py": {
+      "sha256": "9cb8061606804c326fa9219b388c54a093a7a1dbfd87bd1b9c4c25e96c19966a",
+      "size": 18722
+    },
+    "tool_source/eweld/code/vendor/jeet_stage06e/__init__.py": {
+      "sha256": "1cbc0491ff7bceb61d273dbdecaa047a9f0566dd38c5f8d7249371462a8770a9",
+      "size": 67
+    },
+    "tool_source/eweld/code/vendor/jeet_stage06e/k5_partition_bank.py": {
+      "sha256": "408a1572ade3a3909f169e8b08e6959ca429f2ce14b5b4d6e0dc9925ce3b2987",
+      "size": 61076
+    },
+    "tool_source/eweld/configs/CLUSTER_COMPARE_V1.json": {
+      "sha256": "1aa6cfe7df80193238922101a23dd6395f5d1e82d7ab465702042caf619e9e62",
+      "size": 3265
+    },
+    "tool_source/eweld/configs/CLUSTER_COMPARE_V1_SOURCE_MANIFEST.json": {
+      "sha256": "c6b880180e12610d6be9b9222440d796210c539a10720c62a1afb9af59f94e15",
+      "size": 2218
+    },
+    "tool_source/eweld/configs/source_reference/stage06e_k5_partition_bank.json": {
+      "sha256": "c9fb13fb67c9a69d49082b96a32b1e50a326db8c81778ef23ab857556a2c5479",
+      "size": 4378
+    },
+    "tool_source/eweld/docs/operations/CLUSTER_COMPARE_V1_KO.md": {
+      "sha256": "a1ba41963c50ac3d80340ba97326b1bd346f542fd8f075e2603439335322d392",
+      "size": 8391
+    },
+    "tool_source/eweld/docs/operations/CLUSTER_COMPARE_V1_SOURCE_REVIEW_KO.md": {
+      "sha256": "1d99d88677aa62f2b2b8f5361e6614c12888aa9bea51b9ebf2baca6417d7bcdb",
+      "size": 11285
+    },
+    "tool_source/eweld/scripts/14_CLUSTER_COMPARE.ps1": {
+      "sha256": "93ec8ecc69f1be69223b02c5b2bfb932b8a2b31c12fcac2dbd01329198d1ed9a",
+      "size": 6008
+    },
+    "tool_source/eweld/tests/test_cluster_compare.py": {
+      "sha256": "2aac92b67721ae04dbba8c0e6c91dea10ac8dde31ea231e1ac2f0a7809595c39",
+      "size": 29776
+    },
+    "tool_source/tools/COMMON.ps1": {
+      "sha256": "62046ae887423da2e25e83e47ddfd9462fafb12b7cdf5ae3d3e08977fbc2d26a",
+      "size": 16202
+    }
+  },
+  "contains_training_W168_and_company_membership": true,
+  "contains_raw_hourly_or_window_values": false
+}

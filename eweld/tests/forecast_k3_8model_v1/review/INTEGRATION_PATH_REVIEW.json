@@ -1,0 +1,47 @@
+{
+  "scope": "BOUNDED_INTEGRATION_PATH_REVIEW",
+  "status": "CHECKS_PASSED_WITH_NATIVE_WINDOWS_PENDING",
+  "native_windows_execution_performed": false,
+  "real_eweld_data_or_models_executed": false,
+  "transfer_tests_passed": 12,
+  "reporting_tests_passed": 9,
+  "fixed_issues": [
+    "FROZEN_<revision>.json was omitted from transfer; exact pointer and contract SHA are now bound",
+    "Optional revision settings override was omitted; exact matching override and draft reconstruction are now bound",
+    "Shared operational source and complete forecast module file set now checked against frozen source",
+    "Diagnostic exporter now accepts direct diagnostics children used by constructor/preflight failure",
+    "Completed metrics without reported scientific audit PASS no longer become reported complete",
+    "RestoreTransfer and SelfTest launcher options match CLI; Restore destination is installed Root",
+    "Fallback schedule corrected to computation through 2026-12-13 KST then submission 2026-12-14"
+  ],
+  "restore_properties": [
+    "Full manifest verification and existing-target conflict scan before payload mutation",
+    "Same-volume outside-root staging; bounded sharing retries",
+    "Atomic no-clobber native publication; only missing files added",
+    "Repeated identical restore reuses files",
+    "Partial commit rollback preserves pre-existing files and only removes newly added unchanged payload",
+    "Receipt outside immutable run under .local/transfer_restore"
+  ],
+  "files": [
+    {
+      "path": "payload/repository/eweld/code/jeet_forecast_v1/transfer.py",
+      "bytes": 43817,
+      "sha256": "7d2630bbdfc669c85c55f3c3205aef1257aec6c10122351917410ad095eb8750"
+    },
+    {
+      "path": "payload/repository/eweld/code/jeet_forecast_v1/reporting.py",
+      "bytes": 31921,
+      "sha256": "555b6de0260c4c51dc6d3933e67db034114627a33b9fab7a77ee9eeb8c31b197"
+    },
+    {
+      "path": "payload/repository/eweld/scripts/15_FORECAST_K3_8MODEL.ps1",
+      "bytes": 11754,
+      "sha256": "99f852a368fa7eb7d39f25bd9cb6dd422eb433b827770fdef5a98edfd628d395"
+    },
+    {
+      "path": "00_INSTALL.ps1",
+      "bytes": 17345,
+      "sha256": "e1db243486dad8d97e24f54b7a23057106ab6d4ffa01905ee171d28d6f1f65a6"
+    }
+  ]
+}

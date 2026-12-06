@@ -1,0 +1,890 @@
+test_collector_failure_preserves_error_and_never_calls_publisher (test_cli_common.CLITests.test_collector_failure_preserves_error_and_never_calls_publisher) ... ok
+test_interrupt_is130_with_saved_failure (test_cli_common.CLITests.test_interrupt_is130_with_saved_failure) ... ok
+test_main_refuses_another_destination_and_restores_output (test_cli_common.CLITests.test_main_refuses_another_destination_and_restores_output) ... ok
+test_operation_zip_full_manifest_excludes_drafts_and_local_index (test_cli_common.CLITests.test_operation_zip_full_manifest_excludes_drafts_and_local_index) ... ok
+test_prepare_builds_plan_without_index_commit_or_publish (test_cli_common.CLITests.test_prepare_builds_plan_without_index_commit_or_publish) ... ok
+test_publisher_reporting_error_retains_verified_outcome (test_cli_common.CLITests.test_publisher_reporting_error_retains_verified_outcome) ... ok
+test_push_failed_keeps_local_commit_and_nonzero (test_cli_common.CLITests.test_push_failed_keeps_local_commit_and_nonzero) ... ok
+test_receipt_write_error_preserves_previously_verified_remote_upload (test_cli_common.CLITests.test_receipt_write_error_preserves_previously_verified_remote_upload) ... ok
+test_source_changes_during_collection_prevent_commit (test_cli_common.CLITests.test_source_changes_during_collection_prevent_commit) ... ok
+test_status_uses_local_prior_record_without_install_or_remote_claim (test_cli_common.CLITests.test_status_uses_local_prior_record_without_install_or_remote_claim) ... ok
+test_uncertain_remote_readback_returns2_not_false_success (test_cli_common.CLITests.test_uncertain_remote_readback_returns2_not_false_success) ... ok
+test_verified_publication_returns0_and_persists_matching_commit (test_cli_common.CLITests.test_verified_publication_returns0_and_persists_matching_commit) ... ok
+test_zip_error_preserves_verified_upload_but_returns1_for_evidence (test_cli_common.CLITests.test_zip_error_preserves_verified_upload_but_returns1_for_evidence) ... ok
+test_atomic_replacement_preserves_exact_json_and_no_temporaries (test_cli_common.CommonTests.test_atomic_replacement_preserves_exact_json_and_no_temporaries) ... ok
+test_changed_package_hash_and_escape_are_rejected (test_cli_common.CommonTests.test_changed_package_hash_and_escape_are_rejected) ... ok
+test_helper_add_only_copy_and_unchanged_second_call (test_cli_common.CommonTests.test_helper_add_only_copy_and_unchanged_second_call) ... ok
+test_late_manifest_conflict_prevents_all_copies (test_cli_common.CommonTests.test_late_manifest_conflict_prevents_all_copies) ... ok
+test_writer_conflict_and_exception_release (test_cli_common.CommonTests.test_writer_conflict_and_exception_release) ... ok
+test_all_curated_scope_stage_paths_pass_publisher_policy (test_collector.CollectorTests.test_all_curated_scope_stage_paths_pass_publisher_policy) ... ok
+test_busy_nofit_writer_lock_blocks_archiving (test_collector.CollectorTests.test_busy_nofit_writer_lock_blocks_archiving) ... ok
+test_complete_two_runs_source_pairing_and_idempotence (test_collector.CollectorTests.test_complete_two_runs_source_pairing_and_idempotence) ... ok
+test_completed_nofit_all_48_unit_audits_preserved (test_collector.CollectorTests.test_completed_nofit_all_48_unit_audits_preserved) ... ok
+test_evaluation_fingerprint_binding_rejected (test_collector.CollectorTests.test_evaluation_fingerprint_binding_rejected) ... ok
+test_existing_nofit_namespace_without_latest_is_not_silently_skipped (test_collector.CollectorTests.test_existing_nofit_namespace_without_latest_is_not_silently_skipped) ... ok
+test_gzip_is_lossless_and_deterministic (test_collector.CollectorTests.test_gzip_is_lossless_and_deterministic) ... ok
+test_hash_mismatch_rejected_even_when_recorded_complete (test_collector.CollectorTests.test_hash_mismatch_rejected_even_when_recorded_complete) ... ok
+test_incomplete_nofit_rejected_before_archive_publication (test_collector.CollectorTests.test_incomplete_nofit_rejected_before_archive_publication) ... ok
+test_missing_mandatory_full_csv_fails_and_preserves_draft (test_collector.CollectorTests.test_missing_mandatory_full_csv_fails_and_preserves_draft) ... ok
+test_modified_existing_snapshot_never_overwritten (test_collector.CollectorTests.test_modified_existing_snapshot_never_overwritten) ... ok
+test_mutation_during_copy_rejected_before_snapshot_seal (test_collector.CollectorTests.test_mutation_during_copy_rejected_before_snapshot_seal) ... ok
+test_nofit_current_manifest_hash_is_required (test_collector.CollectorTests.test_nofit_current_manifest_hash_is_required) ... ok
+test_optional_cluster_manifest_binds_grouping_tables (test_collector.CollectorTests.test_optional_cluster_manifest_binds_grouping_tables) ... ok
+test_optional_smape_complete_hashes_and_explicit_incomplete_omission (test_collector.CollectorTests.test_optional_smape_complete_hashes_and_explicit_incomplete_omission) ... ok
+test_oversized_payload_is_lossless_split_without_dropping_rows (test_collector.CollectorTests.test_oversized_payload_is_lossless_split_without_dropping_rows) ... ok
+test_partial_recorded_run_rejected (test_collector.CollectorTests.test_partial_recorded_run_rejected) ... ok
+test_path_traversal_and_symlinks_rejected (test_collector.CollectorTests.test_path_traversal_and_symlinks_rejected) ... ok
+test_ready_preparation_metadata_hashes_without_reading_raw_caches (test_collector.CollectorTests.test_ready_preparation_metadata_hashes_without_reading_raw_caches) ... ok
+test_source_change_yields_new_snapshot_but_no_git_head_dependency (test_collector.CollectorTests.test_source_change_yields_new_snapshot_but_no_git_head_dependency) ... ok
+test_source_plan_stale_or_recursive_rejected (test_collector.CollectorTests.test_source_plan_stale_or_recursive_rejected) ... ok
+test_failed_push_reuses_local_commit_and_immutable_archive (test_integration.FullPublicationTests.test_failed_push_reuses_local_commit_and_immutable_archive) ... [main (root-commit) 6c2fc8b] Archive synthetic evidence
+ 248 files changed, 9498 insertions(+)
+ create mode 100644 .gitattributes
+ create mode 100644 .gitignore
+ create mode 100644 README_KO.md
+ create mode 100644 eweld/.gitattributes
+ create mode 100644 eweld/code/demo.py
+ create mode 100644 eweld/docs/experiment_records/.gitattributes
+ create mode 100644 eweld/docs/experiment_records/LATEST.json
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/INDEX.json
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/EXECUTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/EXECUTION_CONTRACT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/MASTER_DECISION.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/RUN_STATUS.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/SOURCE_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/TEST_RELEASE_GATE.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/TEST_SUPPORT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/TRAINING_COST.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/TRAIN_DEV_STATUS.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/calibration/CALIBRATION.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/calibration/COEFFICIENTS.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/evaluation/CLUSTER_SUMMARY.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/evaluation/CUSTOMER.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/evaluation/CUSTOMER_MONTH.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/evaluation/CUSTOMER_MONTH_SEED.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/evaluation/CUSTOMER_SEED.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/evaluation/METRICS.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/evaluation/MONTH_SUMMARY.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/evaluation/SEED_SUMMARY.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/evaluation/SUMMARY_64.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/evaluation/SUPPORT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/EXECUTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/EXECUTION_CONTRACT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/MASTER_DECISION.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/RUN_STATUS.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/SOURCE_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/TEST_RELEASE_GATE.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/TEST_SUPPORT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/TRAINING_COST.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/TRAIN_DEV_STATUS.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/calibration/CALIBRATION.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/calibration/COEFFICIENTS.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/evaluation/CLUSTER_SUMMARY.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/evaluation/CUSTOMER.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/evaluation/CUSTOMER_MONTH.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/evaluation/CUSTOMER_MONTH_SEED.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/evaluation/CUSTOMER_SEED.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/evaluation/METRICS.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/evaluation/MONTH_SUMMARY.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/evaluation/SEED_SUMMARY.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/evaluation/SUMMARY_64.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/evaluation/SUPPORT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/MANIFEST.json
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/ANALYSIS_CONTRACT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/COEFFICIENTS128.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/EVALUATION_CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/EXECUTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/INPUT_IDENTITIES.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/LATEST_SOURCE_POINTER.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/RUN_STATUS.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/SOURCE_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/evaluation/ACTIVATION.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/evaluation/CLUSTER_SUMMARY128.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/evaluation/CONTRASTS64.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/evaluation/CUSTOMER.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/evaluation/CUSTOMER_MONTH.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/evaluation/CUSTOMER_MONTH_SEED.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/evaluation/CUSTOMER_SEED.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/evaluation/EVALUATION.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/evaluation/MONTHLY_CONTRASTS768.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/evaluation/MONTHLY_SEVERE_CASES.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/evaluation/MONTH_SUMMARY384.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/evaluation/ORIGINAL_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/evaluation/SEED_MONTH_SEVERE_CASES.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/evaluation/SEVERE_CUSTOMERS.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/evaluation/SIZE1_SEED_SUMMARY96.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/evaluation/SIZE1_SUMMARY32.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/evaluation/SUPPORT_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_dlinear_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_dlinear_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_dlinear_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_dlinear_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_dlinear_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_dlinear_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_dlinear_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_dlinear_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_dlinear_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_itransformer_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_itransformer_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_itransformer_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_itransformer_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_itransformer_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_itransformer_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_itransformer_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_itransformer_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_itransformer_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nbeats_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nbeats_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nbeats_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nbeats_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nbeats_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nbeats_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nbeats_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nbeats_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nbeats_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nhits_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nhits_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nhits_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nhits_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nhits_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nhits_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nhits_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nhits_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nhits_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nlinear_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nlinear_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nlinear_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nlinear_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nlinear_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nlinear_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nlinear_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nlinear_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nlinear_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_patchtst_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_patchtst_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_patchtst_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_patchtst_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_patchtst_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_patchtst_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_patchtst_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_patchtst_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_patchtst_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_tide_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_tide_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_tide_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_tide_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_tide_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_tide_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_tide_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_tide_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_tide_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_tsmixer_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_tsmixer_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_tsmixer_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_tsmixer_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_tsmixer_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_tsmixer_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_tsmixer_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_tsmixer_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_tsmixer_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_dlinear_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_dlinear_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_dlinear_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_dlinear_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_dlinear_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_dlinear_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_dlinear_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_dlinear_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_dlinear_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_itransformer_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_itransformer_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_itransformer_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_itransformer_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_itransformer_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_itransformer_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_itransformer_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_itransformer_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_itransformer_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nbeats_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nbeats_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nbeats_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nbeats_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nbeats_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nbeats_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nbeats_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nbeats_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nbeats_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nhits_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nhits_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nhits_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nhits_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nhits_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nhits_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nhits_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nhits_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nhits_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nlinear_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nlinear_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nlinear_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nlinear_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nlinear_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nlinear_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nlinear_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nlinear_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nlinear_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_patchtst_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_patchtst_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_patchtst_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_patchtst_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_patchtst_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_patchtst_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_patchtst_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_patchtst_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_patchtst_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_tide_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_tide_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_tide_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_tide_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_tide_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_tide_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_tide_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_tide_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_tide_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_tsmixer_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_tsmixer_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_tsmixer_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_tsmixer_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_tsmixer_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_tsmixer_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_tsmixer_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_tsmixer_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_tsmixer_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/PREP_METADATA/CURRENT_PREPARATION_REFERENCE.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/PREP_METADATA/cohort.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/PREP_METADATA/partition/membership.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/PREP_METADATA/partition/partition_summary.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/PREP_METADATA/partition/stability_diagnostics.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/PREP_METADATA/preparation_identity.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/PREP_METADATA/preparation_manifest.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/PREP_METADATA/preparation_summary.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/README_KO.md
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/SOURCE_FILES.json
+ create mode 100644 tools/github_archive_v1/.gitattributes
+ create mode 100644 tools/github_archive_v1/00_ARCHIVE_AND_PUSH.ps1
+ create mode 100644 tools/github_archive_v1/00_READ_ME_FIRST_KO.md
+ create mode 100644 tools/github_archive_v1/01_PREVIEW.ps1
+ create mode 100644 tools/github_archive_v1/02_PUSH_RETRY.ps1
+ create mode 100644 tools/github_archive_v1/03_STATUS.ps1
+ create mode 100644 tools/github_archive_v1/GITHUB_ARCHIVE.ps1
+ create mode 100644 tools/github_archive_v1/PACKAGE_MANIFEST.json
+ create mode 100644 tools/github_archive_v1/payload/jeet_git_archive/__init__.py
+ create mode 100644 tools/github_archive_v1/payload/jeet_git_archive/cli.py
+ create mode 100644 tools/github_archive_v1/payload/jeet_git_archive/collector.py
+ create mode 100644 tools/github_archive_v1/payload/jeet_git_archive/common.py
+ create mode 100644 tools/github_archive_v1/payload/jeet_git_archive/publisher.py
+ create mode 100644 tools/github_archive_v1/tests/test_cli_common.py
+ create mode 100644 tools/github_archive_v1/tests/test_collector.py
+ create mode 100644 tools/github_archive_v1/tests/test_integration.py
+ create mode 100644 tools/github_archive_v1/tests/test_powershell_static.py
+ create mode 100644 tools/github_archive_v1/tests/test_publisher.py
+To /tmp/tmp9vs2sjh_/origin.git
+ ! [remote rejected] HEAD -> main (pre-receive hook declined)
+error: failed to push some refs to '/tmp/tmp9vs2sjh_/origin.git'
+To /tmp/tmp9vs2sjh_/origin.git
+ * [new branch]      HEAD -> main
+ok
+test_full_package_prepare_publish_repeat_and_source_change (test_integration.FullPublicationTests.test_full_package_prepare_publish_repeat_and_source_change) ... [main (root-commit) 494438a] Archive synthetic evidence
+ 248 files changed, 9498 insertions(+)
+ create mode 100644 .gitattributes
+ create mode 100644 .gitignore
+ create mode 100644 README_KO.md
+ create mode 100644 eweld/.gitattributes
+ create mode 100644 eweld/code/demo.py
+ create mode 100644 eweld/docs/experiment_records/.gitattributes
+ create mode 100644 eweld/docs/experiment_records/LATEST.json
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/INDEX.json
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/EXECUTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/EXECUTION_CONTRACT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/MASTER_DECISION.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/RUN_STATUS.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/SOURCE_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/TEST_RELEASE_GATE.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/TEST_SUPPORT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/TRAINING_COST.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/TRAIN_DEV_STATUS.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/calibration/CALIBRATION.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/calibration/COEFFICIENTS.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/evaluation/CLUSTER_SUMMARY.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/evaluation/CUSTOMER.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/evaluation/CUSTOMER_MONTH.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/evaluation/CUSTOMER_MONTH_SEED.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/evaluation/CUSTOMER_SEED.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/evaluation/METRICS.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/evaluation/MONTH_SUMMARY.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/evaluation/SEED_SUMMARY.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/evaluation/SUMMARY_64.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K3/evaluation/SUPPORT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/EXECUTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/EXECUTION_CONTRACT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/MASTER_DECISION.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/RUN_STATUS.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/SOURCE_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/TEST_RELEASE_GATE.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/TEST_SUPPORT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/TRAINING_COST.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/TRAIN_DEV_STATUS.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/calibration/CALIBRATION.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/calibration/COEFFICIENTS.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/evaluation/CLUSTER_SUMMARY.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/evaluation/CUSTOMER.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/evaluation/CUSTOMER_MONTH.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/evaluation/CUSTOMER_MONTH_SEED.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/evaluation/CUSTOMER_SEED.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/evaluation/METRICS.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/evaluation/MONTH_SUMMARY.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/evaluation/SEED_SUMMARY.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/evaluation/SUMMARY_64.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/K5/evaluation/SUPPORT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/MANIFEST.json
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/ANALYSIS_CONTRACT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/COEFFICIENTS128.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/EVALUATION_CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/EXECUTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/INPUT_IDENTITIES.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/LATEST_SOURCE_POINTER.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/RUN_STATUS.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/SOURCE_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/evaluation/ACTIVATION.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/evaluation/CLUSTER_SUMMARY128.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/evaluation/CONTRASTS64.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/evaluation/CUSTOMER.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/evaluation/CUSTOMER_MONTH.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/evaluation/CUSTOMER_MONTH_SEED.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/evaluation/CUSTOMER_SEED.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/evaluation/EVALUATION.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/evaluation/MONTHLY_CONTRASTS768.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/evaluation/MONTHLY_SEVERE_CASES.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/evaluation/MONTH_SUMMARY384.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/evaluation/ORIGINAL_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/evaluation/SEED_MONTH_SEVERE_CASES.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/evaluation/SEVERE_CUSTOMERS.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/evaluation/SIZE1_SEED_SUMMARY96.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/evaluation/SIZE1_SUMMARY32.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/evaluation/SUPPORT_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_dlinear_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_dlinear_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_dlinear_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_dlinear_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_dlinear_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_dlinear_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_dlinear_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_dlinear_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_dlinear_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_itransformer_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_itransformer_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_itransformer_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_itransformer_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_itransformer_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_itransformer_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_itransformer_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_itransformer_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_itransformer_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nbeats_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nbeats_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nbeats_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nbeats_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nbeats_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nbeats_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nbeats_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nbeats_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nbeats_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nhits_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nhits_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nhits_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nhits_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nhits_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nhits_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nhits_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nhits_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nhits_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nlinear_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nlinear_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nlinear_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nlinear_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nlinear_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nlinear_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nlinear_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nlinear_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_nlinear_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_patchtst_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_patchtst_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_patchtst_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_patchtst_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_patchtst_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_patchtst_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_patchtst_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_patchtst_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_patchtst_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_tide_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_tide_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_tide_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_tide_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_tide_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_tide_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_tide_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_tide_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_tide_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_tsmixer_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_tsmixer_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_tsmixer_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_tsmixer_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_tsmixer_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_tsmixer_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_tsmixer_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_tsmixer_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K3_tsmixer_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_dlinear_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_dlinear_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_dlinear_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_dlinear_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_dlinear_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_dlinear_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_dlinear_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_dlinear_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_dlinear_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_itransformer_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_itransformer_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_itransformer_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_itransformer_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_itransformer_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_itransformer_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_itransformer_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_itransformer_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_itransformer_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nbeats_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nbeats_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nbeats_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nbeats_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nbeats_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nbeats_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nbeats_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nbeats_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nbeats_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nhits_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nhits_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nhits_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nhits_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nhits_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nhits_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nhits_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nhits_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nhits_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nlinear_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nlinear_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nlinear_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nlinear_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nlinear_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nlinear_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nlinear_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nlinear_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_nlinear_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_patchtst_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_patchtst_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_patchtst_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_patchtst_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_patchtst_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_patchtst_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_patchtst_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_patchtst_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_patchtst_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_tide_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_tide_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_tide_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_tide_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_tide_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_tide_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_tide_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_tide_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_tide_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_tsmixer_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_tsmixer_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_tsmixer_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_tsmixer_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_tsmixer_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_tsmixer_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_tsmixer_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_tsmixer_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/NOFIT_SIZE1/unit_audits/K5_tsmixer_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/PREP_METADATA/CURRENT_PREPARATION_REFERENCE.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/PREP_METADATA/cohort.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/PREP_METADATA/partition/membership.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/PREP_METADATA/partition/partition_summary.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/PREP_METADATA/partition/stability_diagnostics.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/PREP_METADATA/preparation_identity.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/PREP_METADATA/preparation_manifest.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/PREP_METADATA/preparation_summary.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/README_KO.md
+ create mode 100644 eweld/docs/experiment_records/snapshot_28fdff26fa12927604df/SOURCE_FILES.json
+ create mode 100644 tools/github_archive_v1/.gitattributes
+ create mode 100644 tools/github_archive_v1/00_ARCHIVE_AND_PUSH.ps1
+ create mode 100644 tools/github_archive_v1/00_READ_ME_FIRST_KO.md
+ create mode 100644 tools/github_archive_v1/01_PREVIEW.ps1
+ create mode 100644 tools/github_archive_v1/02_PUSH_RETRY.ps1
+ create mode 100644 tools/github_archive_v1/03_STATUS.ps1
+ create mode 100644 tools/github_archive_v1/GITHUB_ARCHIVE.ps1
+ create mode 100644 tools/github_archive_v1/PACKAGE_MANIFEST.json
+ create mode 100644 tools/github_archive_v1/payload/jeet_git_archive/__init__.py
+ create mode 100644 tools/github_archive_v1/payload/jeet_git_archive/cli.py
+ create mode 100644 tools/github_archive_v1/payload/jeet_git_archive/collector.py
+ create mode 100644 tools/github_archive_v1/payload/jeet_git_archive/common.py
+ create mode 100644 tools/github_archive_v1/payload/jeet_git_archive/publisher.py
+ create mode 100644 tools/github_archive_v1/tests/test_cli_common.py
+ create mode 100644 tools/github_archive_v1/tests/test_collector.py
+ create mode 100644 tools/github_archive_v1/tests/test_integration.py
+ create mode 100644 tools/github_archive_v1/tests/test_powershell_static.py
+ create mode 100644 tools/github_archive_v1/tests/test_publisher.py
+To /tmp/tmp1qvvirkb/origin.git
+ * [new branch]      HEAD -> main
+Everything up-to-date
+[main 0293089] Archive synthetic evidence
+ 225 files changed, 5947 insertions(+), 4 deletions(-)
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/INDEX.json
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K3/EXECUTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K3/EXECUTION_CONTRACT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K3/MASTER_DECISION.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K3/RUN_STATUS.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K3/SOURCE_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K3/TEST_RELEASE_GATE.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K3/TEST_SUPPORT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K3/TRAINING_COST.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K3/TRAIN_DEV_STATUS.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K3/calibration/CALIBRATION.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K3/calibration/COEFFICIENTS.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K3/evaluation/CLUSTER_SUMMARY.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K3/evaluation/CUSTOMER.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K3/evaluation/CUSTOMER_MONTH.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K3/evaluation/CUSTOMER_MONTH_SEED.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K3/evaluation/CUSTOMER_SEED.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K3/evaluation/METRICS.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K3/evaluation/MONTH_SUMMARY.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K3/evaluation/SEED_SUMMARY.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K3/evaluation/SUMMARY_64.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K3/evaluation/SUPPORT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K5/EXECUTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K5/EXECUTION_CONTRACT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K5/MASTER_DECISION.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K5/RUN_STATUS.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K5/SOURCE_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K5/TEST_RELEASE_GATE.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K5/TEST_SUPPORT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K5/TRAINING_COST.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K5/TRAIN_DEV_STATUS.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K5/calibration/CALIBRATION.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K5/calibration/COEFFICIENTS.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K5/evaluation/CLUSTER_SUMMARY.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K5/evaluation/CUSTOMER.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K5/evaluation/CUSTOMER_MONTH.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K5/evaluation/CUSTOMER_MONTH_SEED.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K5/evaluation/CUSTOMER_SEED.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K5/evaluation/METRICS.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K5/evaluation/MONTH_SUMMARY.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K5/evaluation/SEED_SUMMARY.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K5/evaluation/SUMMARY_64.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/K5/evaluation/SUPPORT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/MANIFEST.json
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/ANALYSIS_CONTRACT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/COEFFICIENTS128.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/EVALUATION_CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/EXECUTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/INPUT_IDENTITIES.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/LATEST_SOURCE_POINTER.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/RUN_STATUS.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/SOURCE_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/evaluation/ACTIVATION.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/evaluation/CLUSTER_SUMMARY128.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/evaluation/CONTRASTS64.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/evaluation/CUSTOMER.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/evaluation/CUSTOMER_MONTH.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/evaluation/CUSTOMER_MONTH_SEED.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/evaluation/CUSTOMER_SEED.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/evaluation/EVALUATION.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/evaluation/MONTHLY_CONTRASTS768.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/evaluation/MONTHLY_SEVERE_CASES.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/evaluation/MONTH_SUMMARY384.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/evaluation/ORIGINAL_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/evaluation/SEED_MONTH_SEVERE_CASES.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/evaluation/SEVERE_CUSTOMERS.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/evaluation/SIZE1_SEED_SUMMARY96.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/evaluation/SIZE1_SUMMARY32.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/evaluation/SUPPORT_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_dlinear_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_dlinear_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_dlinear_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_dlinear_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_dlinear_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_dlinear_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_dlinear_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_dlinear_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_dlinear_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_itransformer_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_itransformer_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_itransformer_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_itransformer_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_itransformer_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_itransformer_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_itransformer_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_itransformer_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_itransformer_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_nbeats_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_nbeats_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_nbeats_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_nbeats_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_nbeats_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_nbeats_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_nbeats_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_nbeats_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_nbeats_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_nhits_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_nhits_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_nhits_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_nhits_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_nhits_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_nhits_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_nhits_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_nhits_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_nhits_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_nlinear_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_nlinear_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_nlinear_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_nlinear_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_nlinear_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_nlinear_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_nlinear_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_nlinear_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_nlinear_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_patchtst_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_patchtst_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_patchtst_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_patchtst_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_patchtst_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_patchtst_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_patchtst_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_patchtst_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_patchtst_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_tide_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_tide_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_tide_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_tide_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_tide_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_tide_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_tide_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_tide_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_tide_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_tsmixer_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_tsmixer_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_tsmixer_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_tsmixer_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_tsmixer_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_tsmixer_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_tsmixer_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_tsmixer_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K3_tsmixer_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_dlinear_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_dlinear_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_dlinear_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_dlinear_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_dlinear_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_dlinear_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_dlinear_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_dlinear_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_dlinear_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_itransformer_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_itransformer_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_itransformer_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_itransformer_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_itransformer_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_itransformer_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_itransformer_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_itransformer_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_itransformer_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_nbeats_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_nbeats_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_nbeats_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_nbeats_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_nbeats_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_nbeats_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_nbeats_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_nbeats_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_nbeats_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_nhits_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_nhits_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_nhits_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_nhits_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_nhits_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_nhits_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_nhits_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_nhits_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_nhits_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_nlinear_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_nlinear_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_nlinear_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_nlinear_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_nlinear_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_nlinear_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_nlinear_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_nlinear_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_nlinear_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_patchtst_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_patchtst_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_patchtst_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_patchtst_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_patchtst_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_patchtst_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_patchtst_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_patchtst_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_patchtst_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_tide_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_tide_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_tide_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_tide_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_tide_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_tide_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_tide_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_tide_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_tide_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_tsmixer_seed123/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_tsmixer_seed123/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_tsmixer_seed123/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_tsmixer_seed42/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_tsmixer_seed42/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_tsmixer_seed42/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_tsmixer_seed777/CURRENT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_tsmixer_seed777/OFFICIAL_RECONSTRUCTION_AUDIT.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/NOFIT_SIZE1/unit_audits/K5_tsmixer_seed777/UNIT_MANIFEST.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/PREP_METADATA/CURRENT_PREPARATION_REFERENCE.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/PREP_METADATA/cohort.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/PREP_METADATA/partition/membership.csv.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/PREP_METADATA/partition/partition_summary.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/PREP_METADATA/partition/stability_diagnostics.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/PREP_METADATA/preparation_identity.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/PREP_METADATA/preparation_manifest.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/PREP_METADATA/preparation_summary.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/README_KO.md
+ create mode 100644 eweld/docs/experiment_records/snapshot_c1f86f36299b96ea8cde/SOURCE_FILES.json
+To /tmp/tmp1qvvirkb/origin.git
+   494438a..0293089  HEAD -> main
+ok
+test_all_published_actions_have_exact_wrappers (test_powershell_static.PowerShellStaticTests.test_all_published_actions_have_exact_wrappers) ... ok
+test_all_scripts_ascii_for_windows_powershell_decoding (test_powershell_static.PowerShellStaticTests.test_all_scripts_ascii_for_windows_powershell_decoding) ... ok
+test_evidence_uses_unique_files_and_temp_fallback (test_powershell_static.PowerShellStaticTests.test_evidence_uses_unique_files_and_temp_fallback) ... ok
+test_main_uses_agreed_cli_root_and_repository (test_powershell_static.PowerShellStaticTests.test_main_uses_agreed_cli_root_and_repository) ... ok
+test_manifest_and_native_parser_run_before_python (test_powershell_static.PowerShellStaticTests.test_manifest_and_native_parser_run_before_python) ... ok
+test_native_exit_is_captured_immediately_and_not_hidden (test_powershell_static.PowerShellStaticTests.test_native_exit_is_captured_immediately_and_not_hidden) ... ok
+test_no_git_data_or_environment_mutation_in_powershell (test_powershell_static.PowerShellStaticTests.test_no_git_data_or_environment_mutation_in_powershell) ... ok
+test_no_gpu_process_checks_or_credential_dump (test_powershell_static.PowerShellStaticTests.test_no_gpu_process_checks_or_credential_dump) ... ok
+test_only_process_environment_is_changed_and_restored (test_powershell_static.PowerShellStaticTests.test_only_process_environment_is_changed_and_restored) ... ok
+test_final_receipt_failure_preserves_verified_upload_facts (test_publisher.GitFixture.test_final_receipt_failure_preserves_verified_upload_facts) ... [main (root-commit) cdb9cde] Archive EWELD source and verified experiment evidence
+ 6 files changed, 9 insertions(+)
+ create mode 100644 .gitattributes
+ create mode 100644 .gitignore
+ create mode 100644 README_KO.md
+ create mode 100644 eweld/.gitattributes
+ create mode 100644 eweld/SOURCE_PROVENANCE.json
+ create mode 100644 eweld/code/core.py
+To /tmp/tmp56fu443t/origin.git
+ * [new branch]      HEAD -> main
+ok
+test_first_save_exact_bytes_and_second_run_no_new_commit (test_publisher.GitFixture.test_first_save_exact_bytes_and_second_run_no_new_commit) ... [main (root-commit) ba2177c] Archive EWELD source and verified experiment evidence
+ 8 files changed, 10 insertions(+)
+ create mode 100644 .gitattributes
+ create mode 100644 .gitignore
+ create mode 100644 README_KO.md
+ create mode 100644 eweld/.gitattributes
+ create mode 100644 eweld/SOURCE_PROVENANCE.json
+ create mode 100644 eweld/code/core.py
+ create mode 100644 eweld/docs/experiment_records/.gitattributes
+ create mode 100644 eweld/docs/experiment_records/snapshot_12345/metrics.csv.gz
+To /tmp/tmpgs_yz2_8/origin.git
+ * [new branch]      HEAD -> main
+Everything up-to-date
+ok
+test_git_text_conversion_rejected_before_commit (test_publisher.GitFixture.test_git_text_conversion_rejected_before_commit) ... ok
+test_gzip_json_and_chunk_archive_supported_even_when_ignored (test_publisher.GitFixture.test_gzip_json_and_chunk_archive_supported_even_when_ignored) ... [main (root-commit) 6c5478d] Archive EWELD source and verified experiment evidence
+ 8 files changed, 9 insertions(+)
+ create mode 100644 .gitattributes
+ create mode 100644 .gitignore
+ create mode 100644 README_KO.md
+ create mode 100644 eweld/.gitattributes
+ create mode 100644 eweld/SOURCE_PROVENANCE.json
+ create mode 100644 eweld/code/core.py
+ create mode 100644 eweld/docs/experiment_records/snapshot_x/audit.json.gz
+ create mode 100644 eweld/docs/experiment_records/snapshot_x/large.csv.part0001.gz
+To /tmp/tmpauqyw0vr/origin.git
+ * [new branch]      HEAD -> main
+ok
+test_ignored_source_is_reported_without_force_adding (test_publisher.GitFixture.test_ignored_source_is_reported_without_force_adding) ... ok
+test_index_change_after_plan_is_preserved_and_rejected (test_publisher.GitFixture.test_index_change_after_plan_is_preserved_and_rejected) ... ok
+test_modified_added_deleted_sources_are_published (test_publisher.GitFixture.test_modified_added_deleted_sources_are_published) ... [main (root-commit) 630105b] Archive EWELD source and verified experiment evidence
+ 6 files changed, 9 insertions(+)
+ create mode 100644 .gitattributes
+ create mode 100644 .gitignore
+ create mode 100644 README_KO.md
+ create mode 100644 eweld/.gitattributes
+ create mode 100644 eweld/SOURCE_PROVENANCE.json
+ create mode 100644 eweld/code/core.py
+To /tmp/tmpdd_8_3pn/origin.git
+ * [new branch]      HEAD -> main
+[main 6fb5a99] Archive EWELD source and verified experiment evidence
+ 3 files changed, 2 insertions(+), 2 deletions(-)
+ delete mode 100644 README_KO.md
+ create mode 100644 eweld/scripts/NEW.ps1
+To /tmp/tmpdd_8_3pn/origin.git
+   630105b..6fb5a99  HEAD -> main
+ok
+test_package_sources_have_no_self_blocking_secret_or_type (test_publisher.GitFixture.test_package_sources_have_no_self_blocking_secret_or_type) ... ok
+test_push_failure_preserves_local_commit (test_publisher.GitFixture.test_push_failure_preserves_local_commit) ... [main (root-commit) 3567b54] Archive EWELD source and verified experiment evidence
+ 6 files changed, 9 insertions(+)
+ create mode 100644 .gitattributes
+ create mode 100644 .gitignore
+ create mode 100644 README_KO.md
+ create mode 100644 eweld/.gitattributes
+ create mode 100644 eweld/SOURCE_PROVENANCE.json
+ create mode 100644 eweld/code/core.py
+To /tmp/tmpj98od0xc/origin.git
+ ! [remote rejected] HEAD -> main (pre-receive hook declined)
+error: failed to push some refs to '/tmp/tmpj98od0xc/origin.git'
+ok
+test_raw_pre_staged_file_is_rejected_preserving_index (test_publisher.GitFixture.test_raw_pre_staged_file_is_rejected_preserving_index) ... ok
+test_remote_ahead_stops_before_staging_without_history_changes (test_publisher.GitFixture.test_remote_ahead_stops_before_staging_without_history_changes) ... [main (root-commit) 3567b54] Archive EWELD source and verified experiment evidence
+ 6 files changed, 9 insertions(+)
+ create mode 100644 .gitattributes
+ create mode 100644 .gitignore
+ create mode 100644 README_KO.md
+ create mode 100644 eweld/.gitattributes
+ create mode 100644 eweld/SOURCE_PROVENANCE.json
+ create mode 100644 eweld/code/core.py
+To /tmp/tmpxh7ceg18/origin.git
+ * [new branch]      HEAD -> main
+ok
+test_removed_raw_file_in_outgoing_history_is_rejected (test_publisher.GitFixture.test_removed_raw_file_in_outgoing_history_is_rejected) ... ok
+test_secret_and_large_new_file_are_not_uploaded (test_publisher.GitFixture.test_secret_and_large_new_file_are_not_uploaded) ... ok
+test_source_change_after_plan_stops_before_staging (test_publisher.GitFixture.test_source_change_after_plan_stops_before_staging) ... ok
+test_successful_push_failed_readback_is_verification_pending (test_publisher.GitFixture.test_successful_push_failed_readback_is_verification_pending) ... [main (root-commit) 3567b54] Archive EWELD source and verified experiment evidence
+ 6 files changed, 9 insertions(+)
+ create mode 100644 .gitattributes
+ create mode 100644 .gitignore
+ create mode 100644 README_KO.md
+ create mode 100644 eweld/.gitattributes
+ create mode 100644 eweld/SOURCE_PROVENANCE.json
+ create mode 100644 eweld/code/core.py
+To /tmp/tmp2jkij49d/origin.git
+ * [new branch]      HEAD -> main
+ok
+test_unknown_pre_staged_file_is_rejected_without_index_change (test_publisher.GitFixture.test_unknown_pre_staged_file_is_rejected_without_index_change) ... ok
+test_exact_remote_only_no_credentials_logged (test_publisher.PolicyTests.test_exact_remote_only_no_credentials_logged) ... ok
+test_path_allowlist_separates_source_and_curated_evidence (test_publisher.PolicyTests.test_path_allowlist_separates_source_and_curated_evidence) ... ok
+
+----------------------------------------------------------------------
+Ran 68 tests in 13.043s
+
+OK

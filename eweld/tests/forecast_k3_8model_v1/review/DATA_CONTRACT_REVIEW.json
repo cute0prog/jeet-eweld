@@ -1,0 +1,86 @@
+{
+  "status": "PURE_SYNTHETIC_FIXTURE_PASS",
+  "tests_run": 16,
+  "tests_passed": 16,
+  "test_wall_seconds": 0.463,
+  "fixture_customers": [
+    "U1",
+    "U2",
+    "U10"
+  ],
+  "strict_identity_check": false,
+  "fixed_protocol_checked": true,
+  "fixture_pretest_calendar": [
+    "2018-01-01",
+    "2021-01-01"
+  ],
+  "fixture_test_calendar": [
+    "2021-01-01",
+    "2022-01-01"
+  ],
+  "actual_eweld_raw_or_prepared_data_read": false,
+  "model_fit_or_cuda_operation": false,
+  "windows_execution": false,
+  "cases": [
+    "test_01_test_values_and_keys_are_sealed_in_pretest_reader",
+    "test_02_history95_keeps_479_and_rejects_478_released_hours",
+    "test_03_observed_zero_and_signed_targets_preserved_missing_target_rejected",
+    "test_04_fixed_roles_daily_origins_and_target_boundaries",
+    "test_05_numeric_channel_order_and_all_eight_model_order",
+    "test_06_multivariate_origin_union_preserves_all_univariate_scoring_keys",
+    "test_07_counter_sampler_resumes_exactly_without_hidden_rng_state",
+    "test_08_inactive_channel_history_is_bound_by_multivariate_semantic_digest",
+    "test_09_missing_seasonal_lags_are_na_without_reducing_neural_keys",
+    "test_10_first_fixed_seven_days_use_role_calendar_not_first_seven_rows",
+    "test_11_unavailable_storage_and_hourly_identity_corruption_rejected",
+    "test_12_exact_bank_and_prediction_load_without_model_runtime",
+    "test_13_mutated_prediction_bytes_rejected_even_when_npz_still_parses",
+    "test_14_wrong_exact_keys_and_targets_rejected_despite_self_consistent_file_hash",
+    "test_15_bank_rejects_wrong_job_role_input_channel_order_or_customer_support",
+    "test_16_inner_customer_unit_fingerprint_and_nonfinite_predictions_rejected"
+  ],
+  "reviewed_files": [
+    {
+      "path": "jeet_forecast_v1/data.py",
+      "sha256": "38e4f965718e5d3535ec0d464c754bbb52437dce76aa017871567325d2853213",
+      "bytes": 18549
+    },
+    {
+      "path": "jeet_forecast_v1/predictions.py",
+      "sha256": "70ae2acabe13391f2da69fd8a21fff1b9654faad764e099c515cff2ff047b865",
+      "bytes": 6862
+    },
+    {
+      "path": "jeet_forecast_v1/worker.py",
+      "sha256": "a65c81cfdb44bf9b3072c76c8bfee9e77cecb1492603ed1e64120f99977b7108",
+      "bytes": 3957
+    },
+    {
+      "path": "jeet_forecast_v1/common.py",
+      "sha256": "268d01745a1353994787736462c4d250f26a91f7d35459e39d1d8333ae2e6d5d",
+      "bytes": 4287
+    },
+    {
+      "path": "jeet_forecast_v1/runtime.py",
+      "sha256": "84c5c2c99923db89932f8611f185db506cf9b2f36f75a8dc8755e6806532e700",
+      "bytes": 111931
+    }
+  ],
+  "worker_source_review": {
+    "train_inputs_allow_test": false,
+    "selection_inputs_allow_test": false,
+    "only_prediction_test_worker_opens_test": true,
+    "train_monitor_data_identity_checked": true,
+    "technical_monitor_and_predictions_first_calendar_days": 7
+  },
+  "limitations": [
+    "Synthetic three-customer fixture uses strict=False; it cannot validate actual 156-member hashes/cohort or Windows/CUDA runtime.",
+    "Prediction hash integrity and exact keys tested; no actual neural model outputs generated."
+  ],
+  "fixture_source": {
+    "path": "test_data_contract.py",
+    "sha256": "a0f8412fa81b4de38fd2af70947795bc1361ad9f8aba271cd6ec8aa061e52cd2",
+    "bytes": 21916
+  },
+  "packaged_fixture_path": "eweld/tests/forecast_k3_8model_v1/test_data_contract.py"
+}

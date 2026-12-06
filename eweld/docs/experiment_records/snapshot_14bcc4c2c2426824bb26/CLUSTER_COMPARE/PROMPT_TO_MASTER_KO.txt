@@ -1,0 +1,11 @@
+﻿Master 검토 요청: EWELD 세 기법 K5 grouping 비교
+
+00) MASTER_REVIEW_KO.md(또는 REPORT.html), AUDIT.json, RESULT.json을 먼저 확인하십시오.
+01) 상태=COMPARISON_COMPLETE_PENDING_MASTER_REVIEW; audit=PASS; 최종 선택 미실시.
+02) 동일 pretest 156개 업체의 2018–2019 W168. 현재 K3=66/48/42는 보존합니다.
+03) 원본 최종 세 기법: Spectral NN20, row-z KMeans, correlation K-medoids. 모두 직접 K5.
+04) 대표 seed42 고정, seeds123/777 진단. 원본5seed ARI 대표선정과 다른 외부자료용 비교 조건입니다.
+05) minimum20을 만족하는지 검토하고, 미충족(예:18) 채택은 명시적 예외 여부/사유를 남겨주십시오.
+06) tables/customer_memberships_seed42.csv에 업체별 네 partition(K3+K5세기법)이 있습니다.
+07) 구조 비교이므로 forecasting 성능의 clustering 강건성 검증으로 해석하지 마십시오.
+08) 방법/K/seed와 허용 기준을 결정해 다음 실행 지시서로 보내주십시오. 자동 활성화/학습을 수행하지 않았습니다.

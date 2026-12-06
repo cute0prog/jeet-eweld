@@ -1,0 +1,9 @@
+﻿model,historical_Global_cap,new_local_cap,local_fit_count,local_cap_hit_count,local_monitor_early_stop_count,local_ledger_wall_seconds,local_ledger_fit_seconds,jobs_with_unmeasured_failed_tail,cap_was_automatically_increased,proven_EWELD_optimal_budget
+dlinear,5000,2000,45,40,5,1801.5271162977442,1508.811778598465,1,False,False
+nlinear,5000,2000,45,30,15,1750.5420750034973,1460.1818888038397,1,False,False
+tide,9000,3000,45,11,34,2684.6196707952768,2378.2737338999286,0,False,False
+tsmixer,7000,3000,45,18,27,2451.7106190016493,2156.347000799142,0,False,False
+itransformer,5000,3000,45,26,19,4101.49203499686,3789.4579900009558,1,False,False
+patchtst,10000,4500,45,14,31,6310.807061901316,6005.098744399846,1,False,False
+nbeats,9000,4000,45,29,16,4789.277843799442,4469.472796199843,0,False,False
+nhits,9000,4000,45,28,17,4666.218232700601,4342.612817198969,0,False,False

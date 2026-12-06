@@ -1,0 +1,19 @@
+{
+  "analysis_fingerprint": "c6d0a0ca701f2b42d7ab1c95ee84cb3ee88de854e7908f443eac3f0390103f66",
+  "analysis_variant": "size_factor_one",
+  "at": "2026-12-06T06:24:46+00:00",
+  "audit_relative_path": "invocations/20261206T061342344883Z_681733a7/EXECUTION_AUDIT.json",
+  "completed_units": 48,
+  "computed_units_this_call": 48,
+  "cost_scope": "CPU I/O, saved prediction mixing, metrics, audits; not zero-cost computation.",
+  "evaluation_relative_path": "evaluations/20261206T061342344883Z_681733a7",
+  "expected_units": 48,
+  "failure_count_this_call": 0,
+  "invocation": "20261206T061342344883Z_681733a7",
+  "new_forward_calls": 0,
+  "new_training_calls": 0,
+  "reused_units_this_call": 0,
+  "schema": "JEET_SIZE1_RUN_STATUS_V1",
+  "status": "COMPLETE",
+  "wall_seconds_this_call": 773.9102956997231
+}

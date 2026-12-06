@@ -1,0 +1,100 @@
+{
+  "schema": "JEET_EWELD_NOFIT_DIAGNOSTIC_AUDIT_V1",
+  "status": "PASS",
+  "at": "2026-12-05T13:30:16+00:00",
+  "scope": "existing K3 prediction/cache identity, exact target keys, 80-output error decomposition reconciliation",
+  "diagnostic_fingerprint": "ac3b7172f07ad3226259674ec3864d420a1b85a4722582876c8d82f1fb702efd",
+  "source_execution_fingerprint": "826ed2c65a037a1f92bd70211f02b73f17e9a20931861410b53132cb3414fd94",
+  "customers": 153,
+  "seeds": [
+    42,
+    123,
+    777
+  ],
+  "models": [
+    "dlinear",
+    "nlinear",
+    "tide",
+    "tsmixer",
+    "itransformer",
+    "patchtst",
+    "nbeats",
+    "nhits"
+  ],
+  "neural_summary_rows": 64,
+  "model_annotated_naive_summary_rows": 16,
+  "customer_seed_output_blocks": 36720,
+  "cross_bin_rows": 440640,
+  "source_controls_unchanged": true,
+  "source_npz_hashes_verified_on_read_or_resume": true,
+  "actual_key_target_values_equal": true,
+  "TRAIN_only_thresholds": true,
+  "full_original_denominators_preserved": true,
+  "fit_count": 0,
+  "model_predict_count": 0,
+  "source_values_modified": false,
+  "not_a_new_full_model_scientific_audit": true,
+  "monthly_and_seed_tables": "copied_existing_verified_tables",
+  "outputs": {
+    "ALL_CUSTOMER_TARGET_FACTS.csv": {
+      "sha256": "372587b71b60449835abea00367d9b338126981eff607b85493fc9d7bab5e6f3",
+      "bytes": 26454
+    },
+    "CUSTOMER_SEED_METRIC_RECONCILIATION.csv": {
+      "sha256": "e315ffe4a5db25753866b9960ccacabe1561e00f022484945a357e4a3587428c",
+      "bytes": 8625904
+    },
+    "DIAGNOSTIC_METRICS.csv": {
+      "sha256": "89af35618eaed9aef057316bc78867c2edbc84793e3d69255f1a68e6e3e3a764",
+      "bytes": 23350
+    },
+    "DIAGNOSTIC_REPORT_KO.md": {
+      "sha256": "e589c19ea1bdff5d38f3cf76e24ccc5fb7e1fe5227fa30c4cb13f45a691abcf7",
+      "bytes": 4269
+    },
+    "DIAGNOSTIC_TARGET_PREDICTION_BINS.csv": {
+      "sha256": "2745b1e97d7ee497203f35a91a459aa8d62256732ce67a904ea2c7648780385c",
+      "bytes": 224107465
+    },
+    "METRIC_RECONCILIATION.csv": {
+      "sha256": "765e66db74ea5e163e9cb81e58553382ce71902884457a9cdf6b1bb8ccdca016",
+      "bytes": 17474
+    },
+    "NAIVE_PERFECT_CUSTOMER_FACTS.csv": {
+      "sha256": "fb596f34c8d28c4a064ef30767c6265da0dd1b2e804c5310f24a3075bf354553",
+      "bytes": 943
+    },
+    "SMAPE_MAE_CONTRIBUTION.csv": {
+      "sha256": "a70f47c01cb9dc4c6e0606ac8031257ffca2091be29726cf443eeb2e401c642b",
+      "bytes": 409256
+    },
+    "SOURCE_CLUSTER_SUMMARY.csv": {
+      "sha256": "d9102f128c8ed840bfaeda6934ce73aaad34773cc41b561fcc1ae8a7e66bc473",
+      "bytes": 76032
+    },
+    "SOURCE_MONTH_SUMMARY.csv": {
+      "sha256": "588a647dd14f1be567d1c357941a8165229ded2412de45dd7865c4f2eafe6a41",
+      "bytes": 335184
+    },
+    "SOURCE_SEED_SUMMARY.csv": {
+      "sha256": "0e4a976744192cdba5140f031df553a752d0d7dfe12ae539e4798966829b4c81",
+      "bytes": 79715
+    },
+    "TARGET_BIN_GAP_VS_NAIVE.csv": {
+      "sha256": "8aaaf72a674af47748065d39e860ae7ff7e98867d87ffbff291b6af9b8dec26c",
+      "bytes": 158792
+    },
+    "TRAIN_P10_THRESHOLDS.csv": {
+      "sha256": "05b330867039eb26529e3ea0f9a8c972eb3efe38f77c0fa12f4763a3946acede",
+      "bytes": 40760
+    },
+    "TSMIXER_CUSTOMER_ARRAY_EQUALITY.csv": {
+      "sha256": "24b6529f23deee1fb92646f73a3b3a5d0355734b4d8c15708dcd074b29203d3b",
+      "bytes": 256201
+    },
+    "TSMIXER_TRANSFER_AND_SHRINKAGE.csv": {
+      "sha256": "f8b87170b5174fe9932f93f7e522c6e7fc4d1091fa7d3742563b5653f33c7167",
+      "bytes": 5252
+    }
+  }
+}

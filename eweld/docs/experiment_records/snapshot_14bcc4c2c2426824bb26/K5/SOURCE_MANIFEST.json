@@ -1,0 +1,144 @@
+{
+  "fingerprint": "4f8e9c83983239dec5a6a16e224f0d255caa8876f4650e7f59297ebb68dbc330",
+  "files": [
+    {
+      "path": "__init__.py",
+      "sha256": "035be898b873f4f6b4197d54721c1227eddde6f0e98d17bfd4d2e70f62ecce0a",
+      "bytes": 124
+    },
+    {
+      "path": "audit.py",
+      "sha256": "c043d513ae8efee99bba8813527dbaf46cef826771306f2112b78f74a0f20d20",
+      "bytes": 15550
+    },
+    {
+      "path": "cli.py",
+      "sha256": "4e7b0e02d1811f47b6b0fff298ae93c204142e61d7fb85f32f81eb99be6bdea1",
+      "bytes": 9448
+    },
+    {
+      "path": "common.py",
+      "sha256": "ef8eb99edca9ca94a3ae7127a50d6e486d5068e606166abffae22125422ad269",
+      "bytes": 4334
+    },
+    {
+      "path": "comparison_k3.py",
+      "sha256": "812db81e2a24af12e63a309dca442956b581cc226f092f46373a780d44695ec8",
+      "bytes": 26476
+    },
+    {
+      "path": "coordinator.py",
+      "sha256": "f91539ae6bc3ccbb44f80f63711421055251df8025889192ccf819c934f682bd",
+      "bytes": 51398
+    },
+    {
+      "path": "data.py",
+      "sha256": "ec514c28b89574377a79671bd1a2dafe54157302082b32775e582b26562b50fa",
+      "bytes": 22748
+    },
+    {
+      "path": "diagnostic_k5.py",
+      "sha256": "eb1858fb1b6df68c25fbc2b9a38c2212919fdf382214dca4b5949f6c5b187109",
+      "bytes": 13791
+    },
+    {
+      "path": "evaluation.py",
+      "sha256": "72436009d1ea67d18f79bf81f03bccc42c542a5a232f2ceb3bbb350854e7983b",
+      "bytes": 28345
+    },
+    {
+      "path": "global_reuse.py",
+      "sha256": "94dd874800f19a507a4ff6655d9f7a108c46c6244fdfd6be7119a7acf5727227",
+      "bytes": 34123
+    },
+    {
+      "path": "predictions.py",
+      "sha256": "21e889922f035dd1164271bb80899a2c7d2d22ed43498c2ef04ae3ea773df75d",
+      "bytes": 6984
+    },
+    {
+      "path": "protocol.py",
+      "sha256": "94ba1c04ae9880516ce05866f0a7388b1234f299ea4e70bfa138206955f3ab52",
+      "bytes": 30029
+    },
+    {
+      "path": "reporting.py",
+      "sha256": "3d30469ff20d22cfaf354fbb655499c1dbb0b6bce3234180d61b32047bc04272",
+      "bytes": 37310
+    },
+    {
+      "path": "reuse.py",
+      "sha256": "13a43797a24f7b514f9e0e4a4d74a5a098ee5a3fea05a202055fe4429dbf2572",
+      "bytes": 8333
+    },
+    {
+      "path": "runtime.py",
+      "sha256": "c27fe40fd5c668a33b556a0f2bd737f7cf6c84eec696fc87523fa9ec81cfc6d6",
+      "bytes": 114854
+    },
+    {
+      "path": "shape_k5.py",
+      "sha256": "07a489aa4df8ce1ed653319b60e8685ed25d99d1f085de2aad848818dd8c2d3f",
+      "bytes": 6825
+    },
+    {
+      "path": "statistics.py",
+      "sha256": "e55a5600ea20e02c31d03678911ce5aaea6b28753279a5c777324a0b8a573f37",
+      "bytes": 46357
+    },
+    {
+      "path": "transfer.py",
+      "sha256": "9681ab509b229ac7c68c69d043cc22e4077a81ceca70bd1735343f0d5b2199f0",
+      "bytes": 55744
+    },
+    {
+      "path": "vendor/jeet_original/config/stage07_adaptive_global.json",
+      "sha256": "edc8ec4008a89b41f7423ede8f563d84a3b815102c313054657290427afdbc86",
+      "bytes": 4931
+    },
+    {
+      "path": "vendor/jeet_original/config/stage08_adaptation_shrinkage.json",
+      "sha256": "e185c1e7bf8a2320decc8a209794d10ab5d55e4482a66bd2a986b54a23687353",
+      "bytes": 18283
+    },
+    {
+      "path": "vendor/jeet_original/src/jeet_final/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "vendor/jeet_original/src/jeet_final/stage07_adaptive_global.py",
+      "sha256": "af3669c9fc5c708d0dd584da3f3ef13ea117b5abeea7f1addd71892857de8410",
+      "bytes": 58768
+    },
+    {
+      "path": "vendor/jeet_original/src/jeet_final/stage08_adaptation_shrinkage.py",
+      "sha256": "0b01be4c7db58511cbde739c893f12adfb9d3ddceecf699aedf3b0948601114d",
+      "bytes": 40016
+    },
+    {
+      "path": "vendor/jeet_original/stages/stage_08_training_worker.py",
+      "sha256": "a194e86c1663e3bb2dc9234006df78f25fe7e3ddfb08b3f27a7cbdb7b20d9f21",
+      "bytes": 56540
+    },
+    {
+      "path": "worker.py",
+      "sha256": "adbd7f0c1351d7a37948c5d6c4ee54d9ecd0048cc5361377f963a789b75e3a06",
+      "bytes": 5538
+    }
+  ],
+  "shared_operational_source": {
+    "jeet_portable/common.py": {
+      "sha256": "c482c7e957dd52cecc283ec6857327ad77f6d38cee083d6e17bdfc6ebf62056e",
+      "bytes": 14544
+    }
+  },
+  "original_source_manifest_sha256": "f391357c7b8aa9bfe9abe2f420b306e104ba88b9eb4f64b42d48737a77a89120",
+  "authority_sha256": {
+    "EWELD_K3_8MODEL_EXPERIMENT_CONTRACT.json": "78d62751408cb0f4bbc9ec3923b680202e6e2caff607231c96cf52e05ef6137a",
+    "EWELD_K3_MASTER_DECISION.json": "bd5a6410af7b95c4dc4295a0901d2efaf41a40564f5c31bf0d5186b717910d8b",
+    "EWELD_K5_MASTER_DECISION.json": "04cc6c133a2a7e34f70fc823325871ecbf048cade24a368301ad189338c25899",
+    "EWELD_SPECTRAL_K5_EXPERIMENT_CONTRACT.json": "10d97ead5419f386e092dd08d1f786d3431738e09b2da79917ee8ada83c7a202",
+    "SOURCE_IDENTITIES.json": "717436d483cef70bb42c07db44207a5f07ddf60199be9b39e2ce1d19467ae3e3"
+  }
+}

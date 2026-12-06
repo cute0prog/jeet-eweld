@@ -1,0 +1,16 @@
+{
+  "eligible_models": [
+    "dlinear",
+    "nlinear",
+    "tide",
+    "tsmixer",
+    "itransformer",
+    "patchtst",
+    "nbeats",
+    "nhits"
+  ],
+  "incomplete_models": [],
+  "policy": "All30 model fits/fallbacks and six three-seed DEV calibration cells before new TEST predictions",
+  "calibration_sha256": "297964bf5f900b4b1aaad85bff50cdac6281c91f7f944761448e9f0089563e04",
+  "at": "2026-12-05T11:32:07+00:00"
+}

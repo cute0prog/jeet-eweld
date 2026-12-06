@@ -1,0 +1,68 @@
+{
+  "preparation_fingerprint": "e0e9e2a55704f776e54db75845049f665398f1228d54cb52e0797ace97f33929",
+  "version": "1.0.0",
+  "data_protocol": {
+    "expected_zip_sha256": "def5152e74a93aa5295c2b2eaa67415aa81e87181559079a4a7557f7d5f51184",
+    "expected_zip_bytes": 988715242,
+    "manufacturing_section": "C",
+    "grid_start": "2018-01-01",
+    "grid_end_exclusive": "2022-01-01",
+    "splits": {
+      "train": [
+        "2018-01-01",
+        "2020-01-01"
+      ],
+      "monitor": [
+        "2020-01-01",
+        "2020-07-01"
+      ],
+      "selection": [
+        "2020-07-01",
+        "2021-01-01"
+      ],
+      "test": [
+        "2021-01-01",
+        "2022-01-01"
+      ]
+    },
+    "cohort_train": [
+      "2018-01-01",
+      "2020-01-01"
+    ],
+    "cohort_dev": [
+      "2020-01-01",
+      "2021-01-01"
+    ],
+    "minimum_hourly_presence_fraction": 0.95,
+    "maximum_absent_gap_hours": 168,
+    "history_hours": 504,
+    "horizon_hours": 24,
+    "origin_step_hours": 24,
+    "cutoff_hour": 0,
+    "minimum_history_presence_fraction": 0.95,
+    "primary_window_policy": "masked_no_imputation",
+    "time_basis": "dataset_naive",
+    "interval_label_assumption": "interval_start",
+    "sensitivity_timestamp_shift_minutes": -15,
+    "quarter_hour_quantity": "interval_electric_energy_kWh",
+    "hourly_aggregation": "sum_exactly_four_unique_aligned_finite_quarters",
+    "mask_meaning": "published_released_value_exists_not_original_observation",
+    "history_before_grid": "not_used_no_2017_context_no_left_padding",
+    "negative_value_policy": "retain_finite_and_report_requires_review",
+    "causal_repair_diagnostic": {
+      "maximum_gap_hours": 4,
+      "donor_lags_hours": [
+        168,
+        24,
+        1
+      ],
+      "donors": "original_released_values_only",
+      "changes_primary_window_bank": false
+    }
+  },
+  "zip_sha256": "def5152e74a93aa5295c2b2eaa67415aa81e87181559079a4a7557f7d5f51184",
+  "zip_bytes": 988715242,
+  "implementation_sha256": "709723c878a197cb8a5757a119836185b30e904ea574da2cff3a7017bc9a661a",
+  "numpy_version": "1.26.4",
+  "pandas_version": "2.2.3"
+}

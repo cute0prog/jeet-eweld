@@ -1,0 +1,287 @@
+{
+    "schema_version":  1,
+    "stage":  "08-primary-spectral-k5-adaptation-shrinkage-v1",
+    "purpose":  "test cluster adaptation and reliability-aware shrinkage on the approved spectral_nn_k05 partition using the frozen Stage 07 bank",
+    "project_root":  "C:\\Users\\user\\source\\jeet_final",
+    "data_root":  "C:\\Users\\user\\greendata_jeet",
+    "python_exe":  "C:\\Users\\user\\source\\jeet_final\\.venv\\Scripts\\python.exe",
+    "sources":  {
+                    "stage07_config":  "C:\\Users\\user\\source\\jeet_final\\config\\stage07_adaptive_global.json",
+                    "stage07_unified_approval":  "C:\\Users\\user\\greendata_jeet\\audit\\07_unified_final_review\\stage07_unified_final_approved.json",
+                    "stage07_final_10seed_metrics":  "C:\\Users\\user\\greendata_jeet\\processed\\07_adaptive_global_development\\70_final_seed_completion\\final_10seed_metrics.csv",
+                    "stage07_partition_index":  "C:\\Users\\user\\greendata_jeet\\processed\\07_adaptive_global_development\\90_validation_bank\\validation_partition_index.csv",
+                    "stage07_cluster_metrics":  "C:\\Users\\user\\greendata_jeet\\results\\07e_stage07_unified_final_audit\\cluster_model_seed_metrics.csv",
+                    "stage06f_approval":  "C:\\Users\\user\\greendata_jeet\\audit\\06f_forecast_feasibility\\forecast_feasibility_approved.json",
+                    "stage06e_partition_bank":  "C:\\Users\\user\\greendata_jeet\\processed\\06e_k5_partition_bank\\05_approved\\approved_partition_bank.parquet",
+                    "stage06b_membership":  "C:\\Users\\user\\greendata_jeet\\processed\\06b_analysis_group_lock\\02_membership\\company_analysis_group_membership_locked.parquet"
+                },
+    "outputs":  {
+                    "processed_root":  "C:\\Users\\user\\greendata_jeet\\processed\\08_primary_k5_adaptation_shrinkage",
+                    "results_root":  "C:\\Users\\user\\greendata_jeet\\results\\08_primary_k5_adaptation_shrinkage",
+                    "audit_root":  "C:\\Users\\user\\greendata_jeet\\audit\\08_primary_k5_adaptation_shrinkage"
+                },
+    "contract":  {
+                     "primary_partition":  "spectral_nn_k05",
+                     "models":  [
+                                    "dlinear",
+                                    "nlinear",
+                                    "tide",
+                                    "tsmixer",
+                                    "itransformer",
+                                    "patchtst",
+                                    "nbeats",
+                                    "nhits"
+                                ],
+                     "screening_seeds":  [
+                                             42,
+                                             123,
+                                             777
+                                         ],
+                     "confirmatory_seeds":  [
+                                                42,
+                                                123,
+                                                777,
+                                                2024,
+                                                2025,
+                                                7,
+                                                17,
+                                                314,
+                                                2718,
+                                                10007
+                                            ],
+                     "expected_companies":  666,
+                     "expected_clusters":  5,
+                     "horizon":  24,
+                     "selection_split":  "2024_validation",
+                     "2025_loaded":  false,
+                     "2025_predictions_created":  false,
+                     "2025_forecast_errors_used":  false,
+                     "frozen_stage07_bank":  true
+                 },
+    "temporal_split":  {
+                           "monitor_start":  "2024-01-01T00:00:00",
+                           "monitor_end_exclusive":  "2024-05-01T00:00:00",
+                           "selection_start":  "2024-05-01T00:00:00",
+                           "selection_end_exclusive":  "2024-09-01T00:00:00",
+                           "confirmatory_start":  "2024-09-01T00:00:00",
+                           "confirmatory_end_exclusive":  "2025-01-01T00:00:00",
+                           "rule":  "Jan-Apr adaptation early stopping; May-Aug alpha/method/lambda selection; Sep-Dec confirmatory reporting; 2025 remains sealed."
+                       },
+    "methods":  {
+                    "comparators":  [
+                                        "global",
+                                        "scratch"
+                                    ],
+                    "adaptation_candidates":  [
+                                                  "full_ft",
+                                                  "l2sp"
+                                              ],
+                    "prediction_outputs":  [
+                                               "global",
+                                               "adapted",
+                                               "fixed_shrinkage",
+                                               "hierarchical_shrinkage"
+                                           ],
+                    "scratch_is_selection_eligible":  false,
+                    "series_dependent_models":  [
+                                                    "tsmixer",
+                                                    "itransformer"
+                                                ],
+                    "minimum_compatible_transfer_fraction":  0.5
+                },
+    "l2sp":  {
+                 "alpha_grid":  [
+                                    0.0001,
+                                    0.001,
+                                    0.01,
+                                    0.1
+                                ],
+                 "normalized_by_anchor_energy":  true,
+                 "epsilon":  1E-08,
+                 "alpha_tie_tolerance_pct":  0.25,
+                 "prefer_smaller_alpha_within_tolerance":  true,
+                 "sentinel_cluster_roles":  [
+                                                "hardest",
+                                                "largest",
+                                                "smallest"
+                                            ],
+                 "pilot_seed":  42
+             },
+    "prediction_shrinkage":  {
+                                 "lambda_grid":  [
+                                                     0.0,
+                                                     0.05,
+                                                     0.1,
+                                                     0.15,
+                                                     0.2,
+                                                     0.25,
+                                                     0.3,
+                                                     0.35,
+                                                     0.4,
+                                                     0.45,
+                                                     0.5,
+                                                     0.55,
+                                                     0.6,
+                                                     0.65,
+                                                     0.7,
+                                                     0.75,
+                                                     0.8,
+                                                     0.85,
+                                                     0.9,
+                                                     0.95,
+                                                     1.0
+                                                 ],
+                                 "lambda_tie_tolerance_pct":  0.1,
+                                 "prefer_more_global_shrinkage_within_tolerance":  true,
+                                 "hierarchical_prior_companies":  75.0,
+                                 "stability_floor_gain_pct":  0.1,
+                                 "lambda_round_step":  0.05,
+                                 "formula":  "lambda_hier=lambda_fixed*seed_improvement_frequency*(n/(n+75))*(1/(1+sd_gain_pct/(abs(mean_gain_pct)+0.10)))"
+                             },
+    "method_selection":  {
+                             "metric":  "cluster_macro_mae",
+                             "tie_tolerance_pct":  0.25,
+                             "secondary_metric":  "worst_cluster_mae",
+                             "prefer_l2sp_within_tolerance":  true,
+                             "selection_uses":  "hierarchical_shrinkage",
+                             "confirm_all_models":  true
+                         },
+    "training":  {
+                     "max_steps_by_model":  {
+                                                "dlinear":  2000,
+                                                "nlinear":  2000,
+                                                "tide":  3000,
+                                                "tsmixer":  3000,
+                                                "itransformer":  3000,
+                                                "patchtst":  4500,
+                                                "nbeats":  4000,
+                                                "nhits":  4000
+                                            },
+                     "learning_rate_multiplier":  {
+                                                      "scratch":  1.0,
+                                                      "full_ft":  0.2,
+                                                      "l2sp":  0.2
+                                                  },
+                     "val_check_steps":  100,
+                     "early_stop_patience_steps":  8,
+                     "checkpoint_interval_steps":  250,
+                     "precision":  "32-true",
+                     "tf32":  true,
+                     "batch_profile_initial":  {
+                                                   "dlinear":  {
+                                                                   "batch_size":  192,
+                                                                   "valid_batch_size":  192,
+                                                                   "windows_batch_size":  1024,
+                                                                   "inference_windows_batch_size":  1024
+                                                               },
+                                                   "nlinear":  {
+                                                                   "batch_size":  192,
+                                                                   "valid_batch_size":  192,
+                                                                   "windows_batch_size":  1024,
+                                                                   "inference_windows_batch_size":  1024
+                                                               },
+                                                   "tide":  {
+                                                                "batch_size":  128,
+                                                                "valid_batch_size":  128,
+                                                                "windows_batch_size":  512,
+                                                                "inference_windows_batch_size":  1024
+                                                            },
+                                                   "tsmixer":  {
+                                                                   "batch_size":  128,
+                                                                   "valid_batch_size":  128,
+                                                                   "windows_batch_size":  512,
+                                                                   "inference_windows_batch_size":  512
+                                                               },
+                                                   "itransformer":  {
+                                                                        "batch_size":  96,
+                                                                        "valid_batch_size":  96,
+                                                                        "windows_batch_size":  384,
+                                                                        "inference_windows_batch_size":  512
+                                                                    },
+                                                   "patchtst":  {
+                                                                    "batch_size":  96,
+                                                                    "valid_batch_size":  96,
+                                                                    "windows_batch_size":  384,
+                                                                    "inference_windows_batch_size":  512
+                                                                },
+                                                   "nbeats":  {
+                                                                  "batch_size":  128,
+                                                                  "valid_batch_size":  128,
+                                                                  "windows_batch_size":  512,
+                                                                  "inference_windows_batch_size":  768
+                                                              },
+                                                   "nhits":  {
+                                                                 "batch_size":  128,
+                                                                 "valid_batch_size":  128,
+                                                                 "windows_batch_size":  512,
+                                                                 "inference_windows_batch_size":  768
+                                                             }
+                                               },
+                     "batch_profile_minimum":  {
+                                                   "batch_size":  32,
+                                                   "valid_batch_size":  32,
+                                                   "windows_batch_size":  64,
+                                                   "inference_windows_batch_size":  64
+                                               },
+                     "oom_backoff_factor":  0.5,
+                     "max_oom_backoffs":  4,
+                     "num_workers_loader":  0,
+                     "max_job_attempts":  4,
+                     "retry_delay_seconds":  30,
+                     "continue_after_quarantine":  true
+                 },
+    "resource_utilization":  {
+                                 "gpu_training_workers":  1,
+                                 "cpu_postprocess_workers":  1,
+                                 "cpu_threads_auto_max":  16,
+                                 "cpu_threads_reserved_for_os":  2,
+                                 "duckdb_memory_fraction":  0.3,
+                                 "duckdb_memory_cap_gb":  20,
+                                 "enable_high_process_priority":  true,
+                                 "prevent_system_sleep":  true,
+                                 "enable_gpu_monitor":  true,
+                                 "gpu_monitor_interval_seconds":  60,
+                                 "gpu_concurrency_reason":  "One RTX 3090 is saturated by one training worker; CPU shrinkage runs concurrently with the next GPU job.",
+                                 "minimum_free_disk_gb":  80,
+                                 "postprocess_max_attempts":  4,
+                                 "postprocess_retry_delay_seconds":  5
+                             },
+    "smoke":  {
+                  "models":  [
+                                 "dlinear",
+                                 "itransformer",
+                                 "patchtst",
+                                 "nbeats"
+                             ],
+                  "companies_per_cluster":  6,
+                  "max_steps":  40,
+                  "validation_days_per_split":  7,
+                  "resume_probe_model":  "nbeats",
+                  "resume_probe_method":  "full_ft",
+                  "intentional_interrupt_step":  12,
+                  "checkpoint_interval_steps":  5,
+                  "expected_resume_probe_exit_code":  91,
+                  "postprocess_cutoff_offset_candidates_hours":  [
+                                                                     -2,
+                                                                     -1,
+                                                                     0,
+                                                                     1,
+                                                                     2
+                                                                 ],
+                  "postprocess_min_join_fraction":  0.95
+              },
+    "unattended":  {
+                       "launch_cutoff_local":  "2026-08-19T03:00:00+09:00",
+                       "hard_stop_local":  "2026-08-19T05:30:00+09:00",
+                       "heartbeat_seconds":  60,
+                       "watchdog_restart_delay_seconds":  90,
+                       "quarantine_failed_jobs_and_continue":  true,
+                       "do_not_start_stage09_automatically":  true
+                   },
+    "retention":  {
+                      "delete_screening_prediction_parquet_after_postprocess":  true,
+                      "keep_confirmatory_prediction_bank":  true,
+                      "keep_all_model_states":  true,
+                      "keep_checkpoints":  true
+                  }
+}

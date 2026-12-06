@@ -1,0 +1,53 @@
+{
+  "status": "STATIC_SOURCE_REVIEW_ONLY_NATIVE_WINDOWS_CHECK_PENDING",
+  "target_runtime": "Windows PowerShell 5.1",
+  "host_pwsh_available": false,
+  "native_windows_execution_performed": false,
+  "files": [
+    {
+      "path": "00_INSTALL.ps1",
+      "bytes": 17345,
+      "sha256": "e1db243486dad8d97e24f54b7a23057106ab6d4ffa01905ee171d28d6f1f65a6",
+      "ascii_source": true
+    },
+    {
+      "path": "payload/repository/eweld/scripts/15_FORECAST_K3_8MODEL.ps1",
+      "bytes": 11754,
+      "sha256": "99f852a368fa7eb7d39f25bd9cb6dd422eb433b827770fdef5a98edfd628d395",
+      "ascii_source": true
+    }
+  ],
+  "checked_design": [
+    "Existing tools/COMMON.ps1 reused without replacement",
+    "Payload whitelist excludes old source, inputs, caches, results and virtual environments",
+    "Every existing target checked before writing; differing file prevents installation",
+    "Atomic MoveFileExW WRITE_THROUGH without REPLACE_EXISTING",
+    "Only newly added and unchanged installer-owned files are rollback candidates",
+    "Current preparation pointer compared while WORK.lock is held",
+    "Installation does not start Python forecasting, package installation or Git writes",
+    "Launcher uses owned virtual environment and restores environment/current directory",
+    "NativeCommandFailed/launch exceptions cannot inherit stale exit zero",
+    "Regular native stderr does not itself imply a failed command",
+    "CLI lower_snake mapping and CSV models/seeds options match parent API",
+    "Failure evidence paths preserve console and JSON; no training-complete claim from exit zero",
+    "Revision validation matches CLI: 1-48 letters/digits/underscore/hyphen; first character alphanumeric",
+    "SelfTest and RestoreTransfer actions map to CLI selftest/restore_transfer; RestoreTransfer needs Bundle and uses installed Root"
+  ],
+  "remaining_runtime_checks": [
+    "Native Windows PowerShell parser on install",
+    "Actual Windows sharing/AV behavior",
+    "Owned Python/model/CUDA execution on user computer"
+  ],
+  "transfer_fixture_result": {
+    "tests": 12,
+    "passed": 12,
+    "torch_imported": false,
+    "real_data_loaded": false,
+    "includes_add_only_restore": true
+  },
+  "reporting_fixture_result": {
+    "tests": 9,
+    "passed": 9,
+    "scope": "pure text fixtures; no real scientific audit or model fit"
+  }
+}

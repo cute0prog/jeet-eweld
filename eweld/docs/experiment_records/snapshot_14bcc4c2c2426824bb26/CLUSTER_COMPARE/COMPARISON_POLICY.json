@@ -1,0 +1,22 @@
+{
+  "scope": "TRAIN_ONLY_CLUSTERING_REVIEW",
+  "downstream_partition_selected": false,
+  "cohort_modified": false,
+  "forecast_model_training_performed": false,
+  "test_forecasts_or_errors_used": false,
+  "k": 5,
+  "minimum_cluster_customers": 20,
+  "seeds": [
+    42,
+    123,
+    777
+  ],
+  "representative_seed": 42,
+  "representative_rule": "Fixed seed 42, not selected from size, silhouette, forecast errors, or diagnostic seeds.",
+  "original_seed_rule": "Five seeds [42,123,777,2024,2025]; highest mean pairwise ARI, exact ties prefer smaller seed.",
+  "seed_policy_differs_from_original": true,
+  "diagnostic_seed_rule": "Seeds 123 and 777 diagnose membership stability; no automatic replacement of fixed seed 42.",
+  "source_core_sha256": "408a1572ade3a3909f169e8b08e6959ca429f2ce14b5b4d6e0dc9925ce3b2987",
+  "source_config_sha256": "c9fb13fb67c9a69d49082b96a32b1e50a326db8c81778ef23ab857556a2c5479",
+  "profile_plot_space": "Mean of the original W168 mean-ratio inputs within each cluster, without row-z or inverse scaling."
+}

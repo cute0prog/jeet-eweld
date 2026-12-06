@@ -1,0 +1,145 @@
+{
+  "schema": "JEET_EWELD_K5_MASTER_NEXT_SCOPE_V1",
+  "created_at_kst": "2026-12-06T14:28:31+09:00",
+  "manuscript": "EETE-D-26-03518",
+  "decision": "ACCEPT_COMPLETED_K5_PRESERVE_K3_RECOMMEND_ONE_SIZE_FACTOR_ABLATION_NOFIT",
+  "K5_actual": {
+    "new_local_fits": 360,
+    "reused_Global": 24,
+    "logical_states": 384,
+    "structural_fallback": 0,
+    "calibration_cells": 80,
+    "evaluation_rows": 64,
+    "seeds": [
+      42,
+      123,
+      777
+    ],
+    "TRAIN_customers": 156,
+    "TEST_customers": 153,
+    "TRAIN_clusters": [
+      41,
+      41,
+      36,
+      18,
+      20
+    ],
+    "TEST_clusters": [
+      40,
+      41,
+      35,
+      17,
+      20
+    ]
+  },
+  "review_scope": {
+    "current_archive_and_records": "PASS",
+    "numeric_aggregate_and_original_K3_comparison": "PASS",
+    "monthly_customer_three_seed_mean_reaggregation": "PASS",
+    "raw_prediction_checkpoint_replay": false,
+    "all_K5_21015_payloads_reaudited_by_master": false,
+    "previous_PARTIAL_comparison": "specialist_record_scope",
+    "new_fit_or_forward": false,
+    "new_p_or_CI": false
+  },
+  "K3_primary_retained": true,
+  "K5_role": "post hoc partition/count sensitivity with same153 TEST support and sharedGlobal",
+  "new_training_required": false,
+  "additional_Resume_required": false,
+  "monthly_followup": {
+    "status": "COMPLETED_IN_THIS_MASTER_REVIEW_FROM_EXISTING_ORIGINAL_FILES",
+    "K5_L2_severe_model_customer_month_cases": 19,
+    "K5_L2_severe_unique_customers": 9,
+    "K3_L2_severe_model_customer_month_cases": 78,
+    "K3_L2_severe_unique_customers": 24,
+    "monthly_denominators": [
+      153,
+      153,
+      152,
+      151,
+      149,
+      145,
+      141,
+      137,
+      135,
+      133,
+      126,
+      126
+    ],
+    "individual_seed_month_file_restored": false,
+    "do_not_request_repeat_training_or_resubmission_for_existing_monthly_means": true
+  },
+  "next_analysis": {
+    "name": "size_factor_one",
+    "status": "RECOMMENDED_TOOLS_NEXT_NOT_PERFORMANCE_EXECUTED",
+    "partitions": [
+      "K3",
+      "K5"
+    ],
+    "models": 8,
+    "transfer_paths": [
+      "full_ft",
+      "l2sp"
+    ],
+    "training_seeds": [
+      42,
+      123,
+      777
+    ],
+    "result_families": 32,
+    "coefficient_cells": 128,
+    "expected_new_summary_rows": 32,
+    "expected_new_seed_summary_rows": 96,
+    "expected_new_customer_rows": 4896,
+    "expected_new_customer_seed_rows": 14688,
+    "change": "effective size factor only becomes1",
+    "preserve": [
+      "lambda_fixed",
+      "DEV gains",
+      "f_seed",
+      "stability_factor",
+      "stability_floor_0.10",
+      "round_step_0.05",
+      "Python_ties_to_even",
+      "frozen_membership",
+      "pointwise_Global_and_local_raw_predictions",
+      "exact_TEST_keys_targets_and_masks",
+      "official_result_files"
+    ],
+    "coefficient_only_precheck": {
+      "status": "COMPLETE_FROM_METADATA_NOT_PREDICTION_PERFORMANCE",
+      "K3_changed_cells": 44,
+      "K5_changed_cells": 78,
+      "K3_range": [
+        0,
+        0.85
+      ],
+      "K5_range": [
+        0,
+        0.9
+      ]
+    },
+    "new_training": false,
+    "new_forward_prediction": false,
+    "new_fixed_lambda_selection": false,
+    "n0_grid_search": false,
+    "clipping_or_zero_exclusion": false,
+    "post_hoc_previously_observed_TEST": true,
+    "next_output": "JEET_R1_EWELD_SIZE_FACTOR_ABLATION_NOFIT_TOOLS_V1.zip"
+  },
+  "other_work": {
+    "standalone_B5": "PAUSED_BY_USER_UNCHANGED",
+    "extra_seeds": "NOT_RECOMMENDED_NOW",
+    "new_clustering_full_run": "NOT_RECOMMENDED_NOW",
+    "VEA_S600": "existing separate planned scope unchanged",
+    "C4_acceptance": "unchanged separate review",
+    "manuscript_modified": false,
+    "submission_executed": false
+  },
+  "schedule": {
+    "primary_experiments_finish": "2026-12-09",
+    "integration": "2026-12-10",
+    "primary_submission": "2026-12-11",
+    "fallback_submission": "2026-12-14"
+  }
+}

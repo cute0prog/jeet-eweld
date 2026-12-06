@@ -1,0 +1,5 @@
+﻿target_bin,target_count_per_seed,equal_customer_target_fraction,customers_with_bin,customers_all_targets_in_bin
+ZERO,275689,0.21415061811504332,101,4
+NEGATIVE,0,0.0,0,0
+SMALL_POSITIVE,132447,0.1215285806500431,140,0
+OTHER_POSITIVE,824504,0.6643208012349135,149,1

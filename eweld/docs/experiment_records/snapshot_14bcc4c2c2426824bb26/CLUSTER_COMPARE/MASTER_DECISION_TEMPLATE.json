@@ -1,0 +1,21 @@
+{
+  "schema": "JEET_EWELD_CLUSTERING_MASTER_DECISION_TEMPLATE_V1",
+  "status": "NOT_DECIDED",
+  "comparison_run_id": "20261204T234533302477Z_270948fe",
+  "source_result_zip_sha256": null,
+  "selected_method": null,
+  "selected_k": null,
+  "representative_seed": null,
+  "minimum_required_customers": 20,
+  "minimum_size_exception_approved": null,
+  "reason": null,
+  "reviewer": null,
+  "reviewed_at": null,
+  "input_fingerprints": {
+    "preparation_fingerprint": "e0e9e2a55704f776e54db75845049f665398f1228d54cb52e0797ace97f33929",
+    "cohort_fingerprint": "9fe4f1dec54b61f6a8e1dbcd8aec754561b4cf2b24fae8252ad00a5837e0aea4",
+    "partition_fingerprint": "6ed65f67cfbc79d0ee8390a20e1ffe3fa3816e077bc0433fce937af482f30d9c",
+    "portable_preparation_fingerprint": "2620879bb86bcdc1e322eeaf243da6a06973bf15b3fca326457b9698fe64bd3b"
+  },
+  "activates_partition_when_edited": false
+}

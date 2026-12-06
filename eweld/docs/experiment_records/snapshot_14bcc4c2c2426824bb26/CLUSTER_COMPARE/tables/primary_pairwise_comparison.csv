@@ -1,0 +1,7 @@
+﻿partition_a,partition_b,customer_count,ari,nmi,contains_k3_reference
+current_k3_reference,spectral_nn_k05,156,0.527222046625486,0.63901085407907943,True
+current_k3_reference,z_kmeans_k05,156,0.15258529291987721,0.28587982848865812,True
+current_k3_reference,kmedoids_correlation_k05,156,0.15142190057877927,0.27749726565258392,True
+spectral_nn_k05,z_kmeans_k05,156,0.077980514427979708,0.30070293097980094,False
+spectral_nn_k05,kmedoids_correlation_k05,156,0.070533645927653085,0.28404140183522736,False
+z_kmeans_k05,kmedoids_correlation_k05,156,0.85459014261978261,0.82576439748594133,False

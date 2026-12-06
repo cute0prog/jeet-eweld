@@ -1,0 +1,401 @@
+{
+  "schema": "JEET_EWELD8_TOOL_BUILD_VALIDATION_V1",
+  "status": "AUTHORING_CHECKS_PASS_NATIVE_EXECUTION_PENDING",
+  "created_at_kst": "2026-12-05T10:23:15.702270+09:00",
+  "requested_package": "JEET_R1_EWELD_K3_8MODEL_FORECAST_TOOLS_V1.zip",
+  "tests": {
+    "run": 154,
+    "passed": 154,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "elapsed_seconds": 27.383,
+    "categories": {
+      "coordinator_reuse": 8,
+      "runtime_contracts": 37,
+      "data_prediction_keys": 16,
+      "statistics": 31,
+      "protocol": 18,
+      "calibration_evaluation": 11,
+      "execution_audit": 12,
+      "transfer_restore": 12,
+      "report_export_budget": 9
+    }
+  },
+  "authoring_runtime": {
+    "python": "3.12.16",
+    "platform": "linux",
+    "package_versions": {
+      "numpy": "2.3.5",
+      "torch": null,
+      "neuralforecast": null,
+      "pytorch-lightning": null
+    }
+  },
+  "python310_syntax": {
+    "status": "PASS",
+    "files": 28
+  },
+  "json_syntax": {
+    "status": "PASS",
+    "files_before_build_record": 13
+  },
+  "original_sources_exact_uploaded_zip_members": [
+    {
+      "file": "src/jeet_final/__init__.py",
+      "original_archive_member": "Scripts/jeet_stage07c_patchtst_ceiling_sensitivity_v1/src/jeet_final/__init__.py",
+      "status": "PASS",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "src/jeet_final/stage07_adaptive_global.py",
+      "original_archive_member": "Scripts/jeet_stage07_v2_6_live_console_process_cleanup_hotfix/src/jeet_final/stage07_adaptive_global.py",
+      "status": "PASS",
+      "sha256": "af3669c9fc5c708d0dd584da3f3ef13ea117b5abeea7f1addd71892857de8410"
+    },
+    {
+      "file": "src/jeet_final/stage08_adaptation_shrinkage.py",
+      "original_archive_member": "Scripts/jeet_stage08_v1_10_windows_io_hotfix/jeet_stage08_v1_10_windows_io_hotfix/src/jeet_final/stage08_adaptation_shrinkage.py",
+      "status": "PASS",
+      "sha256": "0b01be4c7db58511cbde739c893f12adfb9d3ddceecf699aedf3b0948601114d"
+    },
+    {
+      "file": "stages/stage_08_training_worker.py",
+      "original_archive_member": "Scripts/stage08_v1_12_3_export_runtime_probe_fix/stage08_v1_12_3_export_runtime_probe_fix/stages/stage_08_training_worker.py",
+      "status": "PASS",
+      "sha256": "a194e86c1663e3bb2dc9234006df78f25fe7e3ddfb08b3f27a7cbdb7b20d9f21"
+    },
+    {
+      "file": "config/stage07_adaptive_global.json",
+      "original_archive_member": "config/stage07_adaptive_global.json",
+      "status": "PASS",
+      "sha256": "edc8ec4008a89b41f7423ede8f563d84a3b815102c313054657290427afdbc86"
+    },
+    {
+      "file": "config/stage08_adaptation_shrinkage.json",
+      "original_archive_member": "config/stage08_adaptation_shrinkage.json",
+      "status": "PASS",
+      "sha256": "e185c1e7bf8a2320decc8a209794d10ab5d55e4482a66bd2a986b54a23687353"
+    }
+  ],
+  "actual_preparation_metadata_integration": {
+    "status": "PASS",
+    "scope": "Received metadata/W168/membership only; hourly data and native model execution not performed",
+    "fixed_cohort": 156,
+    "cluster_sizes": [
+      66,
+      48,
+      42
+    ],
+    "source_fingerprint": "24c3927f1599edc748caa49f68a14614324602adf152958fc7a28d3d36b28d65",
+    "prepared_input_audit": {
+      "preparation_relative_path": "eweld/cache/preparation/2620879bb86bcdc1e322eeaf/preparation",
+      "input_identities": {
+        "preparation_fingerprint": "e0e9e2a55704f776e54db75845049f665398f1228d54cb52e0797ace97f33929",
+        "cohort_fingerprint": "9fe4f1dec54b61f6a8e1dbcd8aec754561b4cf2b24fae8252ad00a5837e0aea4",
+        "partition_fingerprint": "6ed65f67cfbc79d0ee8390a20e1ffe3fa3816e077bc0433fce937af482f30d9c",
+        "portable_preparation_fingerprint": "2620879bb86bcdc1e322eeaf243da6a06973bf15b3fca326457b9698fe64bd3b"
+      },
+      "cohort_ids": [
+        "U11",
+        "U13",
+        "U17",
+        "U19",
+        "U20",
+        "U22",
+        "U24",
+        "U25",
+        "U26",
+        "U27",
+        "U29",
+        "U30",
+        "U33",
+        "U34",
+        "U35",
+        "U37",
+        "U38",
+        "U39",
+        "U40",
+        "U45",
+        "U47",
+        "U48",
+        "U49",
+        "U51",
+        "U52",
+        "U53",
+        "U54",
+        "U55",
+        "U56",
+        "U57",
+        "U59",
+        "U60",
+        "U62",
+        "U63",
+        "U64",
+        "U65",
+        "U66",
+        "U67",
+        "U68",
+        "U69",
+        "U70",
+        "U71",
+        "U73",
+        "U74",
+        "U75",
+        "U79",
+        "U80",
+        "U84",
+        "U86",
+        "U87",
+        "U89",
+        "U92",
+        "U93",
+        "U94",
+        "U95",
+        "U97",
+        "U98",
+        "U99",
+        "U100",
+        "U101",
+        "U104",
+        "U105",
+        "U107",
+        "U109",
+        "U111",
+        "U114",
+        "U115",
+        "U117",
+        "U119",
+        "U121",
+        "U122",
+        "U123",
+        "U125",
+        "U128",
+        "U129",
+        "U130",
+        "U132",
+        "U134",
+        "U135",
+        "U136",
+        "U137",
+        "U141",
+        "U142",
+        "U143",
+        "U144",
+        "U147",
+        "U148",
+        "U151",
+        "U155",
+        "U156",
+        "U157",
+        "U158",
+        "U159",
+        "U161",
+        "U163",
+        "U164",
+        "U165",
+        "U167",
+        "U168",
+        "U169",
+        "U170",
+        "U173",
+        "U175",
+        "U177",
+        "U179",
+        "U180",
+        "U181",
+        "U182",
+        "U183",
+        "U184",
+        "U191",
+        "U192",
+        "U194",
+        "U198",
+        "U201",
+        "U203",
+        "U204",
+        "U205",
+        "U206",
+        "U207",
+        "U208",
+        "U209",
+        "U211",
+        "U212",
+        "U213",
+        "U216",
+        "U218",
+        "U220",
+        "U221",
+        "U222",
+        "U223",
+        "U226",
+        "U227",
+        "U228",
+        "U229",
+        "U231",
+        "U232",
+        "U233",
+        "U234",
+        "U235",
+        "U236",
+        "U237",
+        "U238",
+        "U239",
+        "U240",
+        "U242",
+        "U244",
+        "U245",
+        "U246",
+        "U247",
+        "U249",
+        "U250",
+        "U251",
+        "U252",
+        "U253",
+        "U254"
+      ],
+      "cluster_sizes": {
+        "0": 66,
+        "1": 48,
+        "2": 42
+      },
+      "consumed_files_verified": {
+        "preparation_summary.json": {
+          "sha256": "bb45c3fc67eac7a8ee12f1c39161f32e05e7f5c01f31a9b0d17495462b0e9944",
+          "bytes": 13300
+        },
+        "cohort.csv": {
+          "sha256": "149378e74747c2a3545b148966b0181d0b1e2f359a96ff7c160cd22a99f75d53",
+          "bytes": 23065
+        },
+        "W168.csv": {
+          "sha256": "8570930907fd563b4b819bb3432200404175196ad129a8d20f9c7715052fec76",
+          "bytes": 497678
+        }
+      },
+      "access_log": [
+        {
+          "relative_path": "preparation_summary.json",
+          "purpose": "verify_consumed_file"
+        },
+        {
+          "relative_path": "cohort.csv",
+          "purpose": "verify_consumed_file"
+        },
+        {
+          "relative_path": "W168.csv",
+          "purpose": "verify_consumed_file"
+        }
+      ],
+      "test_value_access_allowed": false,
+      "whole_raw_cache_audit_performed": false,
+      "raw_preparation_or_reclustering_performed": false,
+      "minimum20_policy": "warning_only_not_used_for_selection_or_execution"
+    },
+    "test_value_access": false,
+    "no_execution_area_created_by_readonly": true
+  },
+  "powershell_review": "STATIC_SOURCE_REVIEW_ONLY; native Windows parser runs in installer/launcher on user PC",
+  "native_windows_execution": false,
+  "native_Torch_NeuralForecast_execution": false,
+  "GPU_execution": false,
+  "real_EWELD_training_or_forecasts": false,
+  "native_tensor_interrupted_resume_replay": false,
+  "next_user_machine_gates": [
+    "Inspect actual pinned runtime",
+    "Shape all8 Global+3local dimensions",
+    "Smoke32 technical paths",
+    "Freeze actual settings and cost"
+  ],
+  "code_identity": {
+    "jeet_forecast_v1/__init__.py": {
+      "sha256": "fd86146691c9fb37aa8e5311cbb550b17accc262b6a780588b0e093624cdf7db",
+      "bytes": 131
+    },
+    "jeet_forecast_v1/audit.py": {
+      "sha256": "970aa1443ba8ef2bdbf49f67d683e55d69a136518bda5962d1339c95d8afc0de",
+      "bytes": 9745
+    },
+    "jeet_forecast_v1/cli.py": {
+      "sha256": "5f0bfe63d32e8409de551248c5b81a84188c58d706f50693bf38d692803b1638",
+      "bytes": 8689
+    },
+    "jeet_forecast_v1/common.py": {
+      "sha256": "20d49ba3c7fb38cbaf026e1323247c5fbd4408ea11985288e99f4bfcd0e68ac4",
+      "bytes": 4343
+    },
+    "jeet_forecast_v1/coordinator.py": {
+      "sha256": "bed3217dc3574585b25288d75181a1d27770b36121fe4746346b4d6b5eafe421",
+      "bytes": 40780
+    },
+    "jeet_forecast_v1/data.py": {
+      "sha256": "61bddd24c3d2a019ea308bdbb5d17b6cee17bfadcc6adafd3c69747fa89d333c",
+      "bytes": 18567
+    },
+    "jeet_forecast_v1/evaluation.py": {
+      "sha256": "a8deb490718a6b71409bfc688d73b474b4a9c6a6aa135e3fdc0ea8a837292167",
+      "bytes": 26050
+    },
+    "jeet_forecast_v1/predictions.py": {
+      "sha256": "21e889922f035dd1164271bb80899a2c7d2d22ed43498c2ef04ae3ea773df75d",
+      "bytes": 6984
+    },
+    "jeet_forecast_v1/protocol.py": {
+      "sha256": "922ffb6e38d181da4c9bfce32cd7a051f51840f69bfa09359a5350de8a358579",
+      "bytes": 29779
+    },
+    "jeet_forecast_v1/reporting.py": {
+      "sha256": "555b6de0260c4c51dc6d3933e67db034114627a33b9fab7a77ee9eeb8c31b197",
+      "bytes": 31921
+    },
+    "jeet_forecast_v1/reuse.py": {
+      "sha256": "13a43797a24f7b514f9e0e4a4d74a5a098ee5a3fea05a202055fe4429dbf2572",
+      "bytes": 8333
+    },
+    "jeet_forecast_v1/runtime.py": {
+      "sha256": "c27fe40fd5c668a33b556a0f2bd737f7cf6c84eec696fc87523fa9ec81cfc6d6",
+      "bytes": 114854
+    },
+    "jeet_forecast_v1/statistics.py": {
+      "sha256": "e55a5600ea20e02c31d03678911ce5aaea6b28753279a5c777324a0b8a573f37",
+      "bytes": 46357
+    },
+    "jeet_forecast_v1/transfer.py": {
+      "sha256": "7d2630bbdfc669c85c55f3c3205aef1257aec6c10122351917410ad095eb8750",
+      "bytes": 43817
+    },
+    "jeet_forecast_v1/vendor/jeet_original/config/stage07_adaptive_global.json": {
+      "sha256": "edc8ec4008a89b41f7423ede8f563d84a3b815102c313054657290427afdbc86",
+      "bytes": 4931
+    },
+    "jeet_forecast_v1/vendor/jeet_original/config/stage08_adaptation_shrinkage.json": {
+      "sha256": "e185c1e7bf8a2320decc8a209794d10ab5d55e4482a66bd2a986b54a23687353",
+      "bytes": 18283
+    },
+    "jeet_forecast_v1/vendor/jeet_original/src/jeet_final/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "jeet_forecast_v1/vendor/jeet_original/src/jeet_final/stage07_adaptive_global.py": {
+      "sha256": "af3669c9fc5c708d0dd584da3f3ef13ea117b5abeea7f1addd71892857de8410",
+      "bytes": 58768
+    },
+    "jeet_forecast_v1/vendor/jeet_original/src/jeet_final/stage08_adaptation_shrinkage.py": {
+      "sha256": "0b01be4c7db58511cbde739c893f12adfb9d3ddceecf699aedf3b0948601114d",
+      "bytes": 40016
+    },
+    "jeet_forecast_v1/vendor/jeet_original/stages/stage_08_training_worker.py": {
+      "sha256": "a194e86c1663e3bb2dc9234006df78f25fe7e3ddfb08b3f27a7cbdb7b20d9f21",
+      "bytes": 56540
+    },
+    "jeet_forecast_v1/worker.py": {
+      "sha256": "73d24203bd80afa15559ae919f644d4481551b54f8afbb4e2868e68420d6dd4b",
+      "bytes": 4713
+    }
+  },
+  "scope_limits": [
+    "No independent experiment or manuscript acceptance is claimed by build tests.",
+    "Known-source semantic APIs and full-state contracts are checked; actual pinned native APIs still require Shape/Smoke.",
+    "No raw/hourly/prediction tensor reupload was required for toolkit construction."
+  ]
+}

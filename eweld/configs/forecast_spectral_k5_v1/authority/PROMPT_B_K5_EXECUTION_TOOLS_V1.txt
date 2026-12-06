@@ -1,0 +1,154 @@
+[B/EWELD 전담 — NOFIT 완료 후 Spectral K5 실행기 제작]
+기준일: 2026-12-05, Asia/Seoul
+
+0. 역할과 이번 한 개 산출물
+이 채팅은 JEET EETE-D-26-03518 major revision의 EWELD 실행 도구 전담이다.
+Master가 수용한 K3 결과와 NOFIT 진단을 보존하면서, 저장 Spectral K5 보충실험을 실제로 실행할 수 있는 도구를 완성한다.
+계획서만 다시 반환하지 말고 실행 코드, 설치 스크립트, 검증, 실제 사용 명령을 담은 ZIP 한 개를 생성한다.
+산출물명: JEET_R1_EWELD_SPECTRAL_K5_EXECUTION_TOOLS_V1.zip
+이 작업 환경에서 사용자 PC의 production 학습을 실행했다고 주장하지 않는다.
+
+1. 첨부와 먼저 읽을 파일
+직접 첨부된 JEET_R1_EWELD_NOFIT_MASTER_ACCEPTANCE_AND_K5_HANDOFF_20261205_V1.zip을 사용한다.
+그 안의 01_MASTER_REVIEW_KO.md와 MASTER_DECISION.json을 먼저 읽는다.
+inputs/JEET_EWELD_NOFIT_REVIEW_AND_K5_NEXT_PLAN_20261205_V1.zip을 안전하게 풀고,
+그 안의 다음 자료를 실제로 읽는다.
+- 03_K5_EXECUTION_IMPLEMENTATION_DESIGN_KO.md
+- 04_K5_RUNNER_BUILD_SPEC_KO.txt
+- k5_design/received/K5_SUPPLEMENT_PLAN.json
+- k5_design/received/STORED_K5_MEMBERSHIP_AS_RECEIVED.csv
+- k5_design/received/GLOBAL_REUSE_CANDIDATES.json
+- k5_design/received/SOURCE_COLLECTION_MANIFEST.json
+- k5_design/received/source_snapshot/ 아래 실제 코드·설정·기존 Global metadata
+Master의 evidence/K5_MASTER_READINESS_REVIEW.md/.json에 적힌 명확화를 함께 적용한다.
+이번 ZIP만으로 실제 소스121개와 저장 배정을 읽을 수 있다. 저장소 접근이나 같은 자료의 재업로드를 불필요하게 요구하지 않는다.
+
+2. 이미 완료된 일과 아직 하지 않은 일
+- 현재 K3 8모델·3seed·64출력 결과는 Master 수용 상태다.
+- NOFIT 진단은 완료됐고, Master가 포함된 집계 기여표와 기존 K3 지표를 직접 대조했다.
+- 원 440,640행 bin 전수 재구성은 전담 B 검토 기록이다. Master가 이번 첨부만으로 그 원표를 재실행했다고 쓰지 않는다.
+- 현재 K5는 설계/입력 준비 완료, 실행기 미구현, 실제 K5 fit 0이다.
+- Global24는 metadata 일치 후보이며 binary와 실제 학습 의존성 검증 완료는 0이다.
+같은 NOFIT 재실행이나 추가 사용자 승인을 K5 도구 제작의 선행조건으로 추가하지 않는다.
+
+3. 과학적 목적과 동결 원칙
+K5는 K3를 보존하는 사후 군집 수·분할 민감도다. 기존2021 TEST를 이미 관측한 상태임을 명시한다.
+평균 MAE, 고객별 개선/손해, Full-FT 대비 L2-SP, Fixed 대비 Hierarchical, lambda/n/전이 비율을 비교한다.
+새로운 K5 결과가 나쁘더라도 삭제하거나 K3를 사후 교체하지 않는다.
+K5는 membership, size factor, 일부 모델의 채널 수, local 모델 수와 전체 비용이 함께 달라지는 실험이다.
+순수 K만의 인과효과 또는 세 가지 군집 알고리즘 모두에 대한 강건성으로 확대하지 않는다.
+sMAPE를 좋게 만들기 위한 0 제거, 고객 제외, epsilon 변경, clipping, 0 대체 규칙은 추가하지 않는다.
+standalone B5는 사용자 보류 상태다. 새로운 max_steps/alpha/n0 grid나 다른 군집 방법을 자동으로 실행하지 않는다.
+
+4. 고정 데이터·모델·학습 계약
+- 저장 Spectral NN K5, 군집 seed42, ordered156 cohort 동일, 크기41/41/36/18/20.
+- membership CSV SHA256: 01cfe49bd9446b5ae866d20420025c0dc10b6615a6f78c5938a09587a0e05e2d
+- membership digest: a311be31d3194ebc826236a63903d74bcb76b5d19fc35c770d1fdd857937b84d
+- 모델8개: DLinear/NLinear/TiDE/TSMixer/iTransformer/PatchTST/NBEATS/NHITS.
+- 학습 seed42/123/777. 원 8모델 run의 모델별 설정 객체를 정확히 유지한다.
+- TRAIN2018–19, MONITOR2020H1, DEV2020H2, TEST2021.
+- input504h, horizon24h, stride24h.
+- kWh 시간합, released-value mask, history>=95%, complete24target, signed/zero 보존, masked_no_imputation 유지.
+- cap, alpha, lr, batch, sampling, scaler, scheduler, early stop와 best-state 복원 규칙 유지.
+- K3_full_settings_read_only_reference는 출처다. 이를 그대로 K5 계약으로 복사해 K3 구조 필드를 남기지 않는다.
+- K, membership, 결과 namespace, 상태/계수/행 수, TEST gate 등 필요한 구조 필드만 명시적으로 K5로 구성한다.
+- n0=75 유지. K5 actual TRAIN 참여 수를 재확인하고 n으로 사용한다. TEST 고객 수를 n으로 대입하지 않는다.
+
+5. n18 군집과 평가 support
+기존 frozen TRAIN support와 저장 K5 mapping을 조인한 참여 수는41/41/36/18/20이다.
+각 군집 고객-origin 창 수는29067/29068/25523/12762/14179다.
+기존153 TEST 고객을 K5에 조인하면40/41/35/17/20이다.
+이 값들은 기존 metadata의 조인 결과이며 새 K5 bank 검증 완료를 뜻하지 않는다.
+18은 최소20 warning이다. 군집 삭제·병합·K3 자동 복귀 또는 별도 승인 요구를 넣지 않는다.
+새 K5 bank에서 actual TRAIN 참여, shape, windows를 확인한다.
+TEST는 기존153 고객과 실제 keys/targets가 같은지 비교하며 단순 행 수 동일성으로 대체하지 않는다.
+실패나 비유한 결과가 생기면 해당 상태·분모·영향을 기록한다. 실패 고객을 빼서 성능을 계산하지 않는다.
+기존 계약에 명시적으로 허용된 structural fallback이 발생하면 그 규칙과 증거를 보존한다.
+그 상태를 새 fit 성공과 구분하고 fallback 수·이유·Global 동률 여부를 별도 보고한다.
+
+6. 실행 수와 보정 수
+Global24 호환성 검증 재사용 + 신규 local360 = 전체 logical384.
+local360 = 8모델 × 3seed × 5군집 × Scratch/Full-FT/L2-SP.
+K3 대비 총상태 수 차이144만 새로 학습하는 것이 아니다.
+K3 local checkpoint 또는 lambda를 K5 label로 바꾸어 재사용하지 않는다.
+DEV 보정80cells = 8모델 × 2방법 × 5군집. K5의 새 DEV 예측에서 각각 산출한다.
+완료 시 summary64 / seed192 / cluster320을 예상한다.
+모델당 TEST 진입 조건은48상태/10보정cells이며 전체384/80과 일치시킨다.
+
+7. Global 재사용의 검증
+현재 수용 run fingerprint:
+826ed2c65a037a1f92bd70211f02b73f17e9a20931861410b53132cb3414fd94
+Global 원 생성 identity와 새 K5 consumer identity를 각각 보존한다.
+사용자 PC의 실제 best binary를 재해시하고 ordered156, TRAIN/MONITOR values/masks/windows/keys,
+모델/seed/settings/scaler/constructor/runtime/vendor 관련 의존성을 비교한다.
+일치한 상태에만 IMPORTED_VERIFIED를 부여하고 verified count를 실제 값으로 기록한다.
+whole-run fingerprint가 K 때문에 달라진다는 이유로 자동 재학습하지 않는다.
+반대로 기존 reuse 함수의 검사를 임의로 해제하거나 metadata만으로 성공을 표시하지 않는다.
+DEV와 TEST bank reuse는 fit reuse와 별도 검증한다.
+TEST arrays는 새 계약과 DEV계수 동결 후 적절한 TEST release 단계에서 읽는다.
+불일치가 나면 원인을 남기고 영향받은 state/model만 중단·보류한다. 이미 완료된 다른 상태는 보존한다.
+
+8. 코드 및 결과 분리
+사용자 Root: D:\jeet_eweld
+Python: D:\jeet_eweld\eweld\.venv_paper310\Scripts\python.exe
+새 코드: eweld\code\jeet_forecast_k5_v1
+새 설정: eweld\configs\forecast_spectral_k5_v1
+새 결과: eweld\results\forecast_spectral_k5_v1
+기존 K3 코드·cache partition·coefficients·contract·current pointer를 덮어쓰지 않는다.
+새 runID/fingerprint, 결과 pointer, export와transfer 경로를 사용한다.
+K3 forecast runtime.py는 byte-identical로 보존한다.
+runtime SHA256: c27fe40fd5c668a33b556a0f2bd737f7cf6c84eec696fc87523fa9ec81cfc6d6
+해당 runtime의 source SHA를 쓰는 추론/anchor 검증을 유지한다.
+별도 K5 shape helper에서 Global156 + local5군집 × 모델8개 = 48개 형상을 확인한다.
+필요한 technical smoke(seed42, cluster0, 32경로)는 production과 별도 namespace/비용/상태로 기록한다.
+smoke Global을 production Global 재사용으로 바꾸거나 smoke32를 production384 완료로 계산하지 않는다.
+cluster regex0..2, K3 shape, 모델당30/6 gate, 전체240/48/192 등 고정값의 위치를 실제 코드에서 확인한다.
+숫자3의 일괄 치환은 금지한다.
+
+9. Windows 실행과 재개
+설치/Plan/Run/Resume/Collect/PackTransfer의 분리된 진입점을 구현한다.
+도구에 실제 존재하는 명령만 README에 적고, 사용자에게 가상 명령을 실행시키지 않는다.
+완료된 fit와 checkpoint는 보존하고 interrupted/failed 상태만 정해진 규칙으로 재개한다.
+처음부터 다시 학습한 작업을 checkpoint resume이라고 쓰지 않는다.
+stdout/stderr와 exit code를 전파하고 partial export를 제공한다.
+Windows sharing-denial은 제한된 횟수의 retry/backoff로 처리하며 무한 반복을 넣지 않는다.
+GPU OOM 시 batch/cap/데이터를 자동 변경하지 말고 실패와 원인을 보존한다.
+외부 GPU PID나 VEA 상태를 조회해 실행을 차단하는 정책을 넣지 않는다.
+사용자가 허용한 GPU 병행을 유지하되 동일 EWELD 작업공간 동시 쓰기는 보호한다.
+실제 GPU 동시 실행 여부를 측정하지 않았으면 병행 관측이나 독점 성능 측정을 주장하지 않는다.
+
+10. 결과 표와 비용
+K3/K5 공통153 고객의 paired 결과로 MAE/RMSE/sMAPE, 고객별 relative gain,
+negative/severe/tie, Raw/Fixed/Hierarchical, Full-FT/L2-SP를 반환한다.
+lambda, TRAIN n, reliability factors, transfer-numel ratio, best/end/cap, 지원 누락과 실패를 함께 기록한다.
+가능한 범위에서 K5 기존 예측만 읽어 이번 NOFIT과 같은 zero/low-positive/other-positive 기여를 산출한다.
+low-positive는 고객별 TRAIN positive P10이며 TEST로 임계값을 다시 고르지 않는다.
+각 고객의 seed별 지표를 평균한 후 고객 동일 가중으로 집계한다.
+153×3을 독립 고객459개로 간주하지 않는다. 기존 p/CI를 새 K5 또는 새8모델 결과에 복사하지 않는다.
+새 CI/p를 이번 첫 도구 범위에 추가하지 않는다.
+원 Global 과거 학습비용과 이번 K5 재사용 검증·새 학습·추론·보정·평가·내보내기를 분리한다.
+K5 local8.105092h는 K3 local 관측시간에서 환산한 학습 전용 계획치다.
+총 완료시간 보장이 아니다. 실제 local시간으로 일정 예상만 갱신하고 학습 설정은 그대로 유지한다.
+
+11. 검증과 산출물 구성
+실제 위험에 필요한 검증을 실시한다.
+- membership 크기/순서/digest, 384/80/64/192/320 산술과 TEST gate48/10.
+- 변조된 dependency의 reuse 거절, 올바른 generation/consumer identity 보존.
+- runtime SHA 불변, shape48과 smoke32 구분.
+- exact key/target mismatch, missing/nonfinite/failed 상태와 분모 보존.
+- zero/signed/0div0 및 customer-seed 집계 규칙.
+- 설치 경로, PS parser/exit 전파, partial export, 완료 상태를 보존하는 재개, bounded retry.
+Windows/GPU 검증을 수행할 수 없는 환경에서는 미실행 범위를 명시한다.
+구조/문법 검사를 실제 production 학습 통과라고 표시하지 않는다.
+한 ZIP 안에 코드·설정·PS 진입점·README·설치/실행/재개/회수 명령·입력계보·검증기록·manifest를 포함한다.
+요약에서 이번 완성물은 실행 도구이며 실제 K5 결과는 아직 없음을 명시한다.
+결과 ZIP에 대형 예측 배열/가중치를 포함하는지, local에 보존하고 metadata만 전달하는지 구분한다.
+일반적인 불리한 결과나 이미 완료된 NOFIT 때문에 진행을 중지하지 않는다.
+
+12. 완료 시 사용자에게 안내
+1) 완성한 실행 도구 ZIP 한 개의 다운로드 링크를 제공한다.
+2) 기존 D:\jeet_eweld에 설치하고 Plan/검증/Run으로 이어지는 실제 명령을 순서대로 제시한다.
+3) 재개와 부분 결과 회수 방법을 안내한다.
+4) 실제 미검증 사항과 K3 보존 확인을 짧게 설명한다.
+5) 실행 후 Master에 전달할 결과 ZIP의 정확한 이름/위치를 도구가 출력하도록 한다.
+라이브러리 접근이 없는 채팅에서도 첨부 ZIP만으로 제작을 진행할 수 있어야 한다.

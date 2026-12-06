@@ -1,0 +1,111 @@
+{
+  "schema": "JEET_R1_EWELD_NOFIT_MASTER_ACCEPTANCE_K5_DIRECTION_V1",
+  "decision_time_kst": "2026-12-05T23:10:24+09:00",
+  "decision": "NOFIT_ACCEPTED_K3_PRESERVED_K5_IMPLEMENTATION_NEXT",
+  "manuscript_number": "EETE-D-26-03518",
+  "source_input": {
+    "name": "JEET_EWELD_NOFIT_REVIEW_AND_K5_NEXT_PLAN_20261205_V1(1).zip",
+    "bytes": 1985800,
+    "sha256": "c0413f26008f7a92f98c558278e799ce3a2a912e3f3660218722027025bb44c5",
+    "library_file_id": "libfile_fde3_f-7509f1e9bc748191bd4705bedf54fdeb_088da33fd7ec8191aa35cfa777e143ca"
+  },
+  "accepted_K3_fingerprint": "826ed2c65a037a1f92bd70211f02b73f17e9a20931861410b53132cb3414fd94",
+  "acceptance_scope": {
+    "accepted_K3_preserved": true,
+    "no_fit_diagnostic_interpretation_accepted": true,
+    "aggregate_rows_directly_recomputed": 960,
+    "full_440640_bin_rows_recomputed_by_master": false,
+    "full_bin_reconstruction": "reported by dedicated B review, original rows absent here",
+    "original_NPZ_and_checkpoint_reopened_by_master": false,
+    "14996_input_identities_compared_to_accepted_K3_manifests": true,
+    "14996_raw_binary_files_rehashed_by_master": false,
+    "original_K3_zip_rehashed_by_master": true,
+    "new_training_or_inference_by_master": 0,
+    "new_p_or_CI": false,
+    "manuscript_edited": false,
+    "VEA_actual_forecast_acceptance_changed": false,
+    "C4_acceptance_changed": false
+  },
+  "key_findings": {
+    "approved_targets_per_seed": 1232640,
+    "zero_targets_per_seed": 275689,
+    "zero_customers": 101,
+    "zero_share_customer_weighted_pct": 21.415061811504334,
+    "zero_share_pooled_pct": 22.36573533229491,
+    "neural_zero_smape_contribution_pp": 42.83012362300867,
+    "naive24_zero_smape_contribution_pp": 1.4245234207524806,
+    "zero_gap_pp": 41.40560020225619,
+    "zero_gap_share_all64_range_pct": [
+      77.94000774238712,
+      96.50153544083746
+    ],
+    "zero_gap_share_fixed16_range_pct": [
+      85.94528810863086,
+      96.50153544083746
+    ],
+    "four_gap_pp": 5.228758169934641
+  },
+  "K5": {
+    "status": "IMPLEMENTATION_DESIGN_ACCEPTED_RUNNER_NOT_IMPLEMENTED",
+    "primary_result_remains_K3": true,
+    "partition": "stored_spectral_nn_k05_seed42",
+    "training_counts": [
+      41,
+      41,
+      36,
+      18,
+      20
+    ],
+    "training_window_counts_from_accepted_K3_metadata": [
+      29067,
+      29068,
+      25523,
+      12762,
+      14179
+    ],
+    "test_counts_from_diagnostic_mapping": [
+      40,
+      41,
+      35,
+      17,
+      20
+    ],
+    "new_K5_bank_validation_completed": false,
+    "minimum20_is_hard_gate": false,
+    "models": 8,
+    "training_seeds": [
+      42,
+      123,
+      777
+    ],
+    "global_reuse_candidates": 24,
+    "global_reuse_verified": 0,
+    "new_local_fits_planned": 360,
+    "new_local_fits_completed": 0,
+    "logical_states_planned": 384,
+    "calibration_cells_planned": 80,
+    "summary_rows_planned": {
+      "overall": 64,
+      "seed": 192,
+      "cluster": 320
+    },
+    "training_only_planning_hours": 8.105092,
+    "estimated_hours_are_guaranteed_total_runtime": false,
+    "K3_model_settings_preserved": true,
+    "scientific_scope": "post-hoc count/partition sensitivity; not fresh independent holdout or isolated K causal effect",
+    "standalone_B5": "PAUSED_BY_USER",
+    "next_action": "Build isolated K5 execution tool ZIP from captured actual source; verify dependencies on user PC then execute fixed plan.",
+    "new_user_approval_gate_added": false,
+    "repeat_NOFIT_required": false
+  },
+  "issue_ids_updated": [
+    "R4.5",
+    "R4.6",
+    "R4.7"
+  ],
+  "deadline_targets": {
+    "primary": "2026-12-11",
+    "fallback": "2026-12-14",
+    "changed": false
+  }
+}

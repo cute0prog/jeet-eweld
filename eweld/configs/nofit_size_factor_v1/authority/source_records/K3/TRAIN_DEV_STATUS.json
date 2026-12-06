@@ -1,0 +1,28 @@
+{
+  "status": "COMPLETE",
+  "technical_only": false,
+  "expected_paths": 240,
+  "completed_paths": 240,
+  "neural_fit_completed": 240,
+  "structural_global_fallback": 0,
+  "failed_attempts_this_call": [],
+  "job_limit_reached": false,
+  "models_requested": [
+    "dlinear",
+    "nlinear",
+    "tide",
+    "tsmixer",
+    "itransformer",
+    "patchtst",
+    "nbeats",
+    "nhits"
+  ],
+  "seeds_requested": [
+    42,
+    123,
+    777
+  ],
+  "new_or_resumed_jobs_this_call": 2,
+  "test_values_opened": false,
+  "completed_at": "2026-12-05T11:30:37+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "execution_fingerprint": "826ed2c65a037a1f92bd70211f02b73f17e9a20931861410b53132cb3414fd94",
+  "controls_verified": 981,
+  "test_customers": 153,
+  "test_origins": 51360,
+  "test_targets_per_seed": 1232640,
+  "prediction_banks_verified": 240,
+  "missing_input_count": 0,
+  "missing_input_paths": [],
+  "prediction_arrays_opened": false,
+  "hourly_arrays_opened": false,
+  "whole_cache_audit_performed": false
+}

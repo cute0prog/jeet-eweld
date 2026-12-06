@@ -1,0 +1,68 @@
+﻿[Master 전달] EWELD Spectral K5 완료 검토 — 2026-12-06 KST
+
+1. 결과 수신 및 완료 판정
+
+- 최종 원본: JEET_R1_EWELD_SPECTRAL_K5_RESULT_20261206T044629047153Z_4f7e8dd4ed.zip
+- SHA256: a0472d4c1c65e2dec4cb512a49ff71749b1ae313a1c4ae8f80cce5e6964f92d5
+- execution_fingerprint: 0afc08a3ce69144de16694357dc78f89e4d88151c7a84fa4bd129beea39e00bb
+- 사용자 콘솔: resume final_exit=0.
+- Global 24건 IMPORTED_VERIFIED + 신규 local 학습 360건 COMPLETE = logical state 384개.
+- Selection/test bank 각각 384개, calibration 80개, overall 64행·seed 192행·cluster 320행이 모두 COMPLETE.
+- 실행 audit 19/19 PASS. 최종 invocation의 실패 목록은 비어 있음.
+- ZIP payload 21,015개의 크기·SHA·CRC를 확인했으며 sidecar·receipt와 일치함.
+
+2. 복구 이력
+
+- 이전에 정상 완료된 380개 상태의 학습 기록과 best-state 식별자가 유지됨.
+- 기존 selection 377개와 test 144개 bank manifest가 바이트 단위로 동일하며, 누락·변경은 0건.
+- 같은 소스·계약에서 미완료 학습 4개를 step 0부터 재시작함(full checkpoint 부재). Selection 7개와 test 240개가 추가됨.
+- 별도의 selection 실패 3개는 원래 완료된 학습을 재사용하여 예측만 복구함.
+- 이 대조는 compact evidence에 포함된 기록에 대한 것임. Checkpoint·array 바이너리를 직접 검증한 범위는 아님.
+
+3. 독립 집계 검토
+
+- 고객×seed 29,376행의 오차합으로 MAE·RMSE·sMAPE를 확인함.
+- 고객 9,792행과 overall 64행·seed 192행·cluster 320행 및 paired K3/K5 64행을 재집계함.
+- Neural 64개 조합과 seasonal 16개 조합의 target-bin 기여 합을 대조함.
+- 13개 검사 모두 PASS이며 최대 절대 차이는 2.274e-13. 원예측 배열을 다시 평가한 검증은 아님.
+
+4. 핵심 성능 판단
+
+- K5 Hier L2의 평균 MAE는 Global 대비 8개 모델 모두에서 개선됨. 평균 MAE의 비율로 계산한 감소율은 0.0254~7.3459%.
+- Fixed λ의 선택 목적함수 O1은 클러스터·seed별 DEV target 행을 모아 계산한 MAE의 동일 seed 평균임. 최종 TEST의 고객 동일 가중 MAE와 집계 단위가 다르며, 기존 계약의 정의를 유지함.
+- K5 Hier L2는 Fixed L2보다 8개 모델 모두에서 MAE가 높음. Raw L2보다도 7개 모델에서 높고 TSMixer에서만 낮음.
+- Hier L2의 primary severe NTR은 8개 모델 모두 0임. 다만 iTransformer의 seed 42·123에서 각각 3/153의 severe 사례(1.9608%)가 남음.
+- TSMixer Hier L2는 153개 고객 중 112개 고객에서 lambda=0이므로 Global과 예측이 동일함. NTR 감소를 전면적인 적응 성공으로 해석하지 않아야 함.
+- K3→K5에서 raw FT·fixed FT·raw L2·fixed L2는 각 방법의 8개 모델 모두에서 평균 MAE가 개선됨.
+- K3→K5 Hier L2는 NLinear·TSMixer에서만 개선되고 나머지 6개 모델에서 악화됨. 가장 큰 증가는 NBEATS의 +0.877151 kWh이며, 다음은 NHITS의 +0.430244 kWh임.
+- Hier L2의 NTR도 K3보다 일관되게 낮지는 않음. 상세 수치는 동봉한 표 참조.
+
+5. sMAPE
+
+- 공식 MAE·sMAPE 및 support를 그대로 유지함. 고객 동일 가중 비중은 ZERO 21.4151%, SMALL_POSITIVE 12.1529%임.
+- 최종 K5 TARGET_BIN_CONTRIBUTIONS의 naïve를 포함한 960행에서 재집계함.
+- Fixed FT/L2의 16개 조합에서 ZERO 기여는 42.83012362 pp이며, naïve24의 ZERO 기여는 1.42452342 pp임.
+- ZERO 기여 차이 41.40560020 pp가 전체 sMAPE gap의 88.5250~96.4815%를 차지함.
+- 이번 작업은 원래 점수를 유지한 기여 진단임. 0값 제거, 예측 클리핑 또는 지표 변경은 없으며, 이를 'sMAPE를 해결했다'고 표현하지 않아야 함.
+- 승인된 TEST target이 모두 0인 4개 업체는 평가 범위에 따른 분류임. 이를 연중 전체의 소비량 0, 폐업 또는 오류로 확대 해석하지 않아야 함.
+
+6. 범위 및 권고
+
+- MASTER_DECISION에 따라 K3를 주 결과로 유지함. K5는 저장된 Spectral 분할을 이용한 사후 분할·클러스터 수 민감도 분석임.
+- TRAIN 고객 수는 [41,41,36,18,20], TEST는 [40,41,35,17,20]임. 최소 20개 기준은 경고이며, 모든 클러스터가 이 기준을 충족했다고 주장할 수 없음.
+- 2021 자료는 B3/K3에서 이미 관찰했으므로 새로운 독립 holdout이 아님.
+- 순수한 K의 인과효과, 세 클러스터링 알고리즘의 예측 강건성, 새로운 CI·p-value 또는 모든 seed에서 위험이 없다는 주장은 현재 범위를 넘음.
+- K5의 모델별 cap은 K3에서 고정한 값을 유지함. 현재 TEST 결과를 보고 일괄 5000 등으로 변경하지 않았음.
+- 메인에서는 K3를 주 결과로 유지하면서 K5 보조 결과의 배치를 검토해 주기 바람. Fixed/hierarchical의 위험–정확도 절충, 개별 seed의 예외, 작은 클러스터 및 sMAPE 진단을 어떻게 서술할지도 함께 검토가 필요함.
+- 이번 실행을 완료하기 위한 추가 Resume나 환경 수정은 필요 없음. 논문 자동 수정이나 주 결과 교체는 수행하지 않았음.
+
+읽는 순서
+
+00_READ_ME_FIRST_KO.txt → 01_COMPLETION_REVIEW_KO.md →
+tables/ 및 source_evidence/evaluation/SUMMARY_64.csv →
+source_evidence/comparison_k3/SUMMARY_64.csv → appendices/.
+
+검토 한계
+
+Full prediction·checkpoint, 원자료·cache 및 104,582,336-byte CUSTOMER_MONTH_SEED.csv는 원래 compact ZIP에 포함되어 있지 않음.
+실행 기록의 PASS는 독립 재현 실험이나 논문 승인을 뜻하지 않음. 이번 검토는 기록·manifest·기존 집계값을 대조한 것임.

@@ -1,0 +1,49 @@
+{
+  "schema": "JEET_EWELD8_MASTER_RESULT_REVIEW_V1",
+  "created_at_kst": "2026-12-05T21:39:10+09:00",
+  "current_result_decision": "ACCEPT_COMPLETED_POST_HOC_EXTERNAL_EXTENSION_WITH_LIMITATIONS",
+  "result_execution_fingerprint": "826ed2c65a037a1f92bd70211f02b73f17e9a20931861410b53132cb3414fd94",
+  "source_sha256": "94bc9e05eec711ecba5ba460e2d9ab22f70df5fce40b463b3787e1a3594ab9fe",
+  "required_retraining_for_acceptance": false,
+  "recommended_followup": {
+    "no_fit_diagnostic": "RECOMMENDED_NOT_EXECUTED",
+    "spectral_K5": "RECOMMENDED_SUPPLEMENT_NOT_EXECUTED",
+    "K5_replaces_primary_K3": false,
+    "models": [
+      "dlinear",
+      "nlinear",
+      "tide",
+      "tsmixer",
+      "itransformer",
+      "patchtst",
+      "nbeats",
+      "nhits"
+    ],
+    "training_seeds": [
+      42,
+      123,
+      777
+    ],
+    "K5_counts": [
+      41,
+      41,
+      36,
+      18,
+      20
+    ],
+    "K5_total_training_states": 384,
+    "K5_new_local_fits_with_compatible_global_reuse": 360,
+    "alternative_same_K_method": "row_z_kmeans_K3",
+    "alternative_K3_new_local_fits": 216,
+    "standalone_B5": "PAUSED_BY_USER"
+  },
+  "scope_notes": [
+    "Existing2021 alreadyobserved; not a new confirmatory holdout",
+    "No new CIs or pvalues",
+    "B3 numbers/statistics not mixed into current8-model run",
+    "Zero harm from TSMixer means Global ties",
+    "VEA forecast results and C4 Master acceptance not changed",
+    "No manuscript edits"
+  ],
+  "methods_comparison_main_basis": "Current8-model K3 run; B3 preserved as earlier development/pilot evidence"
+}

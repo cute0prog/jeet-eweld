@@ -1,0 +1,50 @@
+[
+  {
+    "scope": "K3",
+    "source_archive": "JEET_R1_EWELD_K3_8MODEL_RESULT_20261205T115643895227Z_2e4dd70f29(1).zip",
+    "member": "repository/eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/evaluation/MONTH_SUMMARY.csv",
+    "output": "monthly_source/K3/evaluation/MONTH_SUMMARY.csv",
+    "bytes": 335184,
+    "sha256": "588a647dd14f1be567d1c357941a8165229ded2412de45dd7865c4f2eafe6a41"
+  },
+  {
+    "scope": "K3",
+    "source_archive": "JEET_R1_EWELD_K3_8MODEL_RESULT_20261205T115643895227Z_2e4dd70f29(1).zip",
+    "member": "repository/eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/evaluation/CUSTOMER_MONTH.csv",
+    "output": "monthly_source/K3/evaluation/CUSTOMER_MONTH.csv",
+    "bytes": 40473318,
+    "sha256": "f104ac05a76fe0102da80e003e9ecb0b1a06ac717a327143f7cc680788d598be"
+  },
+  {
+    "scope": "K3",
+    "source_archive": "JEET_R1_EWELD_K3_8MODEL_RESULT_20261205T115643895227Z_2e4dd70f29(1).zip",
+    "member": "repository/eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/calibration/COEFFICIENTS.csv",
+    "output": "monthly_source/K3/calibration/COEFFICIENTS.csv",
+    "bytes": 73205,
+    "sha256": "f0b8381421ca3c9de168f8ae45e050be21b841b6f7bcc0e3cebb7cafaee9f2dc"
+  },
+  {
+    "scope": "K5",
+    "source_archive": "JEET_R1_EWELD_SPECTRAL_K5_RESULT_20261206T044629047153Z_4f7e8dd4ed.zip",
+    "member": "repository/eweld/results/forecast_spectral_k5_v1/runs/main_v1_0afc08a3ce69144de1669435/evaluation/MONTH_SUMMARY.csv",
+    "output": "monthly_source/K5/evaluation/MONTH_SUMMARY.csv",
+    "bytes": 336728,
+    "sha256": "d31ba34865a50cfd0b0d84c92025209db1e40de8e2d8293b3145aab99af5e693"
+  },
+  {
+    "scope": "K5",
+    "source_archive": "JEET_R1_EWELD_SPECTRAL_K5_RESULT_20261206T044629047153Z_4f7e8dd4ed.zip",
+    "member": "repository/eweld/results/forecast_spectral_k5_v1/runs/main_v1_0afc08a3ce69144de1669435/evaluation/CUSTOMER_MONTH.csv",
+    "output": "monthly_source/K5/evaluation/CUSTOMER_MONTH.csv",
+    "bytes": 40540506,
+    "sha256": "a5683cf09e5ba31b883d7d86c272f5c6b1480bf2bf82dddb9d4c834a15a8b5f4"
+  },
+  {
+    "scope": "K5",
+    "source_archive": "JEET_R1_EWELD_SPECTRAL_K5_RESULT_20261206T044629047153Z_4f7e8dd4ed.zip",
+    "member": "repository/eweld/results/forecast_spectral_k5_v1/runs/main_v1_0afc08a3ce69144de1669435/calibration/COEFFICIENTS.csv",
+    "output": "monthly_source/K5/calibration/COEFFICIENTS.csv",
+    "bytes": 121694,
+    "sha256": "a21a4c7665885e8d7392f203e8c1d08904ddef25b08422d1fece6b11c62c093c"
+  }
+]

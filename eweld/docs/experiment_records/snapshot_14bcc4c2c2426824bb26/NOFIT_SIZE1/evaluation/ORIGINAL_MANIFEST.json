@@ -1,0 +1,84 @@
+{
+  "files": [
+    {
+      "bytes": 7314,
+      "path": "ACTIVATION.csv",
+      "sha256": "89f68c679be3a31dfa623b53be31ced0d8dc4c2cada573e7bee8895b6e351f5a"
+    },
+    {
+      "bytes": 190969,
+      "path": "CLUSTER_SUMMARY128.csv",
+      "sha256": "3b799c13b67caf332a31468f3b7a80e3d3fa4beb5b537a320aef3c658622a3f0"
+    },
+    {
+      "bytes": 45398,
+      "path": "CONTRASTS64.csv",
+      "sha256": "1925be5c9d4bab3b3894b9bffb48140ed0576710919e4c896e1c69d5aeccc230"
+    },
+    {
+      "bytes": 1488759,
+      "path": "CUSTOMER.csv.gz",
+      "sha256": "d44348eef213b418c94d14130d29620767e18b4ade76c9326bcd87901962b476"
+    },
+    {
+      "bytes": 15138634,
+      "path": "CUSTOMER_MONTH.csv.gz",
+      "sha256": "0eb6a7c022ec1ef5038389aa6e080dea713f1270f0e923d8c7543c0a92386456"
+    },
+    {
+      "bytes": 43846439,
+      "path": "CUSTOMER_MONTH_SEED.csv.gz",
+      "sha256": "1c1332361956ec8f129859194694fa3b0c4e7f866ca96a0bdbeb81748ec0ed6f"
+    },
+    {
+      "bytes": 4335387,
+      "path": "CUSTOMER_SEED.csv.gz",
+      "sha256": "dab74b97c24a42d0a67cee5bc75a7304d21d7231c42bc066df942dceb90d0803"
+    },
+    {
+      "bytes": 6505,
+      "path": "EVALUATION.json",
+      "sha256": "1f17cc38bbf54b1f68fa2b1ad3425bfe5bbd3a7e770630c097c3e490c081e047"
+    },
+    {
+      "bytes": 633271,
+      "path": "MONTH_SUMMARY384.csv",
+      "sha256": "9b4e2e2c17d93ebc87aafa81b21a3c5bbb30a4cb2c627d357b44ad9a1e7297fc"
+    },
+    {
+      "bytes": 537657,
+      "path": "MONTHLY_CONTRASTS768.csv",
+      "sha256": "726c861c94a83a99cca198bf731ab9ff936d9698e012dbbf2d5083320aaf0d0c"
+    },
+    {
+      "bytes": 327875,
+      "path": "MONTHLY_SEVERE_CASES.csv.gz",
+      "sha256": "1d03f1806343781ebbc389a4437adca7eaba61d31edcca1cae43030aa32aefd4"
+    },
+    {
+      "bytes": 1632262,
+      "path": "SEED_MONTH_SEVERE_CASES.csv.gz",
+      "sha256": "4382a5a68c375cbc4e05ac5c9abd2f42cc1871e2229a0fb42056f6002cc0ecdf"
+    },
+    {
+      "bytes": 12758,
+      "path": "SEVERE_CUSTOMERS.csv.gz",
+      "sha256": "399933f543b20e4bbc6eb4d40c07841a8e0d4f3310166127c8bdd4a2258dbba9"
+    },
+    {
+      "bytes": 156721,
+      "path": "SIZE1_SEED_SUMMARY96.csv",
+      "sha256": "9b232e62aeb2c35f82018512b4335ba59fcecfc26e8b57eeab304dbc962924ce"
+    },
+    {
+      "bytes": 54811,
+      "path": "SIZE1_SUMMARY32.csv",
+      "sha256": "06d4036d5daab3b51a6befb220f9c620601b9108dc8ebfbc89a04348aec79dbc"
+    },
+    {
+      "bytes": 10214,
+      "path": "SUPPORT_AUDIT.json",
+      "sha256": "864df1d3c39a7e65ac128419d7e23bc0c7c791e4de957c8c1f3c4af505c24f22"
+    }
+  ]
+}

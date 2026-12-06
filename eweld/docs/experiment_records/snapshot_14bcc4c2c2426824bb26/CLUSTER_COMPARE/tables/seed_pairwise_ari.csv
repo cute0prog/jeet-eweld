@@ -1,0 +1,10 @@
+﻿partition_id,method,seed_a,seed_b,ari,nmi
+spectral_nn_k05,spectral_nn,42,123,1,1
+spectral_nn_k05,spectral_nn,42,777,1,1
+spectral_nn_k05,spectral_nn,123,777,1,1
+z_kmeans_k05,z_kmeans,42,123,0.96179308576070888,0.95132321426927802
+z_kmeans_k05,z_kmeans,42,777,0.92509798121143216,0.91922904683267737
+z_kmeans_k05,z_kmeans,123,777,0.96237479986434737,0.95842502501161297
+kmedoids_correlation_k05,kmedoids_correlation,42,123,0.94900812026548564,0.89867341525368727
+kmedoids_correlation_k05,kmedoids_correlation,42,777,0.80224054425622982,0.72749712834986757
+kmedoids_correlation_k05,kmedoids_correlation,123,777,0.77759796505948531,0.7135075122404746

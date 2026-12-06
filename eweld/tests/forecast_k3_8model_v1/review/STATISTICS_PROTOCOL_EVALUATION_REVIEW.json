@@ -1,0 +1,26 @@
+{
+  "schema": "JEET_EWELD8_STATISTICS_PROTOCOL_EVALUATION_VALIDATION_V1",
+  "status": "PASS",
+  "tests": 60,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "wall_seconds": 10.193925,
+  "fixtures": "synthetic arrays and bank files; actual packaged original source AST/config parity",
+  "GPU_execution_performed": false,
+  "Windows_PowerShell_execution_performed": false,
+  "actual_model_fit_performed": false,
+  "real_EWELD_values_or_TEST_read": false,
+  "ci_or_pvalues_generated": false,
+  "owned_files_sha256": {
+    "code/jeet_forecast_v1/statistics.py": "e55a5600ea20e02c31d03678911ce5aaea6b28753279a5c777324a0b8a573f37",
+    "code/jeet_forecast_v1/protocol.py": "922ffb6e38d181da4c9bfce32cd7a051f51840f69bfa09359a5350de8a358579",
+    "code/jeet_forecast_v1/evaluation.py": "a8deb490718a6b71409bfc688d73b474b4a9c6a6aa135e3fdc0ea8a837292167",
+    "configs/forecast_k3_8model_v1/EXECUTION_CONTRACT_TEMPLATE.json": "8e2720e1a05247faa6c3c498f90bdf72854e3d69438a03e7c108e56b2726017d"
+  },
+  "additional_no_fit_runtime_spec_check": {
+    "status": "PASS",
+    "planned_job_specs": 240,
+    "purpose": "effective_fit_config exact fields match protocol source-based caps/LR/alpha/batch/monitor/checkpoint/threads"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schema": "JEET_EWELD_CLUSTER_COMPARE_AUDIT_V1",
+  "status": "PASS",
+  "planned_clustering_fits": 9,
+  "completed_clustering_fits": 9,
+  "candidate_minimum_size_pass_is_not_technical_audit_pass": true,
+  "frozen_input_check_after": {
+    "status": "PASS",
+    "checked_files": 9,
+    "changed_files": [],
+    "checked_paths": [
+      ".local/CURRENT_PREPARATION.json",
+      "eweld/cache/preparation/2620879bb86bcdc1e322eeaf/preparation/preparation_identity.json",
+      "eweld/cache/preparation/2620879bb86bcdc1e322eeaf/preparation/preparation_summary.json",
+      "eweld/cache/preparation/2620879bb86bcdc1e322eeaf/preparation/preparation_manifest.json",
+      "eweld/cache/preparation/2620879bb86bcdc1e322eeaf/preparation/cohort.csv",
+      "eweld/cache/preparation/2620879bb86bcdc1e322eeaf/preparation/W168.csv",
+      "eweld/cache/preparation/2620879bb86bcdc1e322eeaf/preparation/partition/partition_summary.json",
+      "eweld/cache/preparation/2620879bb86bcdc1e322eeaf/preparation/partition/membership.csv",
+      "eweld/cache/preparation/2620879bb86bcdc1e322eeaf/preparation/partition/stability_diagnostics.json"
+    ],
+    "raw_or_hourly_payload_files_opened": 0
+  },
+  "data_access_boundary": {
+    "enforcement": "Python audit hook for open and protected-path mutations during review",
+    "allowed_data_files": [
+      ".local/CURRENT_PREPARATION.json",
+      "eweld/cache/preparation/2620879bb86bcdc1e322eeaf/preparation/W168.csv",
+      "eweld/cache/preparation/2620879bb86bcdc1e322eeaf/preparation/cohort.csv",
+      "eweld/cache/preparation/2620879bb86bcdc1e322eeaf/preparation/partition/membership.csv",
+      "eweld/cache/preparation/2620879bb86bcdc1e322eeaf/preparation/partition/partition_summary.json",
+      "eweld/cache/preparation/2620879bb86bcdc1e322eeaf/preparation/partition/stability_diagnostics.json",
+      "eweld/cache/preparation/2620879bb86bcdc1e322eeaf/preparation/preparation_identity.json",
+      "eweld/cache/preparation/2620879bb86bcdc1e322eeaf/preparation/preparation_manifest.json",
+      "eweld/cache/preparation/2620879bb86bcdc1e322eeaf/preparation/preparation_summary.json"
+    ],
+    "observed_unique_data_reads": [
+      ".local/CURRENT_PREPARATION.json",
+      "eweld/cache/preparation/2620879bb86bcdc1e322eeaf/preparation/W168.csv",
+      "eweld/cache/preparation/2620879bb86bcdc1e322eeaf/preparation/cohort.csv",
+      "eweld/cache/preparation/2620879bb86bcdc1e322eeaf/preparation/partition/membership.csv",
+      "eweld/cache/preparation/2620879bb86bcdc1e322eeaf/preparation/partition/partition_summary.json",
+      "eweld/cache/preparation/2620879bb86bcdc1e322eeaf/preparation/partition/stability_diagnostics.json",
+      "eweld/cache/preparation/2620879bb86bcdc1e322eeaf/preparation/preparation_identity.json",
+      "eweld/cache/preparation/2620879bb86bcdc1e322eeaf/preparation/preparation_manifest.json",
+      "eweld/cache/preparation/2620879bb86bcdc1e322eeaf/preparation/preparation_summary.json"
+    ],
+    "data_read_event_count": 27,
+    "denied_events": [],
+    "raw_value_files_read": false,
+    "hourly_or_window_cache_files_read": false,
+    "load_value_payloads_2020_2021_read": false,
+    "existing_metadata_contains_pretest_presence_and_test_quality_counts": true,
+    "full_raw_cache_audit_performed": false
+  },
+  "forecasting_model_fit_performed": false,
+  "prediction_performed": false,
+  "test_error_calculated": false,
+  "automatic_method_selection": false,
+  "selected_partition_pointer_changed": false,
+  "output_check": {
+    "declared_artifact_count": 16,
+    "all_declared_artifacts_nonempty": true,
+    "fixed_customer_count": 156,
+    "verified_fit_memberships": 9,
+    "verified_membership_rows": 1404,
+    "verified_cluster_count_rows": 45,
+    "representative_rows_equal_seed42_bank": true,
+    "baseline_export_equal_original": true,
+    "minimum20_gate_recalculated_from_exported_assignments": true
+  },
+  "tool_source_check_after": {
+    "status": "PASS",
+    "checked_files": 17,
+    "changed_files": []
+  },
+  "git_head_unchanged": true
+}

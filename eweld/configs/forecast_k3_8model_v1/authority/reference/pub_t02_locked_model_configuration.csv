@@ -1,0 +1,9 @@
+﻿model,train_scheme,history_hours,training_ceiling_steps,adaptation_method,adaptation_alpha,source_contract
+dlinear,recent_2023,504,5000,l2sp,0.0001,Stage12 final approved scientific_contract
+nlinear,history_2020_2023,504,5000,l2sp,0.0001,Stage12 final approved scientific_contract
+tide,recent_2023,336,9000,l2sp,0.0001,Stage12 final approved scientific_contract
+tsmixer,history_2020_2023,840,7000,l2sp,0.0001,Stage12 final approved scientific_contract
+itransformer,history_2020_2023,672,5000,l2sp,0.0001,Stage12 final approved scientific_contract
+patchtst,recent_2023,672,10000,l2sp,0.01,Stage12 final approved scientific_contract
+nbeats,recent_2023,336,9000,l2sp,0.0001,Stage12 final approved scientific_contract
+nhits,history_2020_2023,504,9000,l2sp,0.1,Stage12 final approved scientific_contract

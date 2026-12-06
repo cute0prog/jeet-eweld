@@ -1,0 +1,126 @@
+{
+  "schema": "JEET_EWELD_GITHUB_ARCHIVE_PACKAGE_MANIFEST_V1",
+  "package": "JEET_EWELD_GITHUB_ARCHIVE_UPLOAD_V1",
+  "version": "1.0.0",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 87,
+      "sha256": "302ec6e3795ed1f05878c0c00ff35137232b7f19837287f6d605cf8c19e09220"
+    },
+    {
+      "path": "00_ARCHIVE_AND_PUSH.ps1",
+      "bytes": 903,
+      "sha256": "90f4340c0c2549f3ae5022e7ed53f3f09e11c4b6e9c7f7d8cf417e6f52e96782"
+    },
+    {
+      "path": "00_READ_ME_FIRST_KO.md",
+      "bytes": 13029,
+      "sha256": "9640f6d472e8774d0d093e514687e23dc4bbbdc92cf93acc403728e81d0d81b2"
+    },
+    {
+      "path": "01_PREVIEW.ps1",
+      "bytes": 903,
+      "sha256": "c8c7995f86be6a05d86841ccff732772b2a80b5c2079765214910b41d0e92e77"
+    },
+    {
+      "path": "02_PUSH_RETRY.ps1",
+      "bytes": 903,
+      "sha256": "90f4340c0c2549f3ae5022e7ed53f3f09e11c4b6e9c7f7d8cf417e6f52e96782"
+    },
+    {
+      "path": "03_STATUS.ps1",
+      "bytes": 902,
+      "sha256": "223f315d3edf06325e5e6651f9600cf7f1899602f9bba7ad6fae9c4654b648c3"
+    },
+    {
+      "path": "GITHUB_ARCHIVE.ps1",
+      "bytes": 11622,
+      "sha256": "116563ef865e8c207dc42c40d829accc1c33089aebb6c3e543979da25fa4e13e"
+    },
+    {
+      "path": "payload/jeet_git_archive/__init__.py",
+      "bytes": 93,
+      "sha256": "bbbd3af4e60b5a0326710579085cf786d62b1d0013317f127cbdf4f3b4ddc2cd"
+    },
+    {
+      "path": "payload/jeet_git_archive/cli.py",
+      "bytes": 14210,
+      "sha256": "8d61e4313af3895bbbcebb63a45849deffcddeaea81a5c6050419af53098667e"
+    },
+    {
+      "path": "payload/jeet_git_archive/collector.py",
+      "bytes": 44780,
+      "sha256": "cab6d306e2a40b672a39dd2a17668ff375f76d0bd759b0900d3bba741f284ba0"
+    },
+    {
+      "path": "payload/jeet_git_archive/common.py",
+      "bytes": 7326,
+      "sha256": "bf05306521f07bc31c893c3d76f78be9ab1379cf7ba3d2cb8a5b79bf524c47a5"
+    },
+    {
+      "path": "payload/jeet_git_archive/publisher.py",
+      "bytes": 27413,
+      "sha256": "0448c3d7718b9b28abb106f57a86a6bc8e2b2b3b009c9c27c68b2cf353cfad8b"
+    },
+    {
+      "path": "tests/test_cli_common.py",
+      "bytes": 15874,
+      "sha256": "07e624f98050c797e348cbafce2925c87021399ab60fe36a1c864fd063c4b5d4"
+    },
+    {
+      "path": "tests/test_collector.py",
+      "bytes": 23935,
+      "sha256": "f46a183bb492d7d4f9f3aaf977e0ebe8136faaba08395b91fb509352d458e77b"
+    },
+    {
+      "path": "tests/test_integration.py",
+      "bytes": 14182,
+      "sha256": "3fdd081e2d6d01323c3fff164a30d4a47ca204ec6b9abebe7d1172d51ef5737c"
+    },
+    {
+      "path": "tests/test_powershell_static.py",
+      "bytes": 5324,
+      "sha256": "e98424019174fd7bef0f92cd891a0fd8ccb3ed8bf192ca3ff47d6ea8a1c7fc94"
+    },
+    {
+      "path": "tests/test_publisher.py",
+      "bytes": 13197,
+      "sha256": "ae55092c12ca190506d9d73a529a17d828eb6039fd47c42ec7c18477ec3ed131"
+    },
+    {
+      "path": "verification/BUILD_VERIFICATION.json",
+      "bytes": 1192,
+      "sha256": "6a6634fcc50c2677dbdf2eeaeb4989689225499c882a1d4a80943dc0bb12e592"
+    },
+    {
+      "path": "verification/BUILD_VERIFICATION_KO.md",
+      "bytes": 3715,
+      "sha256": "03d8414d496c799f738716a903d9bd78e8edfee75c0fbcc6b2743f5f3e780665"
+    },
+    {
+      "path": "verification/COLLECTOR_REVIEW.md",
+      "bytes": 4648,
+      "sha256": "dfd1f10f42cf26d2f727e2741aa6e36029e0aa2d05d616249eb17cf6fb27b044"
+    },
+    {
+      "path": "verification/GIT_PUBLISH_REVIEW_KO.md",
+      "bytes": 4791,
+      "sha256": "a30bdd1df8a10ffa87f119c4d627b413f96eeae6b07c505a01672462a36b79e0"
+    },
+    {
+      "path": "verification/POWERSHELL_REVIEW.md",
+      "bytes": 2873,
+      "sha256": "cd36c4d9c8fead45705d37066f6d28daba357274bc472de7bedea490268155be"
+    },
+    {
+      "path": "verification/TEST_CONSOLE.txt",
+      "bytes": 108765,
+      "sha256": "6413b3247a2187194116e21e512e0c216cb9acfff63ff90502bc4106e1d05f2f"
+    }
+  ],
+  "manifest_excludes_itself": true,
+  "runtime_default_root": "D:\\jeet_eweld",
+  "remote_scope": "cute0prog/jeet-eweld",
+  "actual_github_write_performed_by_build": false
+}

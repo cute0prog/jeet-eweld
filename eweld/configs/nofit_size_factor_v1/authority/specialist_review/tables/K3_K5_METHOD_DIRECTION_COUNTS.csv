@@ -1,0 +1,9 @@
+﻿method,models_lower_MAE_K5,models_equal_MAE,models_higher_MAE_K5,new_significance_test
+global,0,8,0,False
+scratch,7,0,1,False
+full_ft_raw,8,0,0,False
+full_ft_fixed,8,0,0,False
+full_ft_hierarchical,3,0,5,False
+l2sp_raw,8,0,0,False
+l2sp_fixed,8,0,0,False
+l2sp_hierarchical,2,0,6,False

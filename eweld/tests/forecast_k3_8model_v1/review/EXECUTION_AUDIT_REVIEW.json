@@ -1,0 +1,41 @@
+{
+  "schema": "JEET_EWELD8_EXECUTION_AUDIT_TOOL_REVIEW_V1",
+  "status": "PASS",
+  "tests": 12,
+  "failures": 0,
+  "errors": 0,
+  "skips": 0,
+  "wall_seconds": 0.280695,
+  "fixture_scope": "Synthetic full240 job metadata/tiny evidence bytes and64 metric rows; no actual weights/model fitting/GPU/test values",
+  "schema_fix": "CSV file identity records also carry row counts; compare only SHA256 and bytes, retain row metadata",
+  "gate_checks": [
+    "full240 unique path matrix",
+    "selected best SHA/best-end-cap/finite monitor loss/stop reason",
+    "full checkpoint resume qualification",
+    "structural fallback not neural fit; same model/seed Global anchor",
+    "48 unique DEV cells with same3seeds and eligible complete finite coefficients",
+    "64 complete primary rows with actual finite metrics and same3seeds",
+    "actual evaluation file SHA256/bytes",
+    "pretest no TEST payload access including Windows path separators",
+    "posthoc limits retained"
+  ],
+  "negative_cases": [
+    "missing seed or path",
+    "partial64 summary",
+    "best byte/hash change",
+    "source change",
+    "pretest TEST payload",
+    "table hash corruption",
+    "one seed/duplicate DEV cells",
+    "COMPLETE label with missing numeric metric",
+    "false freshholdout claim",
+    "unqualified resume"
+  ],
+  "actual_model_fit_performed": false,
+  "GPU_execution_performed": false,
+  "real_EWELD_values_read": false,
+  "files_sha256": {
+    "code/jeet_forecast_v1/audit.py": "970aa1443ba8ef2bdbf49f67d683e55d69a136518bda5962d1339c95d8afc0de",
+    "tests/forecast_k3_8model_v1/test_execution_audit.py": "c20fb705707500454bb7a2c6a16512433f5f31371ff92dab533bcad8ea740e35"
+  }
+}

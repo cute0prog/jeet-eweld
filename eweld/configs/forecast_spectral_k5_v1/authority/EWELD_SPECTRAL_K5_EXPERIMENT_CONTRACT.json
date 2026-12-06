@@ -1,0 +1,143 @@
+{
+  "schema": "JEET_EWELD_SPECTRAL_K5_EXECUTION_AUTHORITY_V1",
+  "authority": "Master NOFIT acceptance and K5 handoff 20261205 V1; user authorized execution package build",
+  "scope": "POST_HOC_SPECTRAL_K5_COUNT_AND_PARTITION_SENSITIVITY_PRESERVE_K3",
+  "input_identities": {
+    "received_review_zip": {
+      "name": "JEET_EWELD_CLUSTER_COMPARE_REVIEW_AND_MASTER_HANDOFF_V1.zip",
+      "bytes": 2616472,
+      "sha256": "9badb60800aee6a89018461e437ed9c90635317cf54df80102cd3a0f1e566f54",
+      "library_file_id": "libfile_fde3_f-007076ae34488191b92352156689f955_088da33fd7ec8191aa35cfa777e143ca"
+    },
+    "original_result_zip_sha256": "3f554a0dea0183c399fa529ccc9b3fded508d3d2f20cb5409828098c62eaec06",
+    "preparation_fingerprint": "e0e9e2a55704f776e54db75845049f665398f1228d54cb52e0797ace97f33929",
+    "cohort_fingerprint": "9fe4f1dec54b61f6a8e1dbcd8aec754561b4cf2b24fae8252ad00a5837e0aea4",
+    "partition_fingerprint": "6ed65f67cfbc79d0ee8390a20e1ffe3fa3816e077bc0433fce937af482f30d9c",
+    "partition_result_fingerprint": "cd1bccf757dc000d9863f4ea2e6a11a39d2c0ce64714b5940b372a675e9ddb25",
+    "portable_preparation_fingerprint": "2620879bb86bcdc1e322eeaf243da6a06973bf15b3fca326457b9698fe64bd3b",
+    "baseline_membership_csv_sha256": "80a6c44cafee2a737a6a3ae3e768d1e382c28c8eada0c0e96850064faf6d0bec",
+    "W168_csv_sha256": "8570930907fd563b4b819bb3432200404175196ad129a8d20f9c7715052fec76",
+    "normalized_local_archive_sha256": "def5152e74a93aa5295c2b2eaa67415aa81e87181559079a4a7557f7d5f51184",
+    "normalized_local_archive_bytes": 988715242,
+    "source_identity_is_new_local_archive_not_prior_B1_zip": true,
+    "canonical_status_before": {
+      "revision": 13,
+      "library_version": 12,
+      "sha256": "af5c921f0e8710d6d1f427ca526a97f225ed815205f1e963297d9a61cdbace8b"
+    }
+  },
+  "cohort_and_time": {
+    "pretest_n": 156,
+    "cluster_counts": [
+      41,
+      41,
+      36,
+      18,
+      20
+    ],
+    "TRAIN": [
+      "2018-01-01",
+      "2020-01-01"
+    ],
+    "MONITOR": [
+      "2020-01-01",
+      "2020-07-01"
+    ],
+    "DEV": [
+      "2020-07-01",
+      "2021-01-01"
+    ],
+    "TEST": [
+      "2021-01-01",
+      "2022-01-01"
+    ],
+    "intervals": "half-open",
+    "history_hours": 504,
+    "horizon_hours": 24,
+    "origin_stride_hours": 24,
+    "cutoff_hour": 0,
+    "known_expected_test_scoreable_n": 153,
+    "known_expected_test_origins": 51360,
+    "test_counts_role": "Prior/returned quality reference under unchanged windows; validate actual keys before reuse, not proof of old/new tensor equality",
+    "clustering_features": "2018–2019 mean-ratio W168",
+    "cohort_selection": "Existing 2018–2020 presence rule, not wholly TRAIN-only"
+  },
+  "data_adapter": {
+    "quarter_hour_quantity": "interval energy kWh",
+    "hourly": "sum exactly four unique aligned finite quarter-hour values",
+    "error_units": "MAE/RMSE/absolute differences in kWh",
+    "mask": "published released value exists, not original unprocessed observation",
+    "primary_window_policy": "preserve current masked_no_imputation and accepted model-mask adapter",
+    "history_presence_fraction": 0.95,
+    "time_basis": "dataset_naive with existing interval-start assumption",
+    "negative_value_policy": "preserve finite signed values and report under existing EWELD contract, do not silently copy VEA nonnegative mask",
+    "zero_values": "observations; do not remove future-zero customers",
+    "C_UNIT": "closed; no reopening or numeric conversion"
+  },
+  "models": [
+    "dlinear",
+    "nlinear",
+    "tide",
+    "tsmixer",
+    "itransformer",
+    "patchtst",
+    "nbeats",
+    "nhits"
+  ],
+  "neural_seeds": [
+    42,
+    123,
+    777
+  ],
+  "outputs": [
+    "global",
+    "scratch",
+    "full_ft_raw",
+    "full_ft_fixed",
+    "full_ft_hierarchical",
+    "l2sp_raw",
+    "l2sp_fixed",
+    "l2sp_hierarchical"
+  ],
+  "k5_membership": {
+    "relative_path": "STORED_K5_MEMBERSHIP_AS_RECEIVED.csv",
+    "csv_sha256": "01cfe49bd9446b5ae866d20420025c0dc10b6615a6f78c5938a09587a0e05e2d",
+    "assignment_digest": "a311be31d3194ebc826236a63903d74bcb76b5d19fc35c770d1fdd857937b84d",
+    "cluster_sizes": [
+      41,
+      41,
+      36,
+      18,
+      20
+    ],
+    "cluster_seed": 42,
+    "method": "spectral_nn_k05"
+  },
+  "actual_train_participation_to_verify": [
+    41,
+    41,
+    36,
+    18,
+    20
+  ],
+  "reference_train_window_counts": [
+    29067,
+    29068,
+    25523,
+    12762,
+    14179
+  ],
+  "reference_test_counts": [
+    40,
+    41,
+    35,
+    17,
+    20
+  ],
+  "minimum20_is_warning_only": true,
+  "model_settings": "exact accepted K3 scientific settings; no cap alpha n0 batch revision",
+  "GPU_policy": "no external process query or cross-project lease; same workspace write lock preserved",
+  "standalone_B5": "PAUSED_BY_USER",
+  "K3_primary_preserved": true,
+  "no_new_approval_gate": true
+}

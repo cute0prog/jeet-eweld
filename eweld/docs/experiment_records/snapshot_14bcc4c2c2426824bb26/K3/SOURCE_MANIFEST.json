@@ -1,0 +1,122 @@
+{
+  "fingerprint": "24c3927f1599edc748caa49f68a14614324602adf152958fc7a28d3d36b28d65",
+  "files": [
+    {
+      "path": "__init__.py",
+      "sha256": "fd86146691c9fb37aa8e5311cbb550b17accc262b6a780588b0e093624cdf7db",
+      "bytes": 131
+    },
+    {
+      "path": "audit.py",
+      "sha256": "970aa1443ba8ef2bdbf49f67d683e55d69a136518bda5962d1339c95d8afc0de",
+      "bytes": 9745
+    },
+    {
+      "path": "cli.py",
+      "sha256": "5f0bfe63d32e8409de551248c5b81a84188c58d706f50693bf38d692803b1638",
+      "bytes": 8689
+    },
+    {
+      "path": "common.py",
+      "sha256": "20d49ba3c7fb38cbaf026e1323247c5fbd4408ea11985288e99f4bfcd0e68ac4",
+      "bytes": 4343
+    },
+    {
+      "path": "coordinator.py",
+      "sha256": "bed3217dc3574585b25288d75181a1d27770b36121fe4746346b4d6b5eafe421",
+      "bytes": 40780
+    },
+    {
+      "path": "data.py",
+      "sha256": "61bddd24c3d2a019ea308bdbb5d17b6cee17bfadcc6adafd3c69747fa89d333c",
+      "bytes": 18567
+    },
+    {
+      "path": "evaluation.py",
+      "sha256": "a8deb490718a6b71409bfc688d73b474b4a9c6a6aa135e3fdc0ea8a837292167",
+      "bytes": 26050
+    },
+    {
+      "path": "predictions.py",
+      "sha256": "21e889922f035dd1164271bb80899a2c7d2d22ed43498c2ef04ae3ea773df75d",
+      "bytes": 6984
+    },
+    {
+      "path": "protocol.py",
+      "sha256": "922ffb6e38d181da4c9bfce32cd7a051f51840f69bfa09359a5350de8a358579",
+      "bytes": 29779
+    },
+    {
+      "path": "reporting.py",
+      "sha256": "555b6de0260c4c51dc6d3933e67db034114627a33b9fab7a77ee9eeb8c31b197",
+      "bytes": 31921
+    },
+    {
+      "path": "reuse.py",
+      "sha256": "13a43797a24f7b514f9e0e4a4d74a5a098ee5a3fea05a202055fe4429dbf2572",
+      "bytes": 8333
+    },
+    {
+      "path": "runtime.py",
+      "sha256": "c27fe40fd5c668a33b556a0f2bd737f7cf6c84eec696fc87523fa9ec81cfc6d6",
+      "bytes": 114854
+    },
+    {
+      "path": "statistics.py",
+      "sha256": "e55a5600ea20e02c31d03678911ce5aaea6b28753279a5c777324a0b8a573f37",
+      "bytes": 46357
+    },
+    {
+      "path": "transfer.py",
+      "sha256": "7d2630bbdfc669c85c55f3c3205aef1257aec6c10122351917410ad095eb8750",
+      "bytes": 43817
+    },
+    {
+      "path": "vendor/jeet_original/config/stage07_adaptive_global.json",
+      "sha256": "edc8ec4008a89b41f7423ede8f563d84a3b815102c313054657290427afdbc86",
+      "bytes": 4931
+    },
+    {
+      "path": "vendor/jeet_original/config/stage08_adaptation_shrinkage.json",
+      "sha256": "e185c1e7bf8a2320decc8a209794d10ab5d55e4482a66bd2a986b54a23687353",
+      "bytes": 18283
+    },
+    {
+      "path": "vendor/jeet_original/src/jeet_final/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "vendor/jeet_original/src/jeet_final/stage07_adaptive_global.py",
+      "sha256": "af3669c9fc5c708d0dd584da3f3ef13ea117b5abeea7f1addd71892857de8410",
+      "bytes": 58768
+    },
+    {
+      "path": "vendor/jeet_original/src/jeet_final/stage08_adaptation_shrinkage.py",
+      "sha256": "0b01be4c7db58511cbde739c893f12adfb9d3ddceecf699aedf3b0948601114d",
+      "bytes": 40016
+    },
+    {
+      "path": "vendor/jeet_original/stages/stage_08_training_worker.py",
+      "sha256": "a194e86c1663e3bb2dc9234006df78f25fe7e3ddfb08b3f27a7cbdb7b20d9f21",
+      "bytes": 56540
+    },
+    {
+      "path": "worker.py",
+      "sha256": "73d24203bd80afa15559ae919f644d4481551b54f8afbb4e2868e68420d6dd4b",
+      "bytes": 4713
+    }
+  ],
+  "shared_operational_source": {
+    "jeet_portable/common.py": {
+      "sha256": "c482c7e957dd52cecc283ec6857327ad77f6d38cee083d6e17bdfc6ebf62056e",
+      "bytes": 14544
+    }
+  },
+  "original_source_manifest_sha256": "f391357c7b8aa9bfe9abe2f420b306e104ba88b9eb4f64b42d48737a77a89120",
+  "authority_sha256": {
+    "EWELD_K3_8MODEL_EXPERIMENT_CONTRACT.json": "78d62751408cb0f4bbc9ec3923b680202e6e2caff607231c96cf52e05ef6137a",
+    "EWELD_K3_MASTER_DECISION.json": "bd5a6410af7b95c4dc4295a0901d2efaf41a40564f5c31bf0d5186b717910d8b",
+    "SOURCE_IDENTITIES.json": "717436d483cef70bb42c07db44207a5f07ddf60199be9b39e2ce1d19467ae3e3"
+  }
+}

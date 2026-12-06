@@ -1,0 +1,16 @@
+{
+  "files": [
+    {
+      "relative_path": "eweld/cache/preparation/2620879bb86bcdc1e322eeaf/preparation/preparation_summary.json",
+      "sha256": "bb45c3fc67eac7a8ee12f1c39161f32e05e7f5c01f31a9b0d17495462b0e9944",
+      "bytes": 13300
+    },
+    {
+      "relative_path": "eweld/cache/preparation/2620879bb86bcdc1e322eeaf/preparation/windows_test.csv",
+      "sha256": "29a8de4a91c0fbd35bf95e0b08b43043c1dc01dbc6427462b4f36582215658a2",
+      "bytes": 5065118
+    }
+  ],
+  "at": "2026-12-05T13:26:30+00:00",
+  "purpose": "Verify frozen protocol/window bytes even when all customer diagnostics are reused"
+}

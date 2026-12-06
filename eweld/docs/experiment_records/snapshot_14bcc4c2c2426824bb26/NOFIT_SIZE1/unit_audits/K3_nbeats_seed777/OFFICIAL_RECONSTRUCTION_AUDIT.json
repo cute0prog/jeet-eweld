@@ -1,0 +1,18 @@
+{
+  "maximum_absolute_difference": {
+    "absolute_error_sum": 0.0,
+    "mae": 0.0,
+    "rmse": 0.0,
+    "smape": 0.0,
+    "smape_sum": 0.0,
+    "squared_error_sum": 0.0
+  },
+  "reference": {
+    "bytes": 9320522,
+    "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/evaluation/CUSTOMER_SEED.csv",
+    "sha256": "ca4fc8c950badee600b53e14430b0b0b00822a601783b118338efe0f52355fa9"
+  },
+  "rows": 1071,
+  "scope": "Accepted Global/raw/fixed/official-H annual customer-seed metrics reconstructed from the same pointwise arrays.",
+  "status": "PASS"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "JEET_EWELD8_REUSE_REGISTER_V1",
+  "recorded_at": "2026-12-05T01:32:13+00:00",
+  "required_proof": [
+    "TRAIN_MONITOR_values_masks_window_digests",
+    "fixed_membership_channel_order",
+    "history_horizon_scaler_model_seed_initialization",
+    "source_runtime_versions",
+    "cap_lr_optimizer_scheduler_earlystop_policy",
+    "best_checkpoint_content_identity",
+    "prediction_key_unit_and_DEV_definition_for_prediction_or_coefficient_reuse"
+  ],
+  "candidates": [],
+  "packaging_hash_alone_is_not_a_reuse_decision": true,
+  "same_156_K3_counts_alone_are_not_identity": true,
+  "old_results_modified": false,
+  "planned_states_before_reuse": 240,
+  "claimed_new_fits_after_reuse": null,
+  "status": "NOT_AVAILABLE",
+  "reason": "No prior artifact location supplied; current run completions are verified separately."
+}

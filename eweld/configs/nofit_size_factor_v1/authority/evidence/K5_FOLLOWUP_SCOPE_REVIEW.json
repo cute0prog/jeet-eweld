@@ -1,0 +1,120 @@
+{
+  "document": "K5_FOLLOWUP_SCOPE_REVIEW",
+  "reviewed_at_kst": "2026-12-06T14:20:52+09:00",
+  "source_execution_fingerprint": "0afc08a3ce69144de16694357dc78f89e4d88151c7a84fa4bd129beea39e00bb",
+  "recommendation": "No mandatory new neural training. Recommend one bounded no-fit size-factor ablation across both K3 and K5, all8models andFT/L2, if one supplementary experiment is undertaken; preserves existingK3 primary/K5 sensitivity. Directly addresses R4.4 and component isolation beyond prior DLinear-only B4. No n0search or favorable-model selection.",
+  "direct_scope": "Read frozen settings, coefficients, budget and validation-curve metadata; grouped existing tables; no fit, forward prediction, prediction blending, score recalculation, p or CI.",
+  "new_training_or_prediction": false,
+  "local_budget": {
+    "n": 360,
+    "cap_hits": 196,
+    "best_in_last_tenth": 151,
+    "best_at_cap": 44,
+    "best_at_cap_and_last_window_decreasing": 44,
+    "fit_seconds_sum": 26110.25674990099,
+    "recorded_wall_seconds_sum": 28556.194654496387,
+    "cost_lower_bound_jobs": 4,
+    "not_proof_of_nonconvergence": true
+  },
+  "coefficients": {
+    "cells": 80,
+    "hier_zero_cells": 8,
+    "zero_from_fixed_selection": 2,
+    "zero_from_attenuation_rounding": 6,
+    "K5_size_factors": [
+      0.35344827586206895,
+      0.35344827586206895,
+      0.32432432432432434,
+      0.1935483870967742,
+      0.21052631578947367
+    ],
+    "K3_size_factors_reference": [
+      0.46808510638297873,
+      0.3902439024390244,
+      0.358974358974359
+    ],
+    "size1_algebra_only_not_scored": {
+      "factors_held": "fixed lambda, f_seed, stability, rounding from current80cells; set sizefactor1 only",
+      "changed_lambda_cells": 78,
+      "remaining_zero": 2,
+      "lambda_range": [
+        0.0,
+        0.9
+      ],
+      "not_new_frozen_calibration": true,
+      "performance_measured": false
+    },
+    "K5_hierarchical_formula_reconstruction_80cells": "PASS absolute tolerance1e-12"
+  },
+  "priority": [
+    {
+      "tier": "required_for_claim_accuracy_not_new_training",
+      "task": "K3primary/K5sensitivity, 360newlocal+24Globalreuse, structuralfallback0 versuslambda0, same153support, mixedranks andseed/monthrisk"
+    },
+    {
+      "tier": "recommended_one_bounded_no_fit_ablation",
+      "task": "K3 andK5 x8models xFT/L2=32series. Set only sizefactor1; preserve existingfixedlambda/fseed/stability/rounding3seeds raw/globalpredictions/support. K3 48+K5 80=128coefficientcells. No newfit or neuralforward; pointwisepredictionreblend andmetriccomputation required."
+    },
+    {
+      "tier": "existing_evidence_report",
+      "task": "Use monthly/cluster/seed risk summaries ifrootrecovers them fromoriginalZIP; do not request anothercustomer-monthdiagnostic workflow already underway."
+    },
+    {
+      "tier": "defer",
+      "task": "newseeds, alternateclusteralgorithm training, broadcap/alpha/n0grid, continuous-gridretuning, architecturechanges; B5remains paused"
+    }
+  ],
+  "if_budget_sensitivity_later": {
+    "candidate": "DLinear based on MONITOR metadata and low cost, not TEST ranking",
+    "sample": "all5clusters x3seeds xScratch/FT/L2=45 newlocalfits withsameGlobal",
+    "one_change": "one predeclared largerlocalcap shared by allmethods; fixedLRschedule/otherconfig; freshDEVcalibration and originalrunpreserved",
+    "not_authorized_or_executed_by_this_review": true,
+    "not_recommend_just_TSMixer_adaptation_longer": "TSMixerFT/L2 cap only3/30 whereasScratch15/15; poorRawTESTdoesnotjustify targetedcap expansion"
+  },
+  "source_files": [
+    "01_COMPLETION_REVIEW_KO.md",
+    "appendices/SCIENTIFIC_SCOPE_REVIEW_KO.md",
+    "source_evidence/EXECUTION_CONTRACT.json",
+    "source_evidence/calibration/COEFFICIENTS.csv",
+    "source_evidence/TRAINING_COST.csv",
+    "source_evidence/VALIDATION_CURVE_DIAGNOSTIC.csv",
+    "source_evidence/BUDGET_DIAGNOSTIC.json"
+  ],
+  "recommended_bounded_ablation": {
+    "partitions": [
+      "K3",
+      "K5"
+    ],
+    "models": 8,
+    "transfer_procedures": [
+      "full_ft",
+      "l2sp"
+    ],
+    "summary_configurations": 32,
+    "training_seeds": [
+      42,
+      123,
+      777
+    ],
+    "coefficient_cells": 128,
+    "original_factors_preserved": [
+      "lambda_fixed",
+      "f_seed",
+      "stability_factor",
+      "round_step",
+      "rounding"
+    ],
+    "single_changed_factor": "f_size=1",
+    "new_neural_training": 0,
+    "new_neural_forward_passes": 0,
+    "pointwise_reblending_and_scoring_required": true,
+    "cannot_compute_from_only_MAE_summaries": true,
+    "data_scope": "existing153TESTcustomers; existingfixedexactkeysandtargets; datasetunitkWh; no customerexclusion/zero-removal/clipping",
+    "report": "originalhier vs size1 accuracy andrisk, fixed/raw/global anchors, K3-K5 paired difference, seed/month exceptions",
+    "new_p_or_CI": false,
+    "interpretation": "within-partition conditional sizefactor effect, not solecauseofK3K5difference;posthoc observedTEST",
+    "official_outputs_replaced": false,
+    "performance_run_by_this_review": false,
+    "source_limit": "K5contract+coefficients reviewed; currentinputdoesnot contain actual runtimePython or K3coefficientfile. Use PCactualfrozencontract/coefficients/cache for execution; do not invent/reselect them."
+  }
+}

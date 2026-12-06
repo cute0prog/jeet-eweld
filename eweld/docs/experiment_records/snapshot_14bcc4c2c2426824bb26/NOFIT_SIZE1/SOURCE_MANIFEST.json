@@ -1,0 +1,49 @@
+{
+  "files": [
+    {
+      "bytes": 98,
+      "path": "__init__.py",
+      "sha256": "6eb7f04d6465740c81b0aa984703afb2d6ae9297d7c7ac70f0febc181dc70739"
+    },
+    {
+      "bytes": 8515,
+      "path": "cli.py",
+      "sha256": "e269e8163f9e2220a4bd36667c759a2d76d8600ad5f0e8252e64bfc0ab7e6bbf"
+    },
+    {
+      "bytes": 7357,
+      "path": "common.py",
+      "sha256": "40503a0011121bb654d061e0e40672504bebf2aaa1cc15e4204eca2c33262c34"
+    },
+    {
+      "bytes": 30705,
+      "path": "compute.py",
+      "sha256": "f5815743be3bc256d5c411dc281e36d5b9fab9a5a583429f58d1454fc6314d36"
+    },
+    {
+      "bytes": 34683,
+      "path": "coordinator.py",
+      "sha256": "5be81f96a7bdfe110654a757b99b9d0f3663f26b9229e795df04ec7ab0a8d9f3"
+    },
+    {
+      "bytes": 40491,
+      "path": "inputs.py",
+      "sha256": "0bd09e08b40e539195972a42de1069ba9df98b394490d3a5f6b32497dd6f1af9"
+    },
+    {
+      "bytes": 22283,
+      "path": "reporting.py",
+      "sha256": "aa7e1d57e7138b121fbb08047c00af890562ff7e35a4c9c3da6f756bc9b7a570"
+    },
+    {
+      "bytes": 46357,
+      "path": "source_statistics.py",
+      "sha256": "e55a5600ea20e02c31d03678911ce5aaea6b28753279a5c777324a0b8a573f37"
+    }
+  ],
+  "gpu_process_observation_or_gate": false,
+  "new_model_fit_calls": 0,
+  "new_model_forward_calls": 0,
+  "schema": "JEET_SIZE1_SOURCE_MANIFEST_V1",
+  "source_fingerprint": "d7f0c94e8c0f729c2cbd44031ea6bfd4aa7aa514f30e3a9f3e92f86229dce785"
+}

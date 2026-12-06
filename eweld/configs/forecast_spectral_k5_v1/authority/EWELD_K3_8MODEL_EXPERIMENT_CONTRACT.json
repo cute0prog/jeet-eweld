@@ -1,0 +1,332 @@
+{
+  "schema": "JEET_EWELD_K3_EIGHT_MODEL_EXTENSION_CONTRACT_V1",
+  "issued_at_kst": "2026-12-05T09:37:16+09:00",
+  "purpose": "Prepare the next executable tool package for local EWELD external extension; this package contains directions and review evidence, not new forecasting results",
+  "authority": "Latest user request and Master K3 decision; no duplicate permission gate",
+  "input_identities": {
+    "received_review_zip": {
+      "name": "JEET_EWELD_CLUSTER_COMPARE_REVIEW_AND_MASTER_HANDOFF_V1.zip",
+      "bytes": 2616472,
+      "sha256": "9badb60800aee6a89018461e437ed9c90635317cf54df80102cd3a0f1e566f54",
+      "library_file_id": "libfile_fde3_f-007076ae34488191b92352156689f955_088da33fd7ec8191aa35cfa777e143ca"
+    },
+    "original_result_zip_sha256": "3f554a0dea0183c399fa529ccc9b3fded508d3d2f20cb5409828098c62eaec06",
+    "preparation_fingerprint": "e0e9e2a55704f776e54db75845049f665398f1228d54cb52e0797ace97f33929",
+    "cohort_fingerprint": "9fe4f1dec54b61f6a8e1dbcd8aec754561b4cf2b24fae8252ad00a5837e0aea4",
+    "partition_fingerprint": "6ed65f67cfbc79d0ee8390a20e1ffe3fa3816e077bc0433fce937af482f30d9c",
+    "partition_result_fingerprint": "cd1bccf757dc000d9863f4ea2e6a11a39d2c0ce64714b5940b372a675e9ddb25",
+    "portable_preparation_fingerprint": "2620879bb86bcdc1e322eeaf243da6a06973bf15b3fca326457b9698fe64bd3b",
+    "baseline_membership_csv_sha256": "80a6c44cafee2a737a6a3ae3e768d1e382c28c8eada0c0e96850064faf6d0bec",
+    "W168_csv_sha256": "8570930907fd563b4b819bb3432200404175196ad129a8d20f9c7715052fec76",
+    "normalized_local_archive_sha256": "def5152e74a93aa5295c2b2eaa67415aa81e87181559079a4a7557f7d5f51184",
+    "normalized_local_archive_bytes": 988715242,
+    "source_identity_is_new_local_archive_not_prior_B1_zip": true,
+    "canonical_status_before": {
+      "revision": 13,
+      "library_version": 12,
+      "sha256": "af5c921f0e8710d6d1f427ca526a97f225ed815205f1e963297d9a61cdbace8b"
+    }
+  },
+  "runtime": {
+    "root": "D:\\jeet_eweld",
+    "python": "D:\\jeet_eweld\\eweld\\.venv_paper310\\Scripts\\python.exe",
+    "preparation": "D:\\jeet_eweld\\eweld\\cache\\preparation\\2620879bb86bcdc1e322eeaf\\preparation",
+    "known_clustering_runtime": "Python3.10.10 NumPy1.26.4 pandas2.2.3 SciPy1.14.1 sklearn1.7.2; CPU-only; torch not imported",
+    "GPU_training_runtime_verified_by_received_package": false,
+    "forecast_runtime_action": "Inspect existing environment and run targeted local shape/transfer smoke; record torch/neuralforecast/CUDA/GPU; no blind environment replacement"
+  },
+  "partition": {
+    "schema": "JEET_EWELD_MASTER_CLUSTER_DECISION_V1",
+    "decided_at_kst": "2026-12-05T09:37:16+09:00",
+    "status": "K3_CONFIRMED_NEXT_TOOL_PREPARATION_AUTHORIZED",
+    "selected_method": "spectral_nearest_neighbors",
+    "selected_partition": "existing_spectral_k3",
+    "selected_k": 3,
+    "representative_cluster_seed": 42,
+    "cluster_sizes_label_order": [
+      66,
+      48,
+      42
+    ],
+    "pretest_cohort_n": 156,
+    "selected_membership_sha256": "80a6c44cafee2a737a6a3ae3e768d1e382c28c8eada0c0e96850064faf6d0bec",
+    "partition_fingerprint": "6ed65f67cfbc79d0ee8390a20e1ffe3fa3816e077bc0433fce937af482f30d9c",
+    "minimum_cluster_policy": {
+      "warning_threshold": 20,
+      "hard_gate": false,
+      "selected_actual_minimum": 42,
+      "minimum18_exception_approval_required": false,
+      "new_universal_hard_floor": null
+    },
+    "reasons": [
+      "Existing balanced partition and adequate separation in the declared W168 geometry",
+      "Continuity with prior K3 pilot, without assuming automatic artifact reuse",
+      "No new evidence of K5 predictive benefit",
+      "Prioritize complete eight-model comparison under the available time budget"
+    ],
+    "not_claimed": [
+      "K3 is universally optimal",
+      "K5 n18 is infeasible",
+      "K3 forecasts outperform K5",
+      "Three clustering methods have demonstrated external forecasting robustness"
+    ],
+    "k5_role": "Retain structure comparison evidence; no mandatory K5 forecasting run in current extension",
+    "VEA_decision_preserved": "spectral_nn_k05 cluster seed42; existing S300/S600 policy unchanged",
+    "B5_standalone": "PAUSED_BY_USER; bounded budget diagnosis integrated into eight-model work",
+    "historical_files_unchanged": true,
+    "old_pending_and_hard20_rules_superseded_for_next_execution": true,
+    "partition_refit_or_activation_by_master": false,
+    "new_training_or_inference_by_master": false,
+    "manuscript_structure_decision": "DEFERRED_BY_USER_TO_LATER_MESSAGE"
+  },
+  "cohort_and_time": {
+    "pretest_n": 156,
+    "cluster_counts": [
+      66,
+      48,
+      42
+    ],
+    "TRAIN": [
+      "2018-01-01",
+      "2020-01-01"
+    ],
+    "MONITOR": [
+      "2020-01-01",
+      "2020-07-01"
+    ],
+    "DEV": [
+      "2020-07-01",
+      "2021-01-01"
+    ],
+    "TEST": [
+      "2021-01-01",
+      "2022-01-01"
+    ],
+    "intervals": "half-open",
+    "history_hours": 504,
+    "horizon_hours": 24,
+    "origin_stride_hours": 24,
+    "cutoff_hour": 0,
+    "known_expected_test_scoreable_n": 153,
+    "known_expected_test_origins": 51360,
+    "test_counts_role": "Prior/returned quality reference under unchanged windows; validate actual keys before reuse, not proof of old/new tensor equality",
+    "clustering_features": "2018–2019 mean-ratio W168",
+    "cohort_selection": "Existing 2018–2020 presence rule, not wholly TRAIN-only"
+  },
+  "data_adapter": {
+    "quarter_hour_quantity": "interval energy kWh",
+    "hourly": "sum exactly four unique aligned finite quarter-hour values",
+    "error_units": "MAE/RMSE/absolute differences in kWh",
+    "mask": "published released value exists, not original unprocessed observation",
+    "primary_window_policy": "preserve current masked_no_imputation and accepted model-mask adapter",
+    "history_presence_fraction": 0.95,
+    "time_basis": "dataset_naive with existing interval-start assumption",
+    "negative_value_policy": "preserve finite signed values and report under existing EWELD contract, do not silently copy VEA nonnegative mask",
+    "zero_values": "observations; do not remove future-zero customers",
+    "C_UNIT": "closed; no reopening or numeric conversion"
+  },
+  "models": [
+    "dlinear",
+    "nlinear",
+    "tide",
+    "tsmixer",
+    "itransformer",
+    "patchtst",
+    "nbeats",
+    "nhits"
+  ],
+  "neural_seeds": [
+    42,
+    123,
+    777
+  ],
+  "outputs": [
+    "global",
+    "scratch",
+    "full_ft_raw",
+    "full_ft_fixed",
+    "full_ft_hierarchical",
+    "l2sp_raw",
+    "l2sp_fixed",
+    "l2sp_hierarchical"
+  ],
+  "training_lineage": "Train Global on EWELD TRAIN; initialize FullFT and L2-SP from that EWELD Global; Scratch random initialization; no KEPCO-to-EWELD zero-shot claim",
+  "fit_budget": {
+    "formula": "M*S*(1+3*K)",
+    "K3_total_states_before_reuse": 240,
+    "K5_counterfactual_total_states": 384,
+    "reduction_relative_to_K5": 0.375,
+    "old_DLinear_potential_states": 30,
+    "new_states_if_all_30_exactly_reusable": 210,
+    "new_state_count_not_yet_established": true,
+    "not_a_walltime_prediction": true
+  },
+  "initial_budget_reference": [
+    {
+      "model": "dlinear",
+      "global_cap": 5000,
+      "local_cap": 2000,
+      "l2sp_alpha": 0.0001
+    },
+    {
+      "model": "nlinear",
+      "global_cap": 5000,
+      "local_cap": 2000,
+      "l2sp_alpha": 0.0001
+    },
+    {
+      "model": "tide",
+      "global_cap": 9000,
+      "local_cap": 3000,
+      "l2sp_alpha": 0.0001
+    },
+    {
+      "model": "tsmixer",
+      "global_cap": 7000,
+      "local_cap": 3000,
+      "l2sp_alpha": 0.0001
+    },
+    {
+      "model": "itransformer",
+      "global_cap": 5000,
+      "local_cap": 3000,
+      "l2sp_alpha": 0.0001
+    },
+    {
+      "model": "patchtst",
+      "global_cap": 10000,
+      "local_cap": 4500,
+      "l2sp_alpha": 0.01
+    },
+    {
+      "model": "nbeats",
+      "global_cap": 9000,
+      "local_cap": 4000,
+      "l2sp_alpha": 0.0001
+    },
+    {
+      "model": "nhits",
+      "global_cap": 9000,
+      "local_cap": 4000,
+      "l2sp_alpha": 0.1
+    }
+  ],
+  "budget_rules": [
+    "Initial source-based references, not EWELD optima or mandatory cap completion",
+    "Keep same local cap/monitor/early-stop policy across Scratch/FT/L2 within model",
+    "Preserve native best-checkpoint restore; record best_step/end_step/cap/stop_reason, LR and scheduler",
+    "Bounded DEV/monitor diagnosis only when measured instability, late improvement or runtime requires it; no full cap×alpha search",
+    "No standalone B5 completion requirement; old DLinear known late-improvement is motivation for integrated check, not proof every capped run was unconverged"
+  ],
+  "reuse": {
+    "B3_B4_acceptance_preserved": true,
+    "automatic_reuse_from_same_counts": false,
+    "requirements": [
+      "data values/mask and time window identities",
+      "cohort/membership and ordering",
+      "H/scaler/model/seed/init and source versions",
+      "training cap/optimizer/scheduler/early-stop and chosen checkpoint",
+      "prediction keys/units/DEV calibration definitions"
+    ],
+    "archive_hash_difference_alone": "Neither proves scientific inequality nor proves equivalence; check relevant underlying artifact identity",
+    "no_compatible_old_artifacts": "Run new full matrix under current preparation and keep old B3 evidence separate; do not block on reauditing prior raw banks",
+    "continuation": "Requires full optimizer/scheduler/RNG/step/sampler/early-stop state; weights-only warm restart is a new run"
+  },
+  "shrinkage": {
+    "per_method_calibration": true,
+    "lambda_grid": [
+      0.0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.95,
+      1.0
+    ],
+    "tie_rule": "smallest lambda within minimum MAE * 1.001; exact-zero optimum uses zero-MAE candidates",
+    "n0": 75,
+    "n_definition": "actual distinct local-training customers; 66/48/42 if all fixed members participate",
+    "size_factors_if_full_membership": [
+      0.46808510638297873,
+      0.3902439024390244,
+      0.358974358974359
+    ],
+    "stability_floor_gain_percentage_points": 0.1,
+    "round_step": 0.05,
+    "seed_reliability": "Original finite-gain definition, sample SD ddof1 where defined, recorded finite seed counts and fallback",
+    "one_seed_stage": "technical/development only; not final three-seed reliability",
+    "do_not_change": "Do not tune n0 or promote size=1 on 2021 outcomes"
+  },
+  "metrics": {
+    "primary": "customer-equal MAE, metric per customer per seed then mean over the same three seeds then customer mean",
+    "auxiliary": [
+      "RMSE",
+      "sMAPE",
+      "Global-relative mean customer gain",
+      "negative gain<0 count",
+      "severe gain<=-5% count",
+      "cluster/seed/month support and risk",
+      "24h and168h seasonal naive on same evaluation keys"
+    ],
+    "zero_denominator": "sMAPE 0/0=0; Global MAE0 relative gain NA with counts, retain absolute metrics",
+    "prediction_clipping": "No silent new nonnegative clipping; record and preserve existing comparison rule",
+    "missing_cells": "Retain status/fallback/coverage; do not silently average over a different seed set",
+    "inference": "Descriptive outputs required. Any CI/p family is separate, specified before analysis; no fake tests or merging internal and external families"
+  },
+  "phases": [
+    "Inspect current tools and bounded reuse status",
+    "Shape and transfer preflight across all models and all three clusters",
+    "Only missing technical paths: seed42 Global plus preselected cluster0 n66, <=50 Global and <=20 local steps; technical only",
+    "Freeze complete model budgets/settings and actual runtime plan before test evaluation",
+    "All-model seed42 development coverage then seed123/777, with complete three-seed calibration for primary outputs",
+    "Fixed-contract post hoc 2021 evaluation",
+    "Export complete result matrix and source lineage"
+  ],
+  "test_status": "2021 already observed in B3 and quality/preparation; new extension is post hoc external expansion/sensitivity, not a newly untouched holdout",
+  "schedule": {
+    "primary_compute_window": [
+      "2026-12-07",
+      "2026-12-09"
+    ],
+    "integration_target": "2026-12-10",
+    "primary_submission_target": "2026-12-11",
+    "fallback_experiment_cutoff": "2026-12-13",
+    "fallback_submission_target": "2026-12-14",
+    "runtime_commitment": "Measure actual per-model fit/predict/export; no guaranteed three-day completion"
+  },
+  "specialist_single_deliverable": "JEET_R1_EWELD_K3_8MODEL_FORECAST_TOOLS_V1.zip",
+  "required_tool_contents": [
+    "README_FIRST_KO",
+    "concrete EXECUTION_CONTRACT.json",
+    "K3 decision and fingerprints",
+    "model/seed/method/cluster job register",
+    "PowerShell install/preflight/run/resume/status/export commands",
+    "reuse registry and lineage",
+    "actual runtime/shape/best-end-cap/coverage diagnostics",
+    "complete metrics/support export",
+    "source hashes and minimal meaningful tool validation"
+  ],
+  "excluded_now": [
+    "new K search or mandatory K5 forecasting",
+    "three clustering methods × forecasting grid",
+    "standalone B5 run",
+    "five-seed requirement",
+    "manuscript restructuring or publication edits",
+    "automatic manuscript submission"
+  ],
+  "actual_external_forecast_results_accepted_this_turn": false
+}

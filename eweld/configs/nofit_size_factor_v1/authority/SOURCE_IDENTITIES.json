@@ -1,0 +1,655 @@
+{
+  "attachments": [
+    {
+      "name": "JEET_R1_EWELD_SPECTRAL_K5_MASTER_REVIEW_20261206_V1(1).zip",
+      "bytes": 7185653,
+      "sha256": "35faf682eaefa73fb0128e5a153d0258edf69256c058c2d91ada0ff47fe50f2d",
+      "library_file_id": "libfile_fde3_f-f9bf668ab2fc8191af63b5667a89e747_088da33fd7ec8191aa35cfa777e143ca",
+      "access": "provided attachment scratch copy"
+    },
+    {
+      "name": "JEET_R1_EWELD_SPECTRAL_K5_MASTER_REVIEW_20261206_V1(1).md",
+      "bytes": 26649,
+      "sha256": "797dda83fd23a39b0a648d682cf71bc6ce0a5da29058841b0d51a8596543e927",
+      "library_file_id": "libfile_fde3_f-70e97ca4819c819180099fc2d3c833a3_088da33fd7ec8191aa35cfa777e143ca",
+      "access": "provided attachment scratch copy"
+    },
+    {
+      "name": "JEET_R1_EWELD_SPECTRAL_K5_MASTER_REVIEW_20261206_V1.zip(1).sha256",
+      "bytes": 122,
+      "sha256": "8716f839824ed9861cbf44260a2c86914f7246783b1e3fd4ab091e25a400d8bf",
+      "library_file_id": "libfile_fde3_f-da899f9fea5c81918c9c80631bc668d5_088da33fd7ec8191aa35cfa777e143ca",
+      "access": "provided attachment scratch copy"
+    }
+  ],
+  "restored_prior_archives": [
+    {
+      "partition": "K3",
+      "name": "JEET_R1_EWELD_K3_8MODEL_RESULT_20261205T115643895227Z_2e4dd70f29(1).zip",
+      "bytes": 74487768,
+      "sha256": "94bc9e05eec711ecba5ba460e2d9ab22f70df5fce40b463b3787e1a3594ab9fe",
+      "library_file_id": "libfile_fde3_f-6d37990de4208191b0536028fda92d80_088da33fd7ec8191aa35cfa777e143ca",
+      "selected_production_prefix": "repository/eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/"
+    },
+    {
+      "partition": "K5",
+      "name": "JEET_R1_EWELD_SPECTRAL_K5_RESULT_20261206T044629047153Z_4f7e8dd4ed.zip",
+      "bytes": 108356423,
+      "sha256": "a0472d4c1c65e2dec4cb512a49ff71749b1ae313a1c4ae8f80cce5e6964f92d5",
+      "library_file_id": "libfile_fde3_f-1b4aa7a2b1588191861c86d5ae69076f_088da33fd7ec8191aa35cfa777e143ca",
+      "selected_production_prefix": "repository/eweld/results/forecast_spectral_k5_v1/runs/main_v1_0afc08a3ce69144de1669435/"
+    }
+  ],
+  "copied_records": [
+    {
+      "partition": "K3",
+      "member": "repository/eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/EXECUTION_CONTRACT.json",
+      "destination": "source_records/K3/EXECUTION_CONTRACT.json",
+      "bytes": 77230,
+      "sha256": "22d8c8e6bcffc7c673477300ba08f049b87355118eb9866232e15ac80f1d3cd6"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/SOURCE_MANIFEST.json",
+      "destination": "source_records/K3/SOURCE_MANIFEST.json",
+      "bytes": 4087,
+      "sha256": "d46c5e30d587bf913f66f7684d74ff63d6552e554ce0c99f0b5a7c04a458b778"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/RUN_STATUS.json",
+      "destination": "source_records/K3/RUN_STATUS.json",
+      "bytes": 758,
+      "sha256": "2c2626bd399e2e7e2c619d6a1efea5512c39105314a00468eaa498db3ad5ba58"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/MASTER_DECISION.json",
+      "destination": "source_records/K3/MASTER_DECISION.json",
+      "bytes": 1917,
+      "sha256": "bd5a6410af7b95c4dc4295a0901d2efaf41a40564f5c31bf0d5186b717910d8b"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/TEST_SUPPORT.json",
+      "destination": "source_records/K3/TEST_SUPPORT.json",
+      "bytes": 8081,
+      "sha256": "d832b00c0eb0d943dd229fbd27e661b33732bdf7a5f11af149c4ad3f6ec8e5e6"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/TEST_RELEASE_GATE.json",
+      "destination": "source_records/K3/TEST_RELEASE_GATE.json",
+      "bytes": 417,
+      "sha256": "faac6497557912a2a3f461552777bc30deb226101540c80942f9d450e51e35b1"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/TRAIN_DEV_STATUS.json",
+      "destination": "source_records/K3/TRAIN_DEV_STATUS.json",
+      "bytes": 553,
+      "sha256": "4d6df10ad223d4bc0325a3abbce33d654251c6fc732eac6b87fb31cdceb5dd53"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/calibration/COEFFICIENTS.csv",
+      "destination": "source_records/K3/calibration/COEFFICIENTS.csv",
+      "bytes": 73205,
+      "sha256": "f0b8381421ca3c9de168f8ae45e050be21b841b6f7bcc0e3cebb7cafaee9f2dc"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/evaluation/SUMMARY_64.csv",
+      "destination": "source_records/K3/evaluation/SUMMARY_64.csv",
+      "bytes": 26310,
+      "sha256": "4c4899df48a9b714d4e57c53698f535ef2f4bb80f06519b888f6cb70ee964f61"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/evaluation/SEED_SUMMARY.csv",
+      "destination": "source_records/K3/evaluation/SEED_SUMMARY.csv",
+      "bytes": 79715,
+      "sha256": "0e4a976744192cdba5140f031df553a752d0d7dfe12ae539e4798966829b4c81"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/evaluation/CLUSTER_SUMMARY.csv",
+      "destination": "source_records/K3/evaluation/CLUSTER_SUMMARY.csv",
+      "bytes": 76032,
+      "sha256": "d9102f128c8ed840bfaeda6934ce73aaad34773cc41b561fcc1ae8a7e66bc473"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/evaluation/SEASONAL_SUMMARY.csv",
+      "destination": "source_records/K3/evaluation/SEASONAL_SUMMARY.csv",
+      "bytes": 3796,
+      "sha256": "2e981183becb2009c2e1fa28e029f777d98db41fd4c14ad672e0204d362d3f34"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/TRAINING_COST.csv",
+      "destination": "source_records/K3/TRAINING_COST.csv",
+      "bytes": 92549,
+      "sha256": "09571dbe64e8dd9f3694e3bd43381535ce3bca8eff4164668f32d270b9b21703"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/VALIDATION_CURVE_DIAGNOSTIC.csv",
+      "destination": "source_records/K3/VALIDATION_CURVE_DIAGNOSTIC.csv",
+      "bytes": 52577,
+      "sha256": "d1571c1d6aebc8fdd4ba15db84a997925583369c76bf832093408426d1787bd7"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/code/jeet_forecast_v1/__init__.py",
+      "destination": "source_code_reference/K3/eweld/code/jeet_forecast_v1/__init__.py",
+      "bytes": 131,
+      "sha256": "fd86146691c9fb37aa8e5311cbb550b17accc262b6a780588b0e093624cdf7db"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/code/jeet_forecast_v1/audit.py",
+      "destination": "source_code_reference/K3/eweld/code/jeet_forecast_v1/audit.py",
+      "bytes": 9745,
+      "sha256": "970aa1443ba8ef2bdbf49f67d683e55d69a136518bda5962d1339c95d8afc0de"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/code/jeet_forecast_v1/cli.py",
+      "destination": "source_code_reference/K3/eweld/code/jeet_forecast_v1/cli.py",
+      "bytes": 8689,
+      "sha256": "5f0bfe63d32e8409de551248c5b81a84188c58d706f50693bf38d692803b1638"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/code/jeet_forecast_v1/common.py",
+      "destination": "source_code_reference/K3/eweld/code/jeet_forecast_v1/common.py",
+      "bytes": 4343,
+      "sha256": "20d49ba3c7fb38cbaf026e1323247c5fbd4408ea11985288e99f4bfcd0e68ac4"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/code/jeet_forecast_v1/coordinator.py",
+      "destination": "source_code_reference/K3/eweld/code/jeet_forecast_v1/coordinator.py",
+      "bytes": 40780,
+      "sha256": "bed3217dc3574585b25288d75181a1d27770b36121fe4746346b4d6b5eafe421"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/code/jeet_forecast_v1/data.py",
+      "destination": "source_code_reference/K3/eweld/code/jeet_forecast_v1/data.py",
+      "bytes": 18567,
+      "sha256": "61bddd24c3d2a019ea308bdbb5d17b6cee17bfadcc6adafd3c69747fa89d333c"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/code/jeet_forecast_v1/evaluation.py",
+      "destination": "source_code_reference/K3/eweld/code/jeet_forecast_v1/evaluation.py",
+      "bytes": 26050,
+      "sha256": "a8deb490718a6b71409bfc688d73b474b4a9c6a6aa135e3fdc0ea8a837292167"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/code/jeet_forecast_v1/predictions.py",
+      "destination": "source_code_reference/K3/eweld/code/jeet_forecast_v1/predictions.py",
+      "bytes": 6984,
+      "sha256": "21e889922f035dd1164271bb80899a2c7d2d22ed43498c2ef04ae3ea773df75d"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/code/jeet_forecast_v1/protocol.py",
+      "destination": "source_code_reference/K3/eweld/code/jeet_forecast_v1/protocol.py",
+      "bytes": 29779,
+      "sha256": "922ffb6e38d181da4c9bfce32cd7a051f51840f69bfa09359a5350de8a358579"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/code/jeet_forecast_v1/reporting.py",
+      "destination": "source_code_reference/K3/eweld/code/jeet_forecast_v1/reporting.py",
+      "bytes": 31921,
+      "sha256": "555b6de0260c4c51dc6d3933e67db034114627a33b9fab7a77ee9eeb8c31b197"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/code/jeet_forecast_v1/reuse.py",
+      "destination": "source_code_reference/K3/eweld/code/jeet_forecast_v1/reuse.py",
+      "bytes": 8333,
+      "sha256": "13a43797a24f7b514f9e0e4a4d74a5a098ee5a3fea05a202055fe4429dbf2572"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/code/jeet_forecast_v1/runtime.py",
+      "destination": "source_code_reference/K3/eweld/code/jeet_forecast_v1/runtime.py",
+      "bytes": 114854,
+      "sha256": "c27fe40fd5c668a33b556a0f2bd737f7cf6c84eec696fc87523fa9ec81cfc6d6"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/code/jeet_forecast_v1/statistics.py",
+      "destination": "source_code_reference/K3/eweld/code/jeet_forecast_v1/statistics.py",
+      "bytes": 46357,
+      "sha256": "e55a5600ea20e02c31d03678911ce5aaea6b28753279a5c777324a0b8a573f37"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/code/jeet_forecast_v1/transfer.py",
+      "destination": "source_code_reference/K3/eweld/code/jeet_forecast_v1/transfer.py",
+      "bytes": 43817,
+      "sha256": "7d2630bbdfc669c85c55f3c3205aef1257aec6c10122351917410ad095eb8750"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/code/jeet_forecast_v1/vendor/jeet_original/src/jeet_final/__init__.py",
+      "destination": "source_code_reference/K3/eweld/code/jeet_forecast_v1/vendor/jeet_original/src/jeet_final/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/code/jeet_forecast_v1/vendor/jeet_original/src/jeet_final/stage07_adaptive_global.py",
+      "destination": "source_code_reference/K3/eweld/code/jeet_forecast_v1/vendor/jeet_original/src/jeet_final/stage07_adaptive_global.py",
+      "bytes": 58768,
+      "sha256": "af3669c9fc5c708d0dd584da3f3ef13ea117b5abeea7f1addd71892857de8410"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/code/jeet_forecast_v1/vendor/jeet_original/src/jeet_final/stage08_adaptation_shrinkage.py",
+      "destination": "source_code_reference/K3/eweld/code/jeet_forecast_v1/vendor/jeet_original/src/jeet_final/stage08_adaptation_shrinkage.py",
+      "bytes": 40016,
+      "sha256": "0b01be4c7db58511cbde739c893f12adfb9d3ddceecf699aedf3b0948601114d"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/code/jeet_forecast_v1/vendor/jeet_original/stages/stage_08_training_worker.py",
+      "destination": "source_code_reference/K3/eweld/code/jeet_forecast_v1/vendor/jeet_original/stages/stage_08_training_worker.py",
+      "bytes": 56540,
+      "sha256": "a194e86c1663e3bb2dc9234006df78f25fe7e3ddfb08b3f27a7cbdb7b20d9f21"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/code/jeet_forecast_v1/worker.py",
+      "destination": "source_code_reference/K3/eweld/code/jeet_forecast_v1/worker.py",
+      "bytes": 4713,
+      "sha256": "73d24203bd80afa15559ae919f644d4481551b54f8afbb4e2868e68420d6dd4b"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/scripts/15_FORECAST_K3_8MODEL.ps1",
+      "destination": "source_code_reference/K3/eweld/scripts/15_FORECAST_K3_8MODEL.ps1",
+      "bytes": 11754,
+      "sha256": "99f852a368fa7eb7d39f25bd9cb6dd422eb433b827770fdef5a98edfd628d395"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/tests/forecast_k3_8model_v1/test_coordinator_integration.py",
+      "destination": "source_code_reference/K3/eweld/tests/forecast_k3_8model_v1/test_coordinator_integration.py",
+      "bytes": 15717,
+      "sha256": "ce63fccbe476766e1265f5a96d13e0a4cd2d1c32a6566a0951a1741462f260ad"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/tests/forecast_k3_8model_v1/test_data_contract.py",
+      "destination": "source_code_reference/K3/eweld/tests/forecast_k3_8model_v1/test_data_contract.py",
+      "bytes": 21916,
+      "sha256": "a0f8412fa81b4de38fd2af70947795bc1361ad9f8aba271cd6ec8aa061e52cd2"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/tests/forecast_k3_8model_v1/test_evaluation_orchestration.py",
+      "destination": "source_code_reference/K3/eweld/tests/forecast_k3_8model_v1/test_evaluation_orchestration.py",
+      "bytes": 15903,
+      "sha256": "3ba0608eefa7c1b24010f2ebd01b121db80fb586d6add46db8a5162d552d5de9"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/tests/forecast_k3_8model_v1/test_execution_audit.py",
+      "destination": "source_code_reference/K3/eweld/tests/forecast_k3_8model_v1/test_execution_audit.py",
+      "bytes": 11469,
+      "sha256": "c20fb705707500454bb7a2c6a16512433f5f31371ff92dab533bcad8ea740e35"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/tests/forecast_k3_8model_v1/test_forecast_protocol.py",
+      "destination": "source_code_reference/K3/eweld/tests/forecast_k3_8model_v1/test_forecast_protocol.py",
+      "bytes": 14600,
+      "sha256": "f6dfc9cf4c59dd1785f1dceacff630a4bbb644d77a65492d01dab7244e65c639"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/tests/forecast_k3_8model_v1/test_forecast_statistics.py",
+      "destination": "source_code_reference/K3/eweld/tests/forecast_k3_8model_v1/test_forecast_statistics.py",
+      "bytes": 20085,
+      "sha256": "2217e474edec56b8a957456393cb9cca82ad6f78e4910eed3a937a94f25ba5ff"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/tests/forecast_k3_8model_v1/test_reporting.py",
+      "destination": "source_code_reference/K3/eweld/tests/forecast_k3_8model_v1/test_reporting.py",
+      "bytes": 11063,
+      "sha256": "409ba59a10e8ab856e0b910b14c06fa0bd65c544570e5c42a22d16632771526d"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/tests/forecast_k3_8model_v1/test_runtime_contracts.py",
+      "destination": "source_code_reference/K3/eweld/tests/forecast_k3_8model_v1/test_runtime_contracts.py",
+      "bytes": 14223,
+      "sha256": "bf1eaa086a559646948fbdcf31c0e3be1c00f43f01f5e92b5fa37f9d961903af"
+    },
+    {
+      "partition": "K3",
+      "member": "repository/eweld/tests/forecast_k3_8model_v1/test_transfer.py",
+      "destination": "source_code_reference/K3/eweld/tests/forecast_k3_8model_v1/test_transfer.py",
+      "bytes": 15643,
+      "sha256": "cfa98e4b5c9aa76f21d0af480d2c5b9318e77ede92eaf747436858bf1996f95e"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/results/forecast_spectral_k5_v1/runs/main_v1_0afc08a3ce69144de1669435/EXECUTION_CONTRACT.json",
+      "destination": "source_records/K5/EXECUTION_CONTRACT.json",
+      "bytes": 86584,
+      "sha256": "a80c011fc3f30728bfa6a5c9e98388851a910a73769f95277cf4e1f7defe8bfc"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/results/forecast_spectral_k5_v1/runs/main_v1_0afc08a3ce69144de1669435/SOURCE_MANIFEST.json",
+      "destination": "source_records/K5/SOURCE_MANIFEST.json",
+      "bytes": 4912,
+      "sha256": "73814a9d9677472c3c0cd584332311bc1ec1729ed7e32a3bee3dcee6453dfd65"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/results/forecast_spectral_k5_v1/runs/main_v1_0afc08a3ce69144de1669435/RUN_STATUS.json",
+      "destination": "source_records/K5/RUN_STATUS.json",
+      "bytes": 925,
+      "sha256": "5ff9cb0fb449ce768d3c5ab35cde6021c638ae84b7af8b4b27325dfccba6e518"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/results/forecast_spectral_k5_v1/runs/main_v1_0afc08a3ce69144de1669435/MASTER_DECISION.json",
+      "destination": "source_records/K5/MASTER_DECISION.json",
+      "bytes": 3672,
+      "sha256": "04cc6c133a2a7e34f70fc823325871ecbf048cade24a368301ad189338c25899"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/results/forecast_spectral_k5_v1/runs/main_v1_0afc08a3ce69144de1669435/TEST_SUPPORT.json",
+      "destination": "source_records/K5/TEST_SUPPORT.json",
+      "bytes": 8081,
+      "sha256": "d832b00c0eb0d943dd229fbd27e661b33732bdf7a5f11af149c4ad3f6ec8e5e6"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/results/forecast_spectral_k5_v1/runs/main_v1_0afc08a3ce69144de1669435/TEST_RELEASE_GATE.json",
+      "destination": "source_records/K5/TEST_RELEASE_GATE.json",
+      "bytes": 458,
+      "sha256": "33da5c63839313ab03f774abd4e3b772f97fdfaf37a695823aee285880506f19"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/results/forecast_spectral_k5_v1/runs/main_v1_0afc08a3ce69144de1669435/TRAIN_DEV_STATUS.json",
+      "destination": "source_records/K5/TRAIN_DEV_STATUS.json",
+      "bytes": 712,
+      "sha256": "571dbf04d58baff12b20be3ce37228721409d6988ac732e487bc287b76bb2858"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/results/forecast_spectral_k5_v1/runs/main_v1_0afc08a3ce69144de1669435/K3_K5_TEST_SUPPORT_AUDIT.json",
+      "destination": "source_records/K5/K3_K5_TEST_SUPPORT_AUDIT.json",
+      "bytes": 21308,
+      "sha256": "7bbbf6f6ca4049289f3468217f39defd4f5f76a3ea75bc7ed9adad897168e713"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/results/forecast_spectral_k5_v1/runs/main_v1_0afc08a3ce69144de1669435/calibration/COEFFICIENTS.csv",
+      "destination": "source_records/K5/calibration/COEFFICIENTS.csv",
+      "bytes": 121694,
+      "sha256": "a21a4c7665885e8d7392f203e8c1d08904ddef25b08422d1fece6b11c62c093c"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/results/forecast_spectral_k5_v1/runs/main_v1_0afc08a3ce69144de1669435/evaluation/SUMMARY_64.csv",
+      "destination": "source_records/K5/evaluation/SUMMARY_64.csv",
+      "bytes": 26494,
+      "sha256": "47a55d61a273496d87055b62690e0205dd03285b2fa4722336881bae9a840606"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/results/forecast_spectral_k5_v1/runs/main_v1_0afc08a3ce69144de1669435/evaluation/SEED_SUMMARY.csv",
+      "destination": "source_records/K5/evaluation/SEED_SUMMARY.csv",
+      "bytes": 80172,
+      "sha256": "c1b2c3f85f6dcf816c0104ab5651b3c0405990804cb092ff0a6b7b984db1b68e"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/results/forecast_spectral_k5_v1/runs/main_v1_0afc08a3ce69144de1669435/evaluation/CLUSTER_SUMMARY.csv",
+      "destination": "source_records/K5/evaluation/CLUSTER_SUMMARY.csv",
+      "bytes": 123520,
+      "sha256": "64a0994204b5403717118afa6e75e661bfade8ec38954efa9898cb9e12ac6f84"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/results/forecast_spectral_k5_v1/runs/main_v1_0afc08a3ce69144de1669435/evaluation/SEASONAL_SUMMARY.csv",
+      "destination": "source_records/K5/evaluation/SEASONAL_SUMMARY.csv",
+      "bytes": 3796,
+      "sha256": "2e981183becb2009c2e1fa28e029f777d98db41fd4c14ad672e0204d362d3f34"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/results/forecast_spectral_k5_v1/runs/main_v1_0afc08a3ce69144de1669435/TRAINING_COST.csv",
+      "destination": "source_records/K5/TRAINING_COST.csv",
+      "bytes": 127424,
+      "sha256": "fe211b97803f0b17366dd37725be3ebc861e5ca94f1009d5edcc14f5e4f42ae8"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/results/forecast_spectral_k5_v1/runs/main_v1_0afc08a3ce69144de1669435/VALIDATION_CURVE_DIAGNOSTIC.csv",
+      "destination": "source_records/K5/VALIDATION_CURVE_DIAGNOSTIC.csv",
+      "bytes": 83975,
+      "sha256": "f003f075977ad96d443561435b4add1f81e5c678b39428876498dfcd2a03e0cc"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/code/jeet_forecast_k5_v1/__init__.py",
+      "destination": "source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/__init__.py",
+      "bytes": 124,
+      "sha256": "035be898b873f4f6b4197d54721c1227eddde6f0e98d17bfd4d2e70f62ecce0a"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/code/jeet_forecast_k5_v1/audit.py",
+      "destination": "source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/audit.py",
+      "bytes": 15550,
+      "sha256": "c043d513ae8efee99bba8813527dbaf46cef826771306f2112b78f74a0f20d20"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/code/jeet_forecast_k5_v1/cli.py",
+      "destination": "source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/cli.py",
+      "bytes": 9448,
+      "sha256": "4e7b0e02d1811f47b6b0fff298ae93c204142e61d7fb85f32f81eb99be6bdea1"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/code/jeet_forecast_k5_v1/common.py",
+      "destination": "source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/common.py",
+      "bytes": 4334,
+      "sha256": "ef8eb99edca9ca94a3ae7127a50d6e486d5068e606166abffae22125422ad269"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/code/jeet_forecast_k5_v1/comparison_k3.py",
+      "destination": "source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/comparison_k3.py",
+      "bytes": 26476,
+      "sha256": "812db81e2a24af12e63a309dca442956b581cc226f092f46373a780d44695ec8"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/code/jeet_forecast_k5_v1/coordinator.py",
+      "destination": "source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/coordinator.py",
+      "bytes": 51398,
+      "sha256": "f91539ae6bc3ccbb44f80f63711421055251df8025889192ccf819c934f682bd"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/code/jeet_forecast_k5_v1/data.py",
+      "destination": "source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/data.py",
+      "bytes": 22748,
+      "sha256": "ec514c28b89574377a79671bd1a2dafe54157302082b32775e582b26562b50fa"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/code/jeet_forecast_k5_v1/diagnostic_k5.py",
+      "destination": "source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/diagnostic_k5.py",
+      "bytes": 13791,
+      "sha256": "eb1858fb1b6df68c25fbc2b9a38c2212919fdf382214dca4b5949f6c5b187109"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/code/jeet_forecast_k5_v1/evaluation.py",
+      "destination": "source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/evaluation.py",
+      "bytes": 28345,
+      "sha256": "72436009d1ea67d18f79bf81f03bccc42c542a5a232f2ceb3bbb350854e7983b"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/code/jeet_forecast_k5_v1/global_reuse.py",
+      "destination": "source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/global_reuse.py",
+      "bytes": 34123,
+      "sha256": "94dd874800f19a507a4ff6655d9f7a108c46c6244fdfd6be7119a7acf5727227"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/code/jeet_forecast_k5_v1/predictions.py",
+      "destination": "source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/predictions.py",
+      "bytes": 6984,
+      "sha256": "21e889922f035dd1164271bb80899a2c7d2d22ed43498c2ef04ae3ea773df75d"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/code/jeet_forecast_k5_v1/protocol.py",
+      "destination": "source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/protocol.py",
+      "bytes": 30029,
+      "sha256": "94ba1c04ae9880516ce05866f0a7388b1234f299ea4e70bfa138206955f3ab52"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/code/jeet_forecast_k5_v1/reporting.py",
+      "destination": "source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/reporting.py",
+      "bytes": 37310,
+      "sha256": "3d30469ff20d22cfaf354fbb655499c1dbb0b6bce3234180d61b32047bc04272"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/code/jeet_forecast_k5_v1/reuse.py",
+      "destination": "source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/reuse.py",
+      "bytes": 8333,
+      "sha256": "13a43797a24f7b514f9e0e4a4d74a5a098ee5a3fea05a202055fe4429dbf2572"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/code/jeet_forecast_k5_v1/runtime.py",
+      "destination": "source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/runtime.py",
+      "bytes": 114854,
+      "sha256": "c27fe40fd5c668a33b556a0f2bd737f7cf6c84eec696fc87523fa9ec81cfc6d6"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/code/jeet_forecast_k5_v1/shape_k5.py",
+      "destination": "source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/shape_k5.py",
+      "bytes": 6825,
+      "sha256": "07a489aa4df8ce1ed653319b60e8685ed25d99d1f085de2aad848818dd8c2d3f"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/code/jeet_forecast_k5_v1/statistics.py",
+      "destination": "source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/statistics.py",
+      "bytes": 46357,
+      "sha256": "e55a5600ea20e02c31d03678911ce5aaea6b28753279a5c777324a0b8a573f37"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/code/jeet_forecast_k5_v1/transfer.py",
+      "destination": "source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/transfer.py",
+      "bytes": 55744,
+      "sha256": "9681ab509b229ac7c68c69d043cc22e4077a81ceca70bd1735343f0d5b2199f0"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/code/jeet_forecast_k5_v1/vendor/jeet_original/src/jeet_final/__init__.py",
+      "destination": "source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/vendor/jeet_original/src/jeet_final/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/code/jeet_forecast_k5_v1/vendor/jeet_original/src/jeet_final/stage07_adaptive_global.py",
+      "destination": "source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/vendor/jeet_original/src/jeet_final/stage07_adaptive_global.py",
+      "bytes": 58768,
+      "sha256": "af3669c9fc5c708d0dd584da3f3ef13ea117b5abeea7f1addd71892857de8410"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/code/jeet_forecast_k5_v1/vendor/jeet_original/src/jeet_final/stage08_adaptation_shrinkage.py",
+      "destination": "source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/vendor/jeet_original/src/jeet_final/stage08_adaptation_shrinkage.py",
+      "bytes": 40016,
+      "sha256": "0b01be4c7db58511cbde739c893f12adfb9d3ddceecf699aedf3b0948601114d"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/code/jeet_forecast_k5_v1/vendor/jeet_original/stages/stage_08_training_worker.py",
+      "destination": "source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/vendor/jeet_original/stages/stage_08_training_worker.py",
+      "bytes": 56540,
+      "sha256": "a194e86c1663e3bb2dc9234006df78f25fe7e3ddfb08b3f27a7cbdb7b20d9f21"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/code/jeet_forecast_k5_v1/worker.py",
+      "destination": "source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/worker.py",
+      "bytes": 5538,
+      "sha256": "adbd7f0c1351d7a37948c5d6c4ee54d9ecd0048cc5361377f963a789b75e3a06"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/scripts/K5_FORECAST.ps1",
+      "destination": "source_code_reference/K5/eweld/scripts/K5_FORECAST.ps1",
+      "bytes": 6434,
+      "sha256": "0101e5421da0d10e1a7b504383f49934f7bec85521aaa236040a4809aba8bee8"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/scripts/K5_LAUNCHER_COMMON.ps1",
+      "destination": "source_code_reference/K5/eweld/scripts/K5_LAUNCHER_COMMON.ps1",
+      "bytes": 5618,
+      "sha256": "94dbff357a7d2d4ad017053bd9f67907fad2c15a93fc1a36f23ae1a1f49aa071"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/tests/forecast_spectral_k5_v1/test_k5_core.py",
+      "destination": "source_code_reference/K5/eweld/tests/forecast_spectral_k5_v1/test_k5_core.py",
+      "bytes": 20877,
+      "sha256": "2efa3ad656ac0eca924e94ab9640f25fd4719ff298b74d1dea2c1023e3ee36ac"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/tests/forecast_spectral_k5_v1/test_k5_evaluation.py",
+      "destination": "source_code_reference/K5/eweld/tests/forecast_spectral_k5_v1/test_k5_evaluation.py",
+      "bytes": 24373,
+      "sha256": "508348882d5e3030caa42eac6c2ea3b32c8b2b16df56c22d50dd09069f191ce5"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/tests/forecast_spectral_k5_v1/test_k5_operations.py",
+      "destination": "source_code_reference/K5/eweld/tests/forecast_spectral_k5_v1/test_k5_operations.py",
+      "bytes": 15832,
+      "sha256": "9c57218cb996d3ea6cd5aed9f72a6592a9e5f1a53f180da18f1087273085025c"
+    },
+    {
+      "partition": "K5",
+      "member": "repository/eweld/tests/forecast_spectral_k5_v1/test_k5_orchestration.py",
+      "destination": "source_code_reference/K5/eweld/tests/forecast_spectral_k5_v1/test_k5_orchestration.py",
+      "bytes": 5987,
+      "sha256": "b40806d7d989d5191147cb7ab72d9af23ca4b7100be40e391f9608a0bf44bb13"
+    }
+  ],
+  "scope": "Selected original production records and actual source snapshots; not full prediction/checkpoint or resume backup."
+}

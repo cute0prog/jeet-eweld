@@ -1,0 +1,156 @@
+{
+  "schema": "JEET_EWELD_FRESH_RAW_V2",
+  "status": "PREPARATION_READY",
+  "scope": "RAW_ETL_AND_TRAINING_W168_STRUCTURE_ONLY",
+  "portable_preparation_fingerprint": "2620879bb86bcdc1e322eeaf243da6a06973bf15b3fca326457b9698fe64bd3b",
+  "raw_content_fingerprint": "d1cc6e73b26ad072c9afe3c8b10b71d3723c18b214fab1fa82b90e93ff2a7ca2",
+  "preparation_relative_path": "eweld/cache/preparation/2620879bb86bcdc1e322eeaf/preparation",
+  "preparation_fingerprint": "e0e9e2a55704f776e54db75845049f665398f1228d54cb52e0797ace97f33929",
+  "cohort_fingerprint": "9fe4f1dec54b61f6a8e1dbcd8aec754561b4cf2b24fae8252ad00a5837e0aea4",
+  "partition_relative_path": "eweld/cache/preparation/2620879bb86bcdc1e322eeaf/preparation/partition",
+  "partition_fingerprint": "6ed65f67cfbc79d0ee8390a20e1ffe3fa3816e077bc0433fce937af482f30d9c",
+  "partition_status": "READY",
+  "selected_k": 3,
+  "cluster_sizes": {
+    "0": 66,
+    "1": 48,
+    "2": 42
+  },
+  "b1_mismatches": [],
+  "b1_reconciliation": {
+    "manufacturing_csv_count": {
+      "expected": 245,
+      "actual": 245,
+      "matches": true
+    },
+    "presence_cohort_count": {
+      "expected": 157,
+      "actual": 157,
+      "matches": true
+    },
+    "w168_cohort_count": {
+      "expected": 156,
+      "actual": 156,
+      "matches": true
+    },
+    "w168_invalid_presence_ids": {
+      "expected": [
+        "U41"
+      ],
+      "actual": [
+        "U41"
+      ],
+      "matches": true
+    },
+    "dev_all_zero_cohort_count": {
+      "expected": 16,
+      "actual": 16,
+      "matches": true
+    },
+    "test_target_evaluable_count": {
+      "expected": 153,
+      "actual": 153,
+      "matches": true
+    },
+    "test_no_target_ids": {
+      "expected": [
+        "U123",
+        "U134",
+        "U245"
+      ],
+      "actual": [
+        "U123",
+        "U134",
+        "U245"
+      ],
+      "matches": true
+    },
+    "test_full_daily24_count": {
+      "expected": 51360,
+      "actual": 51360,
+      "matches": true
+    },
+    "test_primary_window_count": {
+      "expected": 51360,
+      "actual": 51360,
+      "matches": true
+    },
+    "test_all_zero_of_released_ids": {
+      "expected": [
+        "U89",
+        "U117",
+        "U121",
+        "U209"
+      ],
+      "actual": [
+        "U89",
+        "U117",
+        "U121",
+        "U209"
+      ],
+      "matches": true
+    }
+  },
+  "actual_counts": {
+    "manufacturing_csv_count": 245,
+    "presence_cohort_count": 157,
+    "w168_cohort_count": 156,
+    "w168_invalid_presence_ids": [
+      "U41"
+    ],
+    "dev_all_zero_cohort_count": 16,
+    "test_target_evaluable_count": 153,
+    "test_no_target_ids": [
+      "U123",
+      "U134",
+      "U245"
+    ],
+    "test_full_daily24_count": 51360,
+    "test_primary_window_count": 51360,
+    "test_all_zero_of_released_ids": [
+      "U89",
+      "U117",
+      "U121",
+      "U209"
+    ]
+  },
+  "reused_complete_preparation": false,
+  "reused_complete_partition": false,
+  "normalized_archive_relative_path": "eweld/cache/input_archive/EWELD_C_d1cc6e73b26ad072c9afe3c8.zip",
+  "normalized_archive_sha256": "def5152e74a93aa5295c2b2eaa67415aa81e87181559079a4a7557f7d5f51184",
+  "normalized_archive_bytes": 988715242,
+  "normalized_manifest_relative_path": "eweld/cache/input_archive/EWELD_C_d1cc6e73b26ad072c9afe3c8.manifest.json",
+  "original_source_kind": "directory",
+  "source_identity_is_new_local_archive_not_prior_B1_zip": true,
+  "data_and_structure_ready": true,
+  "all_model_end_to_end_validated": false,
+  "formal_experiment_authorized_by_this_report": false,
+  "protocol_scope": {
+    "sector": "C_manufacturing",
+    "train": [
+      "2018-01-01",
+      "2020-01-01"
+    ],
+    "monitor": [
+      "2020-01-01",
+      "2020-07-01"
+    ],
+    "selection": [
+      "2020-07-01",
+      "2021-01-01"
+    ],
+    "test_cache": [
+      "2021-01-01",
+      "2022-01-01"
+    ],
+    "history_hours": 504,
+    "horizon_hours": 24,
+    "neural_fit_performed": false,
+    "prediction_performed": false,
+    "test_error_calculated": false,
+    "reads_2021_raw_during_preparation": true,
+    "test_access_purpose": "mechanical_cache_and_quality_window_count_diagnostics_only",
+    "cluster_rule": "K5_then_K3_then_K2_first_all_cluster_counts_at_least_20"
+  },
+  "raw_files_modified": false
+}

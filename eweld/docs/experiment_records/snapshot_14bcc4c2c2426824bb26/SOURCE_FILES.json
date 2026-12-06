@@ -1,0 +1,1899 @@
+{
+  "files": [
+    {
+      "bytes": 82,
+      "path": ".gitattributes",
+      "sha256": "ae477e385cb49c03003ae1e1513d8845ef09947487c42117d88dc1d705dfc02a"
+    },
+    {
+      "bytes": 494,
+      "path": ".gitignore",
+      "sha256": "888c76ab3dd40d45ae6216c8e84f03cc3102c921391ad0e7bf7287beb0a9f506"
+    },
+    {
+      "bytes": 1351,
+      "path": "README_KO.md",
+      "sha256": "6abbcdb3ff1a09d36219deeda6662144b7eebe47dccd39e6ae6971d104f5fe2e"
+    },
+    {
+      "bytes": 169,
+      "path": "eweld/.gitattributes",
+      "sha256": "b5060d7ce3cd4e6798921d845cee9d4a413ae8c2ec2ee427994e89963e0114d8"
+    },
+    {
+      "bytes": 3714,
+      "path": "eweld/SOURCE_PROVENANCE.json",
+      "sha256": "8c1ba679c8aa750a1fa97a0c8a3fbf1c7d0c90eeb6b342c5dfbc4b27ed18bdf5"
+    },
+    {
+      "bytes": 96,
+      "path": "eweld/code/jeet_cluster_review/__init__.py",
+      "sha256": "a0fe4a5533c954a11d0e8f5e83698d48e43873ea970aff238466f52328ed37fc"
+    },
+    {
+      "bytes": 24133,
+      "path": "eweld/code/jeet_cluster_review/cli.py",
+      "sha256": "cbe751e4beff53751213e497c544317e17f618c538447a4f1aaba3395a0bfe99"
+    },
+    {
+      "bytes": 27799,
+      "path": "eweld/code/jeet_cluster_review/compute.py",
+      "sha256": "2e61d131b67e78c0e4df0f513b33e5e851bb443cf5ff8d6436d6ecb68e45b1ec"
+    },
+    {
+      "bytes": 27000,
+      "path": "eweld/code/jeet_cluster_review/inputs.py",
+      "sha256": "f4c3943d39393022e4434b6c4992d09e190a6437f46a1e0f941ea0e027ed0948"
+    },
+    {
+      "bytes": 14705,
+      "path": "eweld/code/jeet_cluster_review/reporting.py",
+      "sha256": "e718284d11546c25995203eb9a88b37d1cf2513e7d43159bb8c4e0691c5f50f0"
+    },
+    {
+      "bytes": 100,
+      "path": "eweld/code/jeet_diagnostic_v1/__init__.py",
+      "sha256": "2185570144c3c0e91e3640c0f1054b3db7e1b02ac795511032d44a78fa85e8f1"
+    },
+    {
+      "bytes": 12340,
+      "path": "eweld/code/jeet_diagnostic_v1/cli.py",
+      "sha256": "8063f9ca3c1e4fde2563da39ebf0d1f394976156108264971a6f79735913ba4e"
+    },
+    {
+      "bytes": 25316,
+      "path": "eweld/code/jeet_diagnostic_v1/compute.py",
+      "sha256": "1d14b423827f48d1c5650d8e7b0a41c3d42c412d3d91aab344819d9fa4451672"
+    },
+    {
+      "bytes": 7591,
+      "path": "eweld/code/jeet_diagnostic_v1/io_utils.py",
+      "sha256": "8e69f1ffab065eba365b18280f213cc5343d392f8f3b29290dbac1f3ff76c3fa"
+    },
+    {
+      "bytes": 29264,
+      "path": "eweld/code/jeet_diagnostic_v1/k5_plan.py",
+      "sha256": "e56c39601ce130d3193c6f7d5a49fa9151d448052353f562427632d0b0b3e407"
+    },
+    {
+      "bytes": 25872,
+      "path": "eweld/code/jeet_diagnostic_v1/reader.py",
+      "sha256": "98e577e1a4cd95969cd691906b80551cb85eac7a9782082f2feb078f63f7101e"
+    },
+    {
+      "bytes": 31758,
+      "path": "eweld/code/jeet_diagnostic_v1/runner.py",
+      "sha256": "2510e05a3640101c147a60af7873653eadd78a4ad5063e778b2839f6200024de"
+    },
+    {
+      "bytes": 124,
+      "path": "eweld/code/jeet_forecast_k5_v1/__init__.py",
+      "sha256": "035be898b873f4f6b4197d54721c1227eddde6f0e98d17bfd4d2e70f62ecce0a"
+    },
+    {
+      "bytes": 15550,
+      "path": "eweld/code/jeet_forecast_k5_v1/audit.py",
+      "sha256": "c043d513ae8efee99bba8813527dbaf46cef826771306f2112b78f74a0f20d20"
+    },
+    {
+      "bytes": 9448,
+      "path": "eweld/code/jeet_forecast_k5_v1/cli.py",
+      "sha256": "4e7b0e02d1811f47b6b0fff298ae93c204142e61d7fb85f32f81eb99be6bdea1"
+    },
+    {
+      "bytes": 4334,
+      "path": "eweld/code/jeet_forecast_k5_v1/common.py",
+      "sha256": "ef8eb99edca9ca94a3ae7127a50d6e486d5068e606166abffae22125422ad269"
+    },
+    {
+      "bytes": 26476,
+      "path": "eweld/code/jeet_forecast_k5_v1/comparison_k3.py",
+      "sha256": "812db81e2a24af12e63a309dca442956b581cc226f092f46373a780d44695ec8"
+    },
+    {
+      "bytes": 51398,
+      "path": "eweld/code/jeet_forecast_k5_v1/coordinator.py",
+      "sha256": "f91539ae6bc3ccbb44f80f63711421055251df8025889192ccf819c934f682bd"
+    },
+    {
+      "bytes": 22748,
+      "path": "eweld/code/jeet_forecast_k5_v1/data.py",
+      "sha256": "ec514c28b89574377a79671bd1a2dafe54157302082b32775e582b26562b50fa"
+    },
+    {
+      "bytes": 13791,
+      "path": "eweld/code/jeet_forecast_k5_v1/diagnostic_k5.py",
+      "sha256": "eb1858fb1b6df68c25fbc2b9a38c2212919fdf382214dca4b5949f6c5b187109"
+    },
+    {
+      "bytes": 28345,
+      "path": "eweld/code/jeet_forecast_k5_v1/evaluation.py",
+      "sha256": "72436009d1ea67d18f79bf81f03bccc42c542a5a232f2ceb3bbb350854e7983b"
+    },
+    {
+      "bytes": 34123,
+      "path": "eweld/code/jeet_forecast_k5_v1/global_reuse.py",
+      "sha256": "94dd874800f19a507a4ff6655d9f7a108c46c6244fdfd6be7119a7acf5727227"
+    },
+    {
+      "bytes": 6984,
+      "path": "eweld/code/jeet_forecast_k5_v1/predictions.py",
+      "sha256": "21e889922f035dd1164271bb80899a2c7d2d22ed43498c2ef04ae3ea773df75d"
+    },
+    {
+      "bytes": 30029,
+      "path": "eweld/code/jeet_forecast_k5_v1/protocol.py",
+      "sha256": "94ba1c04ae9880516ce05866f0a7388b1234f299ea4e70bfa138206955f3ab52"
+    },
+    {
+      "bytes": 37310,
+      "path": "eweld/code/jeet_forecast_k5_v1/reporting.py",
+      "sha256": "3d30469ff20d22cfaf354fbb655499c1dbb0b6bce3234180d61b32047bc04272"
+    },
+    {
+      "bytes": 8333,
+      "path": "eweld/code/jeet_forecast_k5_v1/reuse.py",
+      "sha256": "13a43797a24f7b514f9e0e4a4d74a5a098ee5a3fea05a202055fe4429dbf2572"
+    },
+    {
+      "bytes": 114854,
+      "path": "eweld/code/jeet_forecast_k5_v1/runtime.py",
+      "sha256": "c27fe40fd5c668a33b556a0f2bd737f7cf6c84eec696fc87523fa9ec81cfc6d6"
+    },
+    {
+      "bytes": 6825,
+      "path": "eweld/code/jeet_forecast_k5_v1/shape_k5.py",
+      "sha256": "07a489aa4df8ce1ed653319b60e8685ed25d99d1f085de2aad848818dd8c2d3f"
+    },
+    {
+      "bytes": 46357,
+      "path": "eweld/code/jeet_forecast_k5_v1/statistics.py",
+      "sha256": "e55a5600ea20e02c31d03678911ce5aaea6b28753279a5c777324a0b8a573f37"
+    },
+    {
+      "bytes": 55744,
+      "path": "eweld/code/jeet_forecast_k5_v1/transfer.py",
+      "sha256": "9681ab509b229ac7c68c69d043cc22e4077a81ceca70bd1735343f0d5b2199f0"
+    },
+    {
+      "bytes": 4931,
+      "path": "eweld/code/jeet_forecast_k5_v1/vendor/jeet_original/config/stage07_adaptive_global.json",
+      "sha256": "edc8ec4008a89b41f7423ede8f563d84a3b815102c313054657290427afdbc86"
+    },
+    {
+      "bytes": 18283,
+      "path": "eweld/code/jeet_forecast_k5_v1/vendor/jeet_original/config/stage08_adaptation_shrinkage.json",
+      "sha256": "e185c1e7bf8a2320decc8a209794d10ab5d55e4482a66bd2a986b54a23687353"
+    },
+    {
+      "bytes": 0,
+      "path": "eweld/code/jeet_forecast_k5_v1/vendor/jeet_original/src/jeet_final/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 58768,
+      "path": "eweld/code/jeet_forecast_k5_v1/vendor/jeet_original/src/jeet_final/stage07_adaptive_global.py",
+      "sha256": "af3669c9fc5c708d0dd584da3f3ef13ea117b5abeea7f1addd71892857de8410"
+    },
+    {
+      "bytes": 40016,
+      "path": "eweld/code/jeet_forecast_k5_v1/vendor/jeet_original/src/jeet_final/stage08_adaptation_shrinkage.py",
+      "sha256": "0b01be4c7db58511cbde739c893f12adfb9d3ddceecf699aedf3b0948601114d"
+    },
+    {
+      "bytes": 56540,
+      "path": "eweld/code/jeet_forecast_k5_v1/vendor/jeet_original/stages/stage_08_training_worker.py",
+      "sha256": "a194e86c1663e3bb2dc9234006df78f25fe7e3ddfb08b3f27a7cbdb7b20d9f21"
+    },
+    {
+      "bytes": 5538,
+      "path": "eweld/code/jeet_forecast_k5_v1/worker.py",
+      "sha256": "adbd7f0c1351d7a37948c5d6c4ee54d9ecd0048cc5361377f963a789b75e3a06"
+    },
+    {
+      "bytes": 131,
+      "path": "eweld/code/jeet_forecast_v1/__init__.py",
+      "sha256": "fd86146691c9fb37aa8e5311cbb550b17accc262b6a780588b0e093624cdf7db"
+    },
+    {
+      "bytes": 9745,
+      "path": "eweld/code/jeet_forecast_v1/audit.py",
+      "sha256": "970aa1443ba8ef2bdbf49f67d683e55d69a136518bda5962d1339c95d8afc0de"
+    },
+    {
+      "bytes": 8689,
+      "path": "eweld/code/jeet_forecast_v1/cli.py",
+      "sha256": "5f0bfe63d32e8409de551248c5b81a84188c58d706f50693bf38d692803b1638"
+    },
+    {
+      "bytes": 4343,
+      "path": "eweld/code/jeet_forecast_v1/common.py",
+      "sha256": "20d49ba3c7fb38cbaf026e1323247c5fbd4408ea11985288e99f4bfcd0e68ac4"
+    },
+    {
+      "bytes": 40780,
+      "path": "eweld/code/jeet_forecast_v1/coordinator.py",
+      "sha256": "bed3217dc3574585b25288d75181a1d27770b36121fe4746346b4d6b5eafe421"
+    },
+    {
+      "bytes": 18567,
+      "path": "eweld/code/jeet_forecast_v1/data.py",
+      "sha256": "61bddd24c3d2a019ea308bdbb5d17b6cee17bfadcc6adafd3c69747fa89d333c"
+    },
+    {
+      "bytes": 26050,
+      "path": "eweld/code/jeet_forecast_v1/evaluation.py",
+      "sha256": "a8deb490718a6b71409bfc688d73b474b4a9c6a6aa135e3fdc0ea8a837292167"
+    },
+    {
+      "bytes": 6984,
+      "path": "eweld/code/jeet_forecast_v1/predictions.py",
+      "sha256": "21e889922f035dd1164271bb80899a2c7d2d22ed43498c2ef04ae3ea773df75d"
+    },
+    {
+      "bytes": 29779,
+      "path": "eweld/code/jeet_forecast_v1/protocol.py",
+      "sha256": "922ffb6e38d181da4c9bfce32cd7a051f51840f69bfa09359a5350de8a358579"
+    },
+    {
+      "bytes": 31921,
+      "path": "eweld/code/jeet_forecast_v1/reporting.py",
+      "sha256": "555b6de0260c4c51dc6d3933e67db034114627a33b9fab7a77ee9eeb8c31b197"
+    },
+    {
+      "bytes": 8333,
+      "path": "eweld/code/jeet_forecast_v1/reuse.py",
+      "sha256": "13a43797a24f7b514f9e0e4a4d74a5a098ee5a3fea05a202055fe4429dbf2572"
+    },
+    {
+      "bytes": 114854,
+      "path": "eweld/code/jeet_forecast_v1/runtime.py",
+      "sha256": "c27fe40fd5c668a33b556a0f2bd737f7cf6c84eec696fc87523fa9ec81cfc6d6"
+    },
+    {
+      "bytes": 46357,
+      "path": "eweld/code/jeet_forecast_v1/statistics.py",
+      "sha256": "e55a5600ea20e02c31d03678911ce5aaea6b28753279a5c777324a0b8a573f37"
+    },
+    {
+      "bytes": 43817,
+      "path": "eweld/code/jeet_forecast_v1/transfer.py",
+      "sha256": "7d2630bbdfc669c85c55f3c3205aef1257aec6c10122351917410ad095eb8750"
+    },
+    {
+      "bytes": 4931,
+      "path": "eweld/code/jeet_forecast_v1/vendor/jeet_original/config/stage07_adaptive_global.json",
+      "sha256": "edc8ec4008a89b41f7423ede8f563d84a3b815102c313054657290427afdbc86"
+    },
+    {
+      "bytes": 18283,
+      "path": "eweld/code/jeet_forecast_v1/vendor/jeet_original/config/stage08_adaptation_shrinkage.json",
+      "sha256": "e185c1e7bf8a2320decc8a209794d10ab5d55e4482a66bd2a986b54a23687353"
+    },
+    {
+      "bytes": 0,
+      "path": "eweld/code/jeet_forecast_v1/vendor/jeet_original/src/jeet_final/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 58768,
+      "path": "eweld/code/jeet_forecast_v1/vendor/jeet_original/src/jeet_final/stage07_adaptive_global.py",
+      "sha256": "af3669c9fc5c708d0dd584da3f3ef13ea117b5abeea7f1addd71892857de8410"
+    },
+    {
+      "bytes": 40016,
+      "path": "eweld/code/jeet_forecast_v1/vendor/jeet_original/src/jeet_final/stage08_adaptation_shrinkage.py",
+      "sha256": "0b01be4c7db58511cbde739c893f12adfb9d3ddceecf699aedf3b0948601114d"
+    },
+    {
+      "bytes": 56540,
+      "path": "eweld/code/jeet_forecast_v1/vendor/jeet_original/stages/stage_08_training_worker.py",
+      "sha256": "a194e86c1663e3bb2dc9234006df78f25fe7e3ddfb08b3f27a7cbdb7b20d9f21"
+    },
+    {
+      "bytes": 4713,
+      "path": "eweld/code/jeet_forecast_v1/worker.py",
+      "sha256": "73d24203bd80afa15559ae919f644d4481551b54f8afbb4e2868e68420d6dd4b"
+    },
+    {
+      "bytes": 103,
+      "path": "eweld/code/jeet_portable/__init__.py",
+      "sha256": "579a8b62b012841aca172a5fd95e0c00318e00e1cdf638ad3c9bca545590a8b7"
+    },
+    {
+      "bytes": 30092,
+      "path": "eweld/code/jeet_portable/cli.py",
+      "sha256": "a6fe18ad4f46a9050e9c73c8573f720a26ee448073fae225de098cf43c213dff"
+    },
+    {
+      "bytes": 14544,
+      "path": "eweld/code/jeet_portable/common.py",
+      "sha256": "c482c7e957dd52cecc283ec6857327ad77f6d38cee083d6e17bdfc6ebf62056e"
+    },
+    {
+      "bytes": 11728,
+      "path": "eweld/code/jeet_portable/gpu_observer.py",
+      "sha256": "f6fb9f6d38409d83e517cc85d4e51031a4446fe581379a9f4db7759c05bdab8c"
+    },
+    {
+      "bytes": 6262,
+      "path": "eweld/code/jeet_portable/inputs_copy.py",
+      "sha256": "06439281c06bbae945eda961d915be01b5c5e08daff01dceb6c6b91cec63f3aa"
+    },
+    {
+      "bytes": 26831,
+      "path": "eweld/code/jeet_portable/raw.py",
+      "sha256": "2b258eb8890b3a2c27b0c60386823531473c1f81ca2da5eff8a8c787f299440e"
+    },
+    {
+      "bytes": 40270,
+      "path": "eweld/code/jeet_portable/transfer.py",
+      "sha256": "eee3fbf4d10ed4c770e7bc5fc77ea6905e5a25cca73470dae3e165ce080d5d35"
+    },
+    {
+      "bytes": 98,
+      "path": "eweld/code/jeet_size_nofit_v1/__init__.py",
+      "sha256": "6eb7f04d6465740c81b0aa984703afb2d6ae9297d7c7ac70f0febc181dc70739"
+    },
+    {
+      "bytes": 8515,
+      "path": "eweld/code/jeet_size_nofit_v1/cli.py",
+      "sha256": "e269e8163f9e2220a4bd36667c759a2d76d8600ad5f0e8252e64bfc0ab7e6bbf"
+    },
+    {
+      "bytes": 7357,
+      "path": "eweld/code/jeet_size_nofit_v1/common.py",
+      "sha256": "40503a0011121bb654d061e0e40672504bebf2aaa1cc15e4204eca2c33262c34"
+    },
+    {
+      "bytes": 30705,
+      "path": "eweld/code/jeet_size_nofit_v1/compute.py",
+      "sha256": "f5815743be3bc256d5c411dc281e36d5b9fab9a5a583429f58d1454fc6314d36"
+    },
+    {
+      "bytes": 34683,
+      "path": "eweld/code/jeet_size_nofit_v1/coordinator.py",
+      "sha256": "5be81f96a7bdfe110654a757b99b9d0f3663f26b9229e795df04ec7ab0a8d9f3"
+    },
+    {
+      "bytes": 40491,
+      "path": "eweld/code/jeet_size_nofit_v1/inputs.py",
+      "sha256": "0bd09e08b40e539195972a42de1069ba9df98b394490d3a5f6b32497dd6f1af9"
+    },
+    {
+      "bytes": 22283,
+      "path": "eweld/code/jeet_size_nofit_v1/reporting.py",
+      "sha256": "aa7e1d57e7138b121fbb08047c00af890562ff7e35a4c9c3da6f756bc9b7a570"
+    },
+    {
+      "bytes": 46357,
+      "path": "eweld/code/jeet_size_nofit_v1/source_statistics.py",
+      "sha256": "e55a5600ea20e02c31d03678911ce5aaea6b28753279a5c777324a0b8a573f37"
+    },
+    {
+      "bytes": 22,
+      "path": "eweld/code/vendor/eweld_b2/__init__.py",
+      "sha256": "5f15e1bbcf909ee0fd840f00874597e6b829b7f0f0390980c1c2be16da678324"
+    },
+    {
+      "bytes": 18722,
+      "path": "eweld/code/vendor/eweld_b2/partitions.py",
+      "sha256": "9cb8061606804c326fa9219b388c54a093a7a1dbfd87bd1b9c4c25e96c19966a"
+    },
+    {
+      "bytes": 40457,
+      "path": "eweld/code/vendor/eweld_b2/preparation.py",
+      "sha256": "709723c878a197cb8a5757a119836185b30e904ea574da2cff3a7017bc9a661a"
+    },
+    {
+      "bytes": 4931,
+      "path": "eweld/code/vendor/jeet_original/config/stage07_adaptive_global.json",
+      "sha256": "edc8ec4008a89b41f7423ede8f563d84a3b815102c313054657290427afdbc86"
+    },
+    {
+      "bytes": 18283,
+      "path": "eweld/code/vendor/jeet_original/config/stage08_adaptation_shrinkage.json",
+      "sha256": "e185c1e7bf8a2320decc8a209794d10ab5d55e4482a66bd2a986b54a23687353"
+    },
+    {
+      "bytes": 0,
+      "path": "eweld/code/vendor/jeet_original/src/jeet_final/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 58768,
+      "path": "eweld/code/vendor/jeet_original/src/jeet_final/stage07_adaptive_global.py",
+      "sha256": "af3669c9fc5c708d0dd584da3f3ef13ea117b5abeea7f1addd71892857de8410"
+    },
+    {
+      "bytes": 40016,
+      "path": "eweld/code/vendor/jeet_original/src/jeet_final/stage08_adaptation_shrinkage.py",
+      "sha256": "0b01be4c7db58511cbde739c893f12adfb9d3ddceecf699aedf3b0948601114d"
+    },
+    {
+      "bytes": 56540,
+      "path": "eweld/code/vendor/jeet_original/stages/stage_08_training_worker.py",
+      "sha256": "a194e86c1663e3bb2dc9234006df78f25fe7e3ddfb08b3f27a7cbdb7b20d9f21"
+    },
+    {
+      "bytes": 67,
+      "path": "eweld/code/vendor/jeet_stage06e/__init__.py",
+      "sha256": "1cbc0491ff7bceb61d273dbdecaa047a9f0566dd38c5f8d7249371462a8770a9"
+    },
+    {
+      "bytes": 61076,
+      "path": "eweld/code/vendor/jeet_stage06e/k5_partition_bank.py",
+      "sha256": "408a1572ade3a3909f169e8b08e6959ca429f2ce14b5b4d6e0dc9925ce3b2987"
+    },
+    {
+      "bytes": 3265,
+      "path": "eweld/configs/CLUSTER_COMPARE_V1.json",
+      "sha256": "1aa6cfe7df80193238922101a23dd6395f5d1e82d7ab465702042caf619e9e62"
+    },
+    {
+      "bytes": 2218,
+      "path": "eweld/configs/CLUSTER_COMPARE_V1_SOURCE_MANIFEST.json",
+      "sha256": "c6b880180e12610d6be9b9222440d796210c539a10720c62a1afb9af59f94e15"
+    },
+    {
+      "bytes": 1845,
+      "path": "eweld/configs/WEEKEND_PLAN.json",
+      "sha256": "50cb7048e075c5eb5f328593f0d611542b089f6a33e9cbd46a99a4754d529564"
+    },
+    {
+      "bytes": 2127,
+      "path": "eweld/configs/WORKSPACE_CONTRACT.json",
+      "sha256": "7f7652d8fd6f304fe4be920ecfbac1d7d62458b30d7213bd09db6fafccf6cbb2"
+    },
+    {
+      "bytes": 182524,
+      "path": "eweld/configs/diagnostic_k5_v1/ACCEPTED_K3_INPUTS.json",
+      "sha256": "89bfc1bf07e6ba4e5ea74c0d730f70f574fcec265743ca011322fa2f273db6ec"
+    },
+    {
+      "bytes": 547,
+      "path": "eweld/configs/diagnostic_k5_v1/authority/00_READ_ME_FIRST_KO.txt",
+      "sha256": "309653883388ff899fe7ce3a62a89943fc4f412eeb1e9a90697aeac5426a3f35"
+    },
+    {
+      "bytes": 23068,
+      "path": "eweld/configs/diagnostic_k5_v1/authority/JEET_R1_EWELD_8MODEL_MASTER_REVIEW_AND_NEXT_STEPS_20261205_V1.md",
+      "sha256": "92d110ffafd4277863611df372161872e7eff75e67a900ae66ad88eee4019c51"
+    },
+    {
+      "bytes": 1572,
+      "path": "eweld/configs/diagnostic_k5_v1/authority/MASTER_DECISION.json",
+      "sha256": "aaf8371dd82d49974cdb87ed760b2efe9f0900d711111e492de39ea37fa575c9"
+    },
+    {
+      "bytes": 11351,
+      "path": "eweld/configs/diagnostic_k5_v1/authority/PROMPT_EWELD_NOFIT_DIAGNOSTIC_AND_K5_SUPPLEMENT_TOOLS_V1.txt",
+      "sha256": "d7442a957981ab447f391f57af3ee334f1ab11cd46ccb6091691ce55acff2170"
+    },
+    {
+      "bytes": 3168,
+      "path": "eweld/configs/diagnostic_k5_v1/authority/SOURCE_REGISTER.json",
+      "sha256": "412fceccc8b01acd588f6e225b02640adaebb6adfcb694f4adab63e75432489d"
+    },
+    {
+      "bytes": 13290,
+      "path": "eweld/configs/forecast_k3_8model_v1/EXECUTION_CONTRACT_TEMPLATE.json",
+      "sha256": "8e2720e1a05247faa6c3c498f90bdf72854e3d69438a03e7c108e56b2726017d"
+    },
+    {
+      "bytes": 1153,
+      "path": "eweld/configs/forecast_k3_8model_v1/ORIGINAL_SOURCE_MANIFEST.json",
+      "sha256": "f391357c7b8aa9bfe9abe2f420b306e104ba88b9eb4f64b42d48737a77a89120"
+    },
+    {
+      "bytes": 13470,
+      "path": "eweld/configs/forecast_k3_8model_v1/authority/EWELD_K3_8MODEL_EXPERIMENT_CONTRACT.json",
+      "sha256": "78d62751408cb0f4bbc9ec3923b680202e6e2caff607231c96cf52e05ef6137a"
+    },
+    {
+      "bytes": 1917,
+      "path": "eweld/configs/forecast_k3_8model_v1/authority/EWELD_K3_MASTER_DECISION.json",
+      "sha256": "bd5a6410af7b95c4dc4295a0901d2efaf41a40564f5c31bf0d5186b717910d8b"
+    },
+    {
+      "bytes": 13461,
+      "path": "eweld/configs/forecast_k3_8model_v1/authority/EWELD_K3_MASTER_REVIEW_KO.md",
+      "sha256": "3007256150fea58274948e4c218b65217ffc8a5e95e70b93de914fd23b5a0615"
+    },
+    {
+      "bytes": 18076,
+      "path": "eweld/configs/forecast_k3_8model_v1/authority/PROMPT_EWELD_8MODEL_K3_NEXT_TOOLS_20261205_V1.txt",
+      "sha256": "0686a5c90b6b81ccdc2031006aeebf8963d9dda8f9d648f7c38b89852619638a"
+    },
+    {
+      "bytes": 1486,
+      "path": "eweld/configs/forecast_k3_8model_v1/authority/SOURCE_IDENTITIES.json",
+      "sha256": "717436d483cef70bb42c07db44207a5f07ddf60199be9b39e2ce1d19467ae3e3"
+    },
+    {
+      "bytes": 811,
+      "path": "eweld/configs/forecast_k3_8model_v1/authority/reference/pub_t02_locked_model_configuration.csv",
+      "sha256": "23f48d73c6dea9e16a2bcb08d4bfaa1def6f02decfef1e4c6e4f30dc478d031a"
+    },
+    {
+      "bytes": 13241,
+      "path": "eweld/configs/forecast_spectral_k5_v1/EXECUTION_CONTRACT_TEMPLATE.json",
+      "sha256": "e5365c82a80e395e372c0820e71799c98dfd76f114125ecb76652b3f61467848"
+    },
+    {
+      "bytes": 193737,
+      "path": "eweld/configs/forecast_spectral_k5_v1/GLOBAL_REUSE_CANDIDATES.json",
+      "sha256": "a0db2f6409b39e48b59d08c84b2f1718b2b1f7c5235ba9396b9af0a4c398d61e"
+    },
+    {
+      "bytes": 711,
+      "path": "eweld/configs/forecast_spectral_k5_v1/K3_BASELINE_REFERENCE.json",
+      "sha256": "1703f4d15e7a93d81699a110544c953bbf05343b29e93e8dc74891625d052d4b"
+    },
+    {
+      "bytes": 28432,
+      "path": "eweld/configs/forecast_spectral_k5_v1/K3_CAPTURED_SOURCE_MANIFEST.json",
+      "sha256": "042d4ef6f771197592c42963ca90555525b1a1780df1ec291fbe75163de048bf"
+    },
+    {
+      "bytes": 3598,
+      "path": "eweld/configs/forecast_spectral_k5_v1/K5_MEMBERSHIP_PROVENANCE.json",
+      "sha256": "fea72f340c7a8ee706f1122f9c2c62fa1e4d675e40b1a9568ffe1d604e3dbd69"
+    },
+    {
+      "bytes": 1153,
+      "path": "eweld/configs/forecast_spectral_k5_v1/ORIGINAL_SOURCE_MANIFEST.json",
+      "sha256": "f391357c7b8aa9bfe9abe2f420b306e104ba88b9eb4f64b42d48737a77a89120"
+    },
+    {
+      "bytes": 2216,
+      "path": "eweld/configs/forecast_spectral_k5_v1/STORED_K5_MEMBERSHIP_AS_RECEIVED.csv",
+      "sha256": "01cfe49bd9446b5ae866d20420025c0dc10b6615a6f78c5938a09587a0e05e2d"
+    },
+    {
+      "bytes": 13470,
+      "path": "eweld/configs/forecast_spectral_k5_v1/authority/EWELD_K3_8MODEL_EXPERIMENT_CONTRACT.json",
+      "sha256": "78d62751408cb0f4bbc9ec3923b680202e6e2caff607231c96cf52e05ef6137a"
+    },
+    {
+      "bytes": 1917,
+      "path": "eweld/configs/forecast_spectral_k5_v1/authority/EWELD_K3_MASTER_DECISION.json",
+      "sha256": "bd5a6410af7b95c4dc4295a0901d2efaf41a40564f5c31bf0d5186b717910d8b"
+    },
+    {
+      "bytes": 13461,
+      "path": "eweld/configs/forecast_spectral_k5_v1/authority/EWELD_K3_MASTER_REVIEW_KO.md",
+      "sha256": "3007256150fea58274948e4c218b65217ffc8a5e95e70b93de914fd23b5a0615"
+    },
+    {
+      "bytes": 3672,
+      "path": "eweld/configs/forecast_spectral_k5_v1/authority/EWELD_K5_MASTER_DECISION.json",
+      "sha256": "04cc6c133a2a7e34f70fc823325871ecbf048cade24a368301ad189338c25899"
+    },
+    {
+      "bytes": 4847,
+      "path": "eweld/configs/forecast_spectral_k5_v1/authority/EWELD_SPECTRAL_K5_EXPERIMENT_CONTRACT.json",
+      "sha256": "10d97ead5419f386e092dd08d1f786d3431738e09b2da79917ee8ada83c7a202"
+    },
+    {
+      "bytes": 24897,
+      "path": "eweld/configs/forecast_spectral_k5_v1/authority/MASTER_REVIEW_K5_KO.md",
+      "sha256": "17d52ba44d63470056d2c1a494c4162f9c2af93d46c2cc0b50272fb074cdaad3"
+    },
+    {
+      "bytes": 12328,
+      "path": "eweld/configs/forecast_spectral_k5_v1/authority/PROMPT_B_K5_EXECUTION_TOOLS_V1.txt",
+      "sha256": "a1c91f2ed6bcedd2720cb0d09d5f6c82e74e548fea7a73dd3c1cb0481cf12cc7"
+    },
+    {
+      "bytes": 18076,
+      "path": "eweld/configs/forecast_spectral_k5_v1/authority/PROMPT_EWELD_8MODEL_K3_NEXT_TOOLS_20261205_V1.txt",
+      "sha256": "0686a5c90b6b81ccdc2031006aeebf8963d9dda8f9d648f7c38b89852619638a"
+    },
+    {
+      "bytes": 1486,
+      "path": "eweld/configs/forecast_spectral_k5_v1/authority/SOURCE_IDENTITIES.json",
+      "sha256": "717436d483cef70bb42c07db44207a5f07ddf60199be9b39e2ce1d19467ae3e3"
+    },
+    {
+      "bytes": 193737,
+      "path": "eweld/configs/forecast_spectral_k5_v1/reference/GLOBAL_REUSE_CANDIDATES_AS_RECEIVED.json",
+      "sha256": "a0db2f6409b39e48b59d08c84b2f1718b2b1f7c5235ba9396b9af0a4c398d61e"
+    },
+    {
+      "bytes": 80803,
+      "path": "eweld/configs/forecast_spectral_k5_v1/reference/K3_EXECUTION_AUDIT_AS_RECEIVED.json",
+      "sha256": "56f7b05b26d4df551a74b8a40112cafa0426afb38109c4615e92e7230d0c3b9d"
+    },
+    {
+      "bytes": 77230,
+      "path": "eweld/configs/forecast_spectral_k5_v1/reference/K3_EXECUTION_CONTRACT_AS_RECEIVED.json",
+      "sha256": "22d8c8e6bcffc7c673477300ba08f049b87355118eb9866232e15ac80f1d3cd6"
+    },
+    {
+      "bytes": 13289,
+      "path": "eweld/configs/forecast_spectral_k5_v1/reference/K3_full_settings_read_only_reference.json",
+      "sha256": "803efcb2c2f9760b835666c170fda298b12ed7e5efde4d6c12b5cdc9dd5f48e3"
+    },
+    {
+      "bytes": 16388,
+      "path": "eweld/configs/nofit_size_factor_v1/RESTORE_TRANSFER.ps1",
+      "sha256": "b4c6bfbb52e5a0c9f8daff7692a57237827b61fcf8eb802c0eb8a0b409f5926d"
+    },
+    {
+      "bytes": 2240,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/00_READ_ME_FIRST_KO.txt",
+      "sha256": "ad93b261eb5724e25175e5edddcc3e1625e8813fda5e7b98fbe6a53fbc9213cf"
+    },
+    {
+      "bytes": 17061,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/01_MASTER_REVIEW_KO.md",
+      "sha256": "a9eaf9e992620c88192f418e5ef330faa22809ed01396b02c6844275482df15c"
+    },
+    {
+      "bytes": 10642,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/02_PROMPT_EWELD_NOFIT_SIZE_FACTOR_V1.txt",
+      "sha256": "7e9d7552f384bca6f9230055fd48062fcc40e546d75907bcd318ec1c7def4d7b"
+    },
+    {
+      "bytes": 24836,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/FILE_MANIFEST.json",
+      "sha256": "3d0eebbb250acc5088a074047c72aa8bc616e53797c6d650eb7c5c4a9fcba8cb"
+    },
+    {
+      "bytes": 3918,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/MASTER_DECISION_AND_NEXT_SCOPE.json",
+      "sha256": "f48efed8447971754313431e05f0c9f8bcbdf7ae657f2716d8f14f9955a3c410"
+    },
+    {
+      "bytes": 30870,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/SOURCE_IDENTITIES.json",
+      "sha256": "a3df34dd1403d0bebf6f5f70ca2feaecc4d03cfe716c7a0def131cf8ce106c55"
+    },
+    {
+      "bytes": 5520,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/evidence/K3_K5_HIER_MONTHLY_RISK_OVERVIEW.csv",
+      "sha256": "f27f998acccb5a6aa0dbea373dcb2dd84675c6ecb4086ce9091717cc34711a44"
+    },
+    {
+      "bytes": 92305,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/evidence/K3_K5_HIER_MONTHLY_SEVERE_CASES.csv",
+      "sha256": "840a2d9edc9acaf03368f3175e6ec7e1cb58efc001d93e324f08f0ecec24ae6f"
+    },
+    {
+      "bytes": 169125,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/evidence/K3_K5_HIER_MONTHLY_SUMMARY.csv",
+      "sha256": "f129561b7681ed68a424989e944b26ade1d29d02652df790875521a166b31014"
+    },
+    {
+      "bytes": 178419,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/evidence/K3_K5_MONTHLY_MASTER_REVIEW.json",
+      "sha256": "4b12a43a010ce2e56dc138ee3f8f729fc409c543aefd98928b252188f1977712"
+    },
+    {
+      "bytes": 2717,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/evidence/K3_K5_MONTHLY_MASTER_REVIEW.md",
+      "sha256": "ee18fedb1b261600d6b3e1259d46d8cdac98530f64668fe89f3155c149fe4ec5"
+    },
+    {
+      "bytes": 170,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/evidence/K3_K5_MONTHLY_SUPPORT.csv",
+      "sha256": "546963c4df1bd707f21aedbb0c3714a0f591a07e3bf76862f95a9f62e9f4e863"
+    },
+    {
+      "bytes": 923,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/evidence/K3_K5_SIZE_FACTOR_ONE_COEFFICIENT_PRECHECK.json",
+      "sha256": "dfe386b4357614204032ff60af487e192596be3d81e4a93d2b7acac69117fd78"
+    },
+    {
+      "bytes": 19657,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/evidence/K3_K5_SIZE_FACTOR_ONE_EXPECTED_COEFFICIENTS128.csv",
+      "sha256": "81c9f0b6e20a7898d97157cb6aa85021ac938ada400d11a0c39025dca6f9348c"
+    },
+    {
+      "bytes": 5285,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/evidence/K5_FOLLOWUP_SCOPE_REVIEW.json",
+      "sha256": "00d1256d791a68dfbfc6e61a6f0186148ff21deeef190b0a4370cdc1c38b3f20"
+    },
+    {
+      "bytes": 9673,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/evidence/K5_FOLLOWUP_SCOPE_REVIEW.md",
+      "sha256": "b236696e093725f4e2f6a1620abc934279b7d4b3867154367a5788b18f048db8"
+    },
+    {
+      "bytes": 255848,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/evidence/K5_INTEGRITY_MASTER_REVIEW.json",
+      "sha256": "156cafaab47154f82aa3ad914f025c0e4a56c944e71a2a8651ec745b7fa39d45"
+    },
+    {
+      "bytes": 5005,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/evidence/K5_INTEGRITY_MASTER_REVIEW.md",
+      "sha256": "7ac8cdeb963d1d9c7401bb49238d8456804bc2692692044aff43eb9f0b3d7ad4"
+    },
+    {
+      "bytes": 574,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/evidence/K5_LOCAL_MONITOR_BUDGET_SUMMARY.csv",
+      "sha256": "dd3450bbeade173b394bd97bdd91ded299b4605431a3f0b74aa601318bbff9ad"
+    },
+    {
+      "bytes": 1321,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/evidence/K5_MASTER_HIER_SEED_SEVERE.csv",
+      "sha256": "c7b87a6465e083da750ef24cf48d04921f317693f30414be3ddf2b4f13cb7038"
+    },
+    {
+      "bytes": 335,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/evidence/K5_MASTER_HIER_SEVERE_CUSTOMERS.csv",
+      "sha256": "608435d8a6d3a268f184bf3de7f74b03a2f2365ff29d0ffdfcdd6b775cb7ab9b"
+    },
+    {
+      "bytes": 188,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/evidence/K5_MASTER_K3_K5_DIRECTIONS.csv",
+      "sha256": "dc2434338d4f3f8a7ee5d09ea6c6f6d3c81a4da1beda0787ef45fd83efce5d24"
+    },
+    {
+      "bytes": 2022,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/evidence/K5_MASTER_TRADEOFFS16.csv",
+      "sha256": "6e48fdf9278e1ce39057525270317fb31d4a10982d9404d2ee74daf58d8e99fb"
+    },
+    {
+      "bytes": 7269,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/evidence/K5_MASTER_ZERO_GAP64.csv",
+      "sha256": "23c02f7ce4fec8442e5bdc837c7aedb7d0883d705d308410eb9d0003ee1f0c55"
+    },
+    {
+      "bytes": 1480,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/evidence/K5_MONTH_SUPPORT_COUNTS.csv",
+      "sha256": "316f1a2efd72dd7a35679afa8555d3bca73f2c71e1832bc47cebd23a400c5e0b"
+    },
+    {
+      "bytes": 23394,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/evidence/K5_NUMERIC_MASTER_REVIEW.json",
+      "sha256": "42ab84eda5583a83e65318494163508eae745b48862e1c00ec2481a05dec757f"
+    },
+    {
+      "bytes": 3087,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/evidence/K5_NUMERIC_MASTER_REVIEW.md",
+      "sha256": "8f034269135d82a2b0c3238d1e669606dd95b28a9cb3f9bac56836476687dddf"
+    },
+    {
+      "bytes": 918,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/evidence/K5_ZERO_LAMBDA_MECHANISM.csv",
+      "sha256": "e9354cbd6e84bb09e10fdc0dd87bbc2ab86ef576c9dde59d191e384db05097ee"
+    },
+    {
+      "bytes": 8429,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/evidence/analyze_monthly.py",
+      "sha256": "5d4e83762ccd9fa00d7c34f40fd9ccf4a4b625a19386a7ebf17242b7ba8de48d"
+    },
+    {
+      "bytes": 18410,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/evidence/audit_k5_master_integrity.py",
+      "sha256": "b7d31367381f4d5bea7c5d797c5086203f1ab073e126ce775d30059086d8b6de"
+    },
+    {
+      "bytes": 18110,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/evidence/recheck_k5_numeric.py",
+      "sha256": "84e40e58910621f6b570c1f3d56b6be2201dadf9e2c7a6d3396bd90ab8fae105"
+    },
+    {
+      "bytes": 131,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K3/eweld/code/jeet_forecast_v1/__init__.py",
+      "sha256": "fd86146691c9fb37aa8e5311cbb550b17accc262b6a780588b0e093624cdf7db"
+    },
+    {
+      "bytes": 9745,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K3/eweld/code/jeet_forecast_v1/audit.py",
+      "sha256": "970aa1443ba8ef2bdbf49f67d683e55d69a136518bda5962d1339c95d8afc0de"
+    },
+    {
+      "bytes": 8689,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K3/eweld/code/jeet_forecast_v1/cli.py",
+      "sha256": "5f0bfe63d32e8409de551248c5b81a84188c58d706f50693bf38d692803b1638"
+    },
+    {
+      "bytes": 4343,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K3/eweld/code/jeet_forecast_v1/common.py",
+      "sha256": "20d49ba3c7fb38cbaf026e1323247c5fbd4408ea11985288e99f4bfcd0e68ac4"
+    },
+    {
+      "bytes": 40780,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K3/eweld/code/jeet_forecast_v1/coordinator.py",
+      "sha256": "bed3217dc3574585b25288d75181a1d27770b36121fe4746346b4d6b5eafe421"
+    },
+    {
+      "bytes": 18567,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K3/eweld/code/jeet_forecast_v1/data.py",
+      "sha256": "61bddd24c3d2a019ea308bdbb5d17b6cee17bfadcc6adafd3c69747fa89d333c"
+    },
+    {
+      "bytes": 26050,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K3/eweld/code/jeet_forecast_v1/evaluation.py",
+      "sha256": "a8deb490718a6b71409bfc688d73b474b4a9c6a6aa135e3fdc0ea8a837292167"
+    },
+    {
+      "bytes": 6984,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K3/eweld/code/jeet_forecast_v1/predictions.py",
+      "sha256": "21e889922f035dd1164271bb80899a2c7d2d22ed43498c2ef04ae3ea773df75d"
+    },
+    {
+      "bytes": 29779,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K3/eweld/code/jeet_forecast_v1/protocol.py",
+      "sha256": "922ffb6e38d181da4c9bfce32cd7a051f51840f69bfa09359a5350de8a358579"
+    },
+    {
+      "bytes": 31921,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K3/eweld/code/jeet_forecast_v1/reporting.py",
+      "sha256": "555b6de0260c4c51dc6d3933e67db034114627a33b9fab7a77ee9eeb8c31b197"
+    },
+    {
+      "bytes": 8333,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K3/eweld/code/jeet_forecast_v1/reuse.py",
+      "sha256": "13a43797a24f7b514f9e0e4a4d74a5a098ee5a3fea05a202055fe4429dbf2572"
+    },
+    {
+      "bytes": 114854,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K3/eweld/code/jeet_forecast_v1/runtime.py",
+      "sha256": "c27fe40fd5c668a33b556a0f2bd737f7cf6c84eec696fc87523fa9ec81cfc6d6"
+    },
+    {
+      "bytes": 46357,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K3/eweld/code/jeet_forecast_v1/statistics.py",
+      "sha256": "e55a5600ea20e02c31d03678911ce5aaea6b28753279a5c777324a0b8a573f37"
+    },
+    {
+      "bytes": 43817,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K3/eweld/code/jeet_forecast_v1/transfer.py",
+      "sha256": "7d2630bbdfc669c85c55f3c3205aef1257aec6c10122351917410ad095eb8750"
+    },
+    {
+      "bytes": 0,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K3/eweld/code/jeet_forecast_v1/vendor/jeet_original/src/jeet_final/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 58768,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K3/eweld/code/jeet_forecast_v1/vendor/jeet_original/src/jeet_final/stage07_adaptive_global.py",
+      "sha256": "af3669c9fc5c708d0dd584da3f3ef13ea117b5abeea7f1addd71892857de8410"
+    },
+    {
+      "bytes": 40016,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K3/eweld/code/jeet_forecast_v1/vendor/jeet_original/src/jeet_final/stage08_adaptation_shrinkage.py",
+      "sha256": "0b01be4c7db58511cbde739c893f12adfb9d3ddceecf699aedf3b0948601114d"
+    },
+    {
+      "bytes": 56540,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K3/eweld/code/jeet_forecast_v1/vendor/jeet_original/stages/stage_08_training_worker.py",
+      "sha256": "a194e86c1663e3bb2dc9234006df78f25fe7e3ddfb08b3f27a7cbdb7b20d9f21"
+    },
+    {
+      "bytes": 4713,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K3/eweld/code/jeet_forecast_v1/worker.py",
+      "sha256": "73d24203bd80afa15559ae919f644d4481551b54f8afbb4e2868e68420d6dd4b"
+    },
+    {
+      "bytes": 11754,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K3/eweld/scripts/15_FORECAST_K3_8MODEL.ps1",
+      "sha256": "99f852a368fa7eb7d39f25bd9cb6dd422eb433b827770fdef5a98edfd628d395"
+    },
+    {
+      "bytes": 15717,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K3/eweld/tests/forecast_k3_8model_v1/test_coordinator_integration.py",
+      "sha256": "ce63fccbe476766e1265f5a96d13e0a4cd2d1c32a6566a0951a1741462f260ad"
+    },
+    {
+      "bytes": 21916,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K3/eweld/tests/forecast_k3_8model_v1/test_data_contract.py",
+      "sha256": "a0f8412fa81b4de38fd2af70947795bc1361ad9f8aba271cd6ec8aa061e52cd2"
+    },
+    {
+      "bytes": 15903,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K3/eweld/tests/forecast_k3_8model_v1/test_evaluation_orchestration.py",
+      "sha256": "3ba0608eefa7c1b24010f2ebd01b121db80fb586d6add46db8a5162d552d5de9"
+    },
+    {
+      "bytes": 11469,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K3/eweld/tests/forecast_k3_8model_v1/test_execution_audit.py",
+      "sha256": "c20fb705707500454bb7a2c6a16512433f5f31371ff92dab533bcad8ea740e35"
+    },
+    {
+      "bytes": 14600,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K3/eweld/tests/forecast_k3_8model_v1/test_forecast_protocol.py",
+      "sha256": "f6dfc9cf4c59dd1785f1dceacff630a4bbb644d77a65492d01dab7244e65c639"
+    },
+    {
+      "bytes": 20085,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K3/eweld/tests/forecast_k3_8model_v1/test_forecast_statistics.py",
+      "sha256": "2217e474edec56b8a957456393cb9cca82ad6f78e4910eed3a937a94f25ba5ff"
+    },
+    {
+      "bytes": 11063,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K3/eweld/tests/forecast_k3_8model_v1/test_reporting.py",
+      "sha256": "409ba59a10e8ab856e0b910b14c06fa0bd65c544570e5c42a22d16632771526d"
+    },
+    {
+      "bytes": 14223,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K3/eweld/tests/forecast_k3_8model_v1/test_runtime_contracts.py",
+      "sha256": "bf1eaa086a559646948fbdcf31c0e3be1c00f43f01f5e92b5fa37f9d961903af"
+    },
+    {
+      "bytes": 15643,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K3/eweld/tests/forecast_k3_8model_v1/test_transfer.py",
+      "sha256": "cfa98e4b5c9aa76f21d0af480d2c5b9318e77ede92eaf747436858bf1996f95e"
+    },
+    {
+      "bytes": 124,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/__init__.py",
+      "sha256": "035be898b873f4f6b4197d54721c1227eddde6f0e98d17bfd4d2e70f62ecce0a"
+    },
+    {
+      "bytes": 15550,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/audit.py",
+      "sha256": "c043d513ae8efee99bba8813527dbaf46cef826771306f2112b78f74a0f20d20"
+    },
+    {
+      "bytes": 9448,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/cli.py",
+      "sha256": "4e7b0e02d1811f47b6b0fff298ae93c204142e61d7fb85f32f81eb99be6bdea1"
+    },
+    {
+      "bytes": 4334,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/common.py",
+      "sha256": "ef8eb99edca9ca94a3ae7127a50d6e486d5068e606166abffae22125422ad269"
+    },
+    {
+      "bytes": 26476,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/comparison_k3.py",
+      "sha256": "812db81e2a24af12e63a309dca442956b581cc226f092f46373a780d44695ec8"
+    },
+    {
+      "bytes": 51398,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/coordinator.py",
+      "sha256": "f91539ae6bc3ccbb44f80f63711421055251df8025889192ccf819c934f682bd"
+    },
+    {
+      "bytes": 22748,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/data.py",
+      "sha256": "ec514c28b89574377a79671bd1a2dafe54157302082b32775e582b26562b50fa"
+    },
+    {
+      "bytes": 13791,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/diagnostic_k5.py",
+      "sha256": "eb1858fb1b6df68c25fbc2b9a38c2212919fdf382214dca4b5949f6c5b187109"
+    },
+    {
+      "bytes": 28345,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/evaluation.py",
+      "sha256": "72436009d1ea67d18f79bf81f03bccc42c542a5a232f2ceb3bbb350854e7983b"
+    },
+    {
+      "bytes": 34123,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/global_reuse.py",
+      "sha256": "94dd874800f19a507a4ff6655d9f7a108c46c6244fdfd6be7119a7acf5727227"
+    },
+    {
+      "bytes": 6984,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/predictions.py",
+      "sha256": "21e889922f035dd1164271bb80899a2c7d2d22ed43498c2ef04ae3ea773df75d"
+    },
+    {
+      "bytes": 30029,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/protocol.py",
+      "sha256": "94ba1c04ae9880516ce05866f0a7388b1234f299ea4e70bfa138206955f3ab52"
+    },
+    {
+      "bytes": 37310,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/reporting.py",
+      "sha256": "3d30469ff20d22cfaf354fbb655499c1dbb0b6bce3234180d61b32047bc04272"
+    },
+    {
+      "bytes": 8333,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/reuse.py",
+      "sha256": "13a43797a24f7b514f9e0e4a4d74a5a098ee5a3fea05a202055fe4429dbf2572"
+    },
+    {
+      "bytes": 114854,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/runtime.py",
+      "sha256": "c27fe40fd5c668a33b556a0f2bd737f7cf6c84eec696fc87523fa9ec81cfc6d6"
+    },
+    {
+      "bytes": 6825,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/shape_k5.py",
+      "sha256": "07a489aa4df8ce1ed653319b60e8685ed25d99d1f085de2aad848818dd8c2d3f"
+    },
+    {
+      "bytes": 46357,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/statistics.py",
+      "sha256": "e55a5600ea20e02c31d03678911ce5aaea6b28753279a5c777324a0b8a573f37"
+    },
+    {
+      "bytes": 55744,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/transfer.py",
+      "sha256": "9681ab509b229ac7c68c69d043cc22e4077a81ceca70bd1735343f0d5b2199f0"
+    },
+    {
+      "bytes": 0,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/vendor/jeet_original/src/jeet_final/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 58768,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/vendor/jeet_original/src/jeet_final/stage07_adaptive_global.py",
+      "sha256": "af3669c9fc5c708d0dd584da3f3ef13ea117b5abeea7f1addd71892857de8410"
+    },
+    {
+      "bytes": 40016,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/vendor/jeet_original/src/jeet_final/stage08_adaptation_shrinkage.py",
+      "sha256": "0b01be4c7db58511cbde739c893f12adfb9d3ddceecf699aedf3b0948601114d"
+    },
+    {
+      "bytes": 56540,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/vendor/jeet_original/stages/stage_08_training_worker.py",
+      "sha256": "a194e86c1663e3bb2dc9234006df78f25fe7e3ddfb08b3f27a7cbdb7b20d9f21"
+    },
+    {
+      "bytes": 5538,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K5/eweld/code/jeet_forecast_k5_v1/worker.py",
+      "sha256": "adbd7f0c1351d7a37948c5d6c4ee54d9ecd0048cc5361377f963a789b75e3a06"
+    },
+    {
+      "bytes": 6434,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K5/eweld/scripts/K5_FORECAST.ps1",
+      "sha256": "0101e5421da0d10e1a7b504383f49934f7bec85521aaa236040a4809aba8bee8"
+    },
+    {
+      "bytes": 5618,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K5/eweld/scripts/K5_LAUNCHER_COMMON.ps1",
+      "sha256": "94dbff357a7d2d4ad017053bd9f67907fad2c15a93fc1a36f23ae1a1f49aa071"
+    },
+    {
+      "bytes": 20877,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K5/eweld/tests/forecast_spectral_k5_v1/test_k5_core.py",
+      "sha256": "2efa3ad656ac0eca924e94ab9640f25fd4719ff298b74d1dea2c1023e3ee36ac"
+    },
+    {
+      "bytes": 24373,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K5/eweld/tests/forecast_spectral_k5_v1/test_k5_evaluation.py",
+      "sha256": "508348882d5e3030caa42eac6c2ea3b32c8b2b16df56c22d50dd09069f191ce5"
+    },
+    {
+      "bytes": 15832,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K5/eweld/tests/forecast_spectral_k5_v1/test_k5_operations.py",
+      "sha256": "9c57218cb996d3ea6cd5aed9f72a6592a9e5f1a53f180da18f1087273085025c"
+    },
+    {
+      "bytes": 5987,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_code_reference/K5/eweld/tests/forecast_spectral_k5_v1/test_k5_orchestration.py",
+      "sha256": "b40806d7d989d5191147cb7ab72d9af23ca4b7100be40e391f9608a0bf44bb13"
+    },
+    {
+      "bytes": 77230,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_records/K3/EXECUTION_CONTRACT.json",
+      "sha256": "22d8c8e6bcffc7c673477300ba08f049b87355118eb9866232e15ac80f1d3cd6"
+    },
+    {
+      "bytes": 1917,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_records/K3/MASTER_DECISION.json",
+      "sha256": "bd5a6410af7b95c4dc4295a0901d2efaf41a40564f5c31bf0d5186b717910d8b"
+    },
+    {
+      "bytes": 758,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_records/K3/RUN_STATUS.json",
+      "sha256": "2c2626bd399e2e7e2c619d6a1efea5512c39105314a00468eaa498db3ad5ba58"
+    },
+    {
+      "bytes": 4087,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_records/K3/SOURCE_MANIFEST.json",
+      "sha256": "d46c5e30d587bf913f66f7684d74ff63d6552e554ce0c99f0b5a7c04a458b778"
+    },
+    {
+      "bytes": 417,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_records/K3/TEST_RELEASE_GATE.json",
+      "sha256": "faac6497557912a2a3f461552777bc30deb226101540c80942f9d450e51e35b1"
+    },
+    {
+      "bytes": 8081,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_records/K3/TEST_SUPPORT.json",
+      "sha256": "d832b00c0eb0d943dd229fbd27e661b33732bdf7a5f11af149c4ad3f6ec8e5e6"
+    },
+    {
+      "bytes": 92549,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_records/K3/TRAINING_COST.csv",
+      "sha256": "09571dbe64e8dd9f3694e3bd43381535ce3bca8eff4164668f32d270b9b21703"
+    },
+    {
+      "bytes": 553,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_records/K3/TRAIN_DEV_STATUS.json",
+      "sha256": "4d6df10ad223d4bc0325a3abbce33d654251c6fc732eac6b87fb31cdceb5dd53"
+    },
+    {
+      "bytes": 52577,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_records/K3/VALIDATION_CURVE_DIAGNOSTIC.csv",
+      "sha256": "d1571c1d6aebc8fdd4ba15db84a997925583369c76bf832093408426d1787bd7"
+    },
+    {
+      "bytes": 73205,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_records/K3/calibration/COEFFICIENTS.csv",
+      "sha256": "f0b8381421ca3c9de168f8ae45e050be21b841b6f7bcc0e3cebb7cafaee9f2dc"
+    },
+    {
+      "bytes": 76032,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_records/K3/evaluation/CLUSTER_SUMMARY.csv",
+      "sha256": "d9102f128c8ed840bfaeda6934ce73aaad34773cc41b561fcc1ae8a7e66bc473"
+    },
+    {
+      "bytes": 3796,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_records/K3/evaluation/SEASONAL_SUMMARY.csv",
+      "sha256": "2e981183becb2009c2e1fa28e029f777d98db41fd4c14ad672e0204d362d3f34"
+    },
+    {
+      "bytes": 79715,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_records/K3/evaluation/SEED_SUMMARY.csv",
+      "sha256": "0e4a976744192cdba5140f031df553a752d0d7dfe12ae539e4798966829b4c81"
+    },
+    {
+      "bytes": 26310,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_records/K3/evaluation/SUMMARY_64.csv",
+      "sha256": "4c4899df48a9b714d4e57c53698f535ef2f4bb80f06519b888f6cb70ee964f61"
+    },
+    {
+      "bytes": 86584,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_records/K5/EXECUTION_CONTRACT.json",
+      "sha256": "a80c011fc3f30728bfa6a5c9e98388851a910a73769f95277cf4e1f7defe8bfc"
+    },
+    {
+      "bytes": 21308,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_records/K5/K3_K5_TEST_SUPPORT_AUDIT.json",
+      "sha256": "7bbbf6f6ca4049289f3468217f39defd4f5f76a3ea75bc7ed9adad897168e713"
+    },
+    {
+      "bytes": 3672,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_records/K5/MASTER_DECISION.json",
+      "sha256": "04cc6c133a2a7e34f70fc823325871ecbf048cade24a368301ad189338c25899"
+    },
+    {
+      "bytes": 925,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_records/K5/RUN_STATUS.json",
+      "sha256": "5ff9cb0fb449ce768d3c5ab35cde6021c638ae84b7af8b4b27325dfccba6e518"
+    },
+    {
+      "bytes": 4912,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_records/K5/SOURCE_MANIFEST.json",
+      "sha256": "73814a9d9677472c3c0cd584332311bc1ec1729ed7e32a3bee3dcee6453dfd65"
+    },
+    {
+      "bytes": 458,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_records/K5/TEST_RELEASE_GATE.json",
+      "sha256": "33da5c63839313ab03f774abd4e3b772f97fdfaf37a695823aee285880506f19"
+    },
+    {
+      "bytes": 8081,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_records/K5/TEST_SUPPORT.json",
+      "sha256": "d832b00c0eb0d943dd229fbd27e661b33732bdf7a5f11af149c4ad3f6ec8e5e6"
+    },
+    {
+      "bytes": 127424,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_records/K5/TRAINING_COST.csv",
+      "sha256": "fe211b97803f0b17366dd37725be3ebc861e5ca94f1009d5edcc14f5e4f42ae8"
+    },
+    {
+      "bytes": 712,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_records/K5/TRAIN_DEV_STATUS.json",
+      "sha256": "571dbf04d58baff12b20be3ce37228721409d6988ac732e487bc287b76bb2858"
+    },
+    {
+      "bytes": 83975,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_records/K5/VALIDATION_CURVE_DIAGNOSTIC.csv",
+      "sha256": "f003f075977ad96d443561435b4add1f81e5c678b39428876498dfcd2a03e0cc"
+    },
+    {
+      "bytes": 121694,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_records/K5/calibration/COEFFICIENTS.csv",
+      "sha256": "a21a4c7665885e8d7392f203e8c1d08904ddef25b08422d1fece6b11c62c093c"
+    },
+    {
+      "bytes": 123520,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_records/K5/evaluation/CLUSTER_SUMMARY.csv",
+      "sha256": "64a0994204b5403717118afa6e75e661bfade8ec38954efa9898cb9e12ac6f84"
+    },
+    {
+      "bytes": 3796,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_records/K5/evaluation/SEASONAL_SUMMARY.csv",
+      "sha256": "2e981183becb2009c2e1fa28e029f777d98db41fd4c14ad672e0204d362d3f34"
+    },
+    {
+      "bytes": 80172,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_records/K5/evaluation/SEED_SUMMARY.csv",
+      "sha256": "c1b2c3f85f6dcf816c0104ab5651b3c0405990804cb092ff0a6b7b984db1b68e"
+    },
+    {
+      "bytes": 26494,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_records/K5/evaluation/SUMMARY_64.csv",
+      "sha256": "47a55d61a273496d87055b62690e0205dd03285b2fa4722336881bae9a840606"
+    },
+    {
+      "bytes": 2544,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_records/monthly/EXTRACTION_PROVENANCE.json",
+      "sha256": "fce1ddf8c87d58b841c42f0d116de0fb564fc201a2ca08e4ee75018270014c49"
+    },
+    {
+      "bytes": 335184,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_records/monthly/K3_MONTH_SUMMARY.csv",
+      "sha256": "588a647dd14f1be567d1c357941a8165229ded2412de45dd7865c4f2eafe6a41"
+    },
+    {
+      "bytes": 336728,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/source_records/monthly/K5_MONTH_SUMMARY.csv",
+      "sha256": "d31ba34865a50cfd0b0d84c92025209db1e40de8e2d8293b3145aab99af5e693"
+    },
+    {
+      "bytes": 26649,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/specialist_review/01_COMPLETION_REVIEW_KO.md",
+      "sha256": "797dda83fd23a39b0a648d682cf71bc6ce0a5da29058841b0d51a8596543e927"
+    },
+    {
+      "bytes": 5647,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/specialist_review/02_MASTER_HANDOFF_KO.txt",
+      "sha256": "52bc483a9ccacb6fb6cb6d9712a108dedd49edb702ed54f9576369207fa68583"
+    },
+    {
+      "bytes": 481,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/specialist_review/tables/HIER_L2_LAMBDAS.csv",
+      "sha256": "e8be8199cf67944cd8818e8c548f71ef18f514dddf271d1f2025544811d6dc49"
+    },
+    {
+      "bytes": 1674,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/specialist_review/tables/INDIVIDUAL_SEED_SEVERE_HIER_L2.csv",
+      "sha256": "6a7b9a0f96db4957316b3fc3d6a3b20656c3059a5a1d7e3d30df9d871110a665"
+    },
+    {
+      "bytes": 7501,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/specialist_review/tables/K3_K5_HIER_L2_OVERVIEW.csv",
+      "sha256": "ceb560f171b8d55e4d468453252e34eed14c601371dde47b40463223345874b9"
+    },
+    {
+      "bytes": 295,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/specialist_review/tables/K3_K5_METHOD_DIRECTION_COUNTS.csv",
+      "sha256": "48c46dcb840e40fca5e70025b71df4353ee82c537252362e94bd030cd9286f82"
+    },
+    {
+      "bytes": 1966,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/specialist_review/tables/L2_ACCURACY_RISK_OVERVIEW.csv",
+      "sha256": "180344a260204086038c920fb069f25b5ecbd9a5bee86e4689ce708efa779f56"
+    },
+    {
+      "bytes": 15355,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/specialist_review/tables/SMAPE_ZERO_GAP_64.csv",
+      "sha256": "55c9cd2512a4143edf6119427550a0475e994b52732810ddb2793cccc8595a74"
+    },
+    {
+      "bytes": 887,
+      "path": "eweld/configs/nofit_size_factor_v1/authority/specialist_review/tables/TRAINING_BUDGET_OVERVIEW.csv",
+      "sha256": "5289c1126d008c12d815b307156f2bafece2d88e2bfa5ad0cbac2962a324d07a"
+    },
+    {
+      "bytes": 4378,
+      "path": "eweld/configs/source_reference/stage06e_k5_partition_bank.json",
+      "sha256": "c9fb13fb67c9a69d49082b96a32b1e50a326db8c81778ef23ab857556a2c5479"
+    },
+    {
+      "bytes": 15917,
+      "path": "eweld/docs/directives/JEET_R1_SEPARATE_REPOSITORY_AND_WORKSPACE_PLAN_V2_20261204.txt",
+      "sha256": "1e69659137821ef46e254cc3c7679b158673a6209055191928f725070c278ab1"
+    },
+    {
+      "bytes": 2976,
+      "path": "eweld/docs/directives/PROMPT_TO_EWELD_SEPARATE_WORKSPACE_V2_20261204.txt",
+      "sha256": "2851a096cc16cc8050b1a001a892a1d3c398a9609831160aad60af1df796f7d0"
+    },
+    {
+      "bytes": 3149,
+      "path": "eweld/docs/nofit_size_factor_v1/BUILD_VERIFICATION.json",
+      "sha256": "08e91a7c0e3ea8690e0c71a5771b789406409273185b9062450fce83b158278f"
+    },
+    {
+      "bytes": 3745,
+      "path": "eweld/docs/nofit_size_factor_v1/EXPORT_CLI_REVIEW.md",
+      "sha256": "42b31d0c42b57e9c52afc89faa29b1a7ef04d493ae380c35f95cc6443068113b"
+    },
+    {
+      "bytes": 7001,
+      "path": "eweld/docs/nofit_size_factor_v1/NUMERIC_SOURCE_REVIEW.md",
+      "sha256": "3e8a2ad2caf445883d070b13ccfcbc2bc9a7e1d5d52ce51b0ffae97a3d3aebdf"
+    },
+    {
+      "bytes": 23250,
+      "path": "eweld/docs/nofit_size_factor_v1/OPERATIONS_KO.md",
+      "sha256": "84b334f0a8c39a04b59b10420ec777e7a1225f8c9bcae1260ff43f0e997ed9f5"
+    },
+    {
+      "bytes": 9680,
+      "path": "eweld/docs/nofit_size_factor_v1/POWERSHELL_REVIEW.md",
+      "sha256": "c4f434c88ef6f6ccf0a6109bcaba5ecf9ec83999c1a875e428764bbc7f0d9b03"
+    },
+    {
+      "bytes": 9419,
+      "path": "eweld/docs/nofit_size_factor_v1/SOURCE_INPUT_REVIEW.md",
+      "sha256": "69b98016c6c196f986552dea77dec00280d931c165628d57c67764136716e518"
+    },
+    {
+      "bytes": 8391,
+      "path": "eweld/docs/operations/CLUSTER_COMPARE_V1_KO.md",
+      "sha256": "a1ba41963c50ac3d80340ba97326b1bd346f542fd8f075e2603439335322d392"
+    },
+    {
+      "bytes": 11285,
+      "path": "eweld/docs/operations/CLUSTER_COMPARE_V1_SOURCE_REVIEW_KO.md",
+      "sha256": "1d99d88677aa62f2b2b8f5361e6614c12888aa9bea51b9ebf2baca6417d7bcdb"
+    },
+    {
+      "bytes": 13344,
+      "path": "eweld/docs/operations/DIAGNOSTIC_AND_K5_V1_KO.md",
+      "sha256": "d9ef33943cd23a4257c00bd423aca2a66459cd3f8c42fcf4fd0ce9d7f09c7ee6"
+    },
+    {
+      "bytes": 1607,
+      "path": "eweld/docs/operations/ENVIRONMENT_REVIEW_KO.md",
+      "sha256": "a5da5e8a6a7b2a2418d60e8552a07dd79b61f119b7f28277fc4e2af4320e84ca"
+    },
+    {
+      "bytes": 29962,
+      "path": "eweld/docs/operations/FORECAST_K3_8MODEL_V1_KO.md",
+      "sha256": "f39ef1b2875ba8f65e7ad00558b49308ef1dd678a9f70a03b6c14764eca97343"
+    },
+    {
+      "bytes": 6838,
+      "path": "eweld/docs/operations/GPU_CONCURRENT_V1_KO.md",
+      "sha256": "1c3e7e3d774ed413332d3396295a981e34d1b5c114f0f9a49d135f15e6ea560c"
+    },
+    {
+      "bytes": 7777,
+      "path": "eweld/docs/operations/NEXT_EIGHT_MODEL_RUNNER_TASK_KO.md",
+      "sha256": "026cd9e126af33416df312ecacf1ff9df4a060b0a3aec3073ba32ce34a1bf0f7"
+    },
+    {
+      "bytes": 19319,
+      "path": "eweld/docs/operations/SOURCE_REVIEW_KO.md",
+      "sha256": "079594d211b35522d88b8ed39c2a3d0951036e396ea5ff48c003754e8b5af7a7"
+    },
+    {
+      "bytes": 21490,
+      "path": "eweld/docs/operations/SPECTRAL_K5_README_KO.md",
+      "sha256": "225b2c6b5c3b00bbba2d9448a65ac4fe0f8cd7aab09c8a2cf56eb5af91a7d883"
+    },
+    {
+      "bytes": 8472,
+      "path": "eweld/docs/operations/SPECTRAL_K5_SOURCE_REVIEW_KO.md",
+      "sha256": "45b3d8e016764476e90132a2d91232da0225a2a221f13f99894df4b5d75b4c49"
+    },
+    {
+      "bytes": 1498,
+      "path": "eweld/docs/operations/VEA_GPU_COORDINATION_HANDOFF_KO.txt",
+      "sha256": "94461e1f0a55d8e536a589d73368d2350fbd62e5123714bd087ab86e693aa56f"
+    },
+    {
+      "bytes": 17093,
+      "path": "eweld/docs/operations/WORKSPACE_SETUP_V2_KO.md",
+      "sha256": "fba423111d404c75c6c6ff6ec3879750cc11707b53db839067b7d9a8863d99ff"
+    },
+    {
+      "bytes": 2671,
+      "path": "eweld/environment/environment_comparison.json",
+      "sha256": "0f646c8a4d42e68083a4341317de239323d5c82b45496633715e4ee811a8fec9"
+    },
+    {
+      "bytes": 3643,
+      "path": "eweld/environment/environment_contract.json",
+      "sha256": "158d6640082a74e67ec74f3b48503be0aa6903a8f006a2535abb1af02bd78196"
+    },
+    {
+      "bytes": 924,
+      "path": "eweld/environment/original_environment_expected.json",
+      "sha256": "ce97de3a15233de11ebcf2e4e9df4b1b03b9917f1c7d5a4997f77106b4f54507"
+    },
+    {
+      "bytes": 295,
+      "path": "eweld/environment/original_requirements-reproduced.txt",
+      "sha256": "9c10218428b414c9dc5f0238833e9ac4f3cbd4e0723fec33f532cc18cf704ece"
+    },
+    {
+      "bytes": 288,
+      "path": "eweld/environment/original_successful_environment_versions.txt",
+      "sha256": "41fc408d59189e461c84c14afcdbefce6f55405443dfc654ece73c89c608b7f8"
+    },
+    {
+      "bytes": 1613,
+      "path": "eweld/environment/personal_pc_declared_freeze.txt",
+      "sha256": "714ebeb17637ca594736fee339c5e6d17ba9557fe62e11b1e0cbd90f7f41b834"
+    },
+    {
+      "bytes": 203,
+      "path": "eweld/environment/requirements-core.txt",
+      "sha256": "2e79a0933ad62bf3859151762c53ae96384403daa6adccd5cb2f8f67b8c2aff9"
+    },
+    {
+      "bytes": 1644,
+      "path": "eweld/environment/requirements.lock.txt",
+      "sha256": "6e475deaaeb34e365c468fecd4605b63c1d0b01b2780a7c0f6cbda4a9d6f43c0"
+    },
+    {
+      "bytes": 110,
+      "path": "eweld/environment/requirements.torch.txt",
+      "sha256": "9d3cee236b7ac288ba30eca09769f37d51897e12408f584e14c55b45d41889ec"
+    },
+    {
+      "bytes": 4096,
+      "path": "eweld/scripts/00_RUN_PREP.ps1",
+      "sha256": "288940c37ef70d90c098385d2cf2262bb53f5b9a0a1b3919385e306c7e1b7753"
+    },
+    {
+      "bytes": 368,
+      "path": "eweld/scripts/01_PREFLIGHT.ps1",
+      "sha256": "9a3fd093b1259b618157e389d972d5db394a896e632fffdbc1fba93cecc645d0"
+    },
+    {
+      "bytes": 368,
+      "path": "eweld/scripts/02_INVENTORY.ps1",
+      "sha256": "b1e6f4c2b22c3ffe4a9faf843899a6ec635dfb8998bc9322f3c09c1227e2fe5c"
+    },
+    {
+      "bytes": 366,
+      "path": "eweld/scripts/03_PREPARE.ps1",
+      "sha256": "bed7032642fc389d134760bb400c2f3f09b05882f9dd4fe1cecfd910139eb76e"
+    },
+    {
+      "bytes": 370,
+      "path": "eweld/scripts/04_MODEL_PROBE.ps1",
+      "sha256": "a5b2ba7f700b441994fb8e732f6d4206cafe7ed891d561d883c4407130600fa6"
+    },
+    {
+      "bytes": 365,
+      "path": "eweld/scripts/05_STATUS.ps1",
+      "sha256": "06d7c7094f8c00136b1a871d42b2961b7bc10309d9cd547a18ae7ec0b526a79f"
+    },
+    {
+      "bytes": 365,
+      "path": "eweld/scripts/06_EXPORT.ps1",
+      "sha256": "c0b96b4812f5aad348e23bd8d2b7eee751865c9024d97ea7c6c01b5b538e1208"
+    },
+    {
+      "bytes": 506,
+      "path": "eweld/scripts/07_PACK_TRANSFER.ps1",
+      "sha256": "011a5a188ac94e57c26dc801d7f91151d97807570371b6d83d8b2ba5e7968f06"
+    },
+    {
+      "bytes": 446,
+      "path": "eweld/scripts/08_VERIFY_TRANSFER.ps1",
+      "sha256": "f37373fb8be5c9c4ab61205600c8233d8f8c09fd6bb7bbb06866545b266ad6cc"
+    },
+    {
+      "bytes": 11046,
+      "path": "eweld/scripts/09_GIT.ps1",
+      "sha256": "ee50985642b6d9214a27b0796f1ee18390955e85901008c1ee3b3631ab3d5dd4"
+    },
+    {
+      "bytes": 447,
+      "path": "eweld/scripts/10_RESTORE_TRANSFER.ps1",
+      "sha256": "a9b3624cb6f338a34b4f290217567ecd0a975e3a06e4a8cdc87c3a38c091836a"
+    },
+    {
+      "bytes": 14198,
+      "path": "eweld/scripts/11_CREATE_ENV.ps1",
+      "sha256": "c23ee2a6a73f91ff2edc89e4e968758f99218867f1681869a91650410b1d8e4a"
+    },
+    {
+      "bytes": 367,
+      "path": "eweld/scripts/12_SELFTEST.ps1",
+      "sha256": "ac8916405fba93f2939a200c71c86d799443519c668b4aa9edaad4adc65f80cb"
+    },
+    {
+      "bytes": 450,
+      "path": "eweld/scripts/13_IMPORT_INPUTS.ps1",
+      "sha256": "bbd22e6dc60a35e08589f2be55ed3078e17ec37cc97921a5a4b09fa75e8e4ab8"
+    },
+    {
+      "bytes": 6008,
+      "path": "eweld/scripts/14_CLUSTER_COMPARE.ps1",
+      "sha256": "93ec8ecc69f1be69223b02c5b2bfb932b8a2b31c12fcac2dbd01329198d1ed9a"
+    },
+    {
+      "bytes": 11754,
+      "path": "eweld/scripts/15_FORECAST_K3_8MODEL.ps1",
+      "sha256": "99f852a368fa7eb7d39f25bd9cb6dd422eb433b827770fdef5a98edfd628d395"
+    },
+    {
+      "bytes": 13220,
+      "path": "eweld/scripts/16_FORECAST_CONCURRENT.ps1",
+      "sha256": "fb08d0aaf8d771430fec2142efe680bb4f7f019aa905d225fa21200c0d829a0a"
+    },
+    {
+      "bytes": 1173,
+      "path": "eweld/scripts/17_NOFIT_DIAGNOSTIC.ps1",
+      "sha256": "18556015c3e97ec9b75a2cb2e3a5242e87b81fab579ae001673295d4a837d4ce"
+    },
+    {
+      "bytes": 1059,
+      "path": "eweld/scripts/18_K5_SUPPLEMENT_PLAN.ps1",
+      "sha256": "4cdaeff2135722e945fc07e45707f79aad71fcc9389e83d063c3b422ae8b9f86"
+    },
+    {
+      "bytes": 10623,
+      "path": "eweld/scripts/DIAGNOSTIC_V1_COMMON.ps1",
+      "sha256": "edc5e4f2e373c6f37282c68aca7a0e1a81f78fc1290e6407883196508c6405cc"
+    },
+    {
+      "bytes": 5906,
+      "path": "eweld/scripts/FORECAST_CONCURRENT_V1.py",
+      "sha256": "e72e51ba9caf7e1bec11d9e0f74f7bf46195ed9c160a39be5447414541eeaf11"
+    },
+    {
+      "bytes": 6434,
+      "path": "eweld/scripts/K5_FORECAST.ps1",
+      "sha256": "0101e5421da0d10e1a7b504383f49934f7bec85521aaa236040a4809aba8bee8"
+    },
+    {
+      "bytes": 5618,
+      "path": "eweld/scripts/K5_LAUNCHER_COMMON.ps1",
+      "sha256": "94dbff357a7d2d4ad017053bd9f67907fad2c15a93fc1a36f23ae1a1f49aa071"
+    },
+    {
+      "bytes": 7700,
+      "path": "eweld/scripts/SIZE_FACTOR_NOFIT.ps1",
+      "sha256": "2c4d57fa6a06a205141f4a2aaa3773a2bc02d76a1b6343e5100a91aba947506c"
+    },
+    {
+      "bytes": 8561,
+      "path": "eweld/scripts/SIZE_FACTOR_NOFIT_COMMON.ps1",
+      "sha256": "e641733fadecdfdd05849edba7df72c3695d123c8e525c632fac8045a759a3a2"
+    },
+    {
+      "bytes": 4188,
+      "path": "eweld/tests/forecast_k3_8model_v1/review/ACTUAL_METADATA_INTEGRATION.json",
+      "sha256": "ffd84528bde0fc08c2d2ca5a5170eedc88f1f85b45366461fcd9d799295fd6bb"
+    },
+    {
+      "bytes": 24509,
+      "path": "eweld/tests/forecast_k3_8model_v1/review/BUILD_TEST_CONSOLE.txt",
+      "sha256": "1cf1f747280f259a1682c33cd3254015610fc1bb60a3496f920e1939e72b5eb9"
+    },
+    {
+      "bytes": 11813,
+      "path": "eweld/tests/forecast_k3_8model_v1/review/BUILD_VALIDATION_REPORT.json",
+      "sha256": "5b15d8cd7180854b188c8503cec361e3fa3befb0e2f300baa03a8fc5b52be8a8"
+    },
+    {
+      "bytes": 3338,
+      "path": "eweld/tests/forecast_k3_8model_v1/review/DATA_CONTRACT_REVIEW.json",
+      "sha256": "806466fc81b321cb0e8af23b3a7d1f0ddc90281541c903d8874b7983d9f4fd64"
+    },
+    {
+      "bytes": 1939,
+      "path": "eweld/tests/forecast_k3_8model_v1/review/EXECUTION_AUDIT_CONSOLE.txt",
+      "sha256": "8e57ef929614a3d60b6af4cd287365231b77122ddc49d9bfb109e0b5b68b83c4"
+    },
+    {
+      "bytes": 1675,
+      "path": "eweld/tests/forecast_k3_8model_v1/review/EXECUTION_AUDIT_REVIEW.json",
+      "sha256": "5cc293c71689f27b496df1973a7d2a666922afeed36c094458405132396acde7"
+    },
+    {
+      "bytes": 2246,
+      "path": "eweld/tests/forecast_k3_8model_v1/review/INTEGRATION_PATH_REVIEW.json",
+      "sha256": "73ceb17480db9b09fdee39b9b60495c41bfc0b6e59ddd501af0098b89e529361"
+    },
+    {
+      "bytes": 2345,
+      "path": "eweld/tests/forecast_k3_8model_v1/review/POWERSHELL_REVIEW.json",
+      "sha256": "71803c529431dacea0cd4227cee146c43935a2df1954c5bc5888a1f3627351f7"
+    },
+    {
+      "bytes": 2826,
+      "path": "eweld/tests/forecast_k3_8model_v1/review/POWERSHELL_REVIEW_KO.md",
+      "sha256": "5648d113af23e52da4e73be6c76f3a0c0431ca4625592fba2caa8566c8ff8f53"
+    },
+    {
+      "bytes": 10037,
+      "path": "eweld/tests/forecast_k3_8model_v1/review/STATISTICS_PROTOCOL_EVALUATION_CONSOLE.txt",
+      "sha256": "2e44574f118e0420a13474d389562495534ec543d4f7b44cbb854fc20dae47fe"
+    },
+    {
+      "bytes": 1218,
+      "path": "eweld/tests/forecast_k3_8model_v1/review/STATISTICS_PROTOCOL_EVALUATION_REVIEW.json",
+      "sha256": "40a280d1433e0197b6baba64c08638c08510b953803991dc4783273b075568e2"
+    },
+    {
+      "bytes": 6743,
+      "path": "eweld/tests/forecast_k3_8model_v1/review/STATISTICS_PROTOCOL_EVALUATION_REVIEW_KO.md",
+      "sha256": "e707a53e0a60b8d16e6e0fada25a935e349a494078dcec5e6ded769bd125dfbc"
+    },
+    {
+      "bytes": 15717,
+      "path": "eweld/tests/forecast_k3_8model_v1/test_coordinator_integration.py",
+      "sha256": "ce63fccbe476766e1265f5a96d13e0a4cd2d1c32a6566a0951a1741462f260ad"
+    },
+    {
+      "bytes": 21916,
+      "path": "eweld/tests/forecast_k3_8model_v1/test_data_contract.py",
+      "sha256": "a0f8412fa81b4de38fd2af70947795bc1361ad9f8aba271cd6ec8aa061e52cd2"
+    },
+    {
+      "bytes": 15903,
+      "path": "eweld/tests/forecast_k3_8model_v1/test_evaluation_orchestration.py",
+      "sha256": "3ba0608eefa7c1b24010f2ebd01b121db80fb586d6add46db8a5162d552d5de9"
+    },
+    {
+      "bytes": 11469,
+      "path": "eweld/tests/forecast_k3_8model_v1/test_execution_audit.py",
+      "sha256": "c20fb705707500454bb7a2c6a16512433f5f31371ff92dab533bcad8ea740e35"
+    },
+    {
+      "bytes": 14600,
+      "path": "eweld/tests/forecast_k3_8model_v1/test_forecast_protocol.py",
+      "sha256": "f6dfc9cf4c59dd1785f1dceacff630a4bbb644d77a65492d01dab7244e65c639"
+    },
+    {
+      "bytes": 20085,
+      "path": "eweld/tests/forecast_k3_8model_v1/test_forecast_statistics.py",
+      "sha256": "2217e474edec56b8a957456393cb9cca82ad6f78e4910eed3a937a94f25ba5ff"
+    },
+    {
+      "bytes": 11063,
+      "path": "eweld/tests/forecast_k3_8model_v1/test_reporting.py",
+      "sha256": "409ba59a10e8ab856e0b910b14c06fa0bd65c544570e5c42a22d16632771526d"
+    },
+    {
+      "bytes": 14223,
+      "path": "eweld/tests/forecast_k3_8model_v1/test_runtime_contracts.py",
+      "sha256": "bf1eaa086a559646948fbdcf31c0e3be1c00f43f01f5e92b5fa37f9d961903af"
+    },
+    {
+      "bytes": 15643,
+      "path": "eweld/tests/forecast_k3_8model_v1/test_transfer.py",
+      "sha256": "cfa98e4b5c9aa76f21d0af480d2c5b9318e77ede92eaf747436858bf1996f95e"
+    },
+    {
+      "bytes": 20877,
+      "path": "eweld/tests/forecast_spectral_k5_v1/test_k5_core.py",
+      "sha256": "2efa3ad656ac0eca924e94ab9640f25fd4719ff298b74d1dea2c1023e3ee36ac"
+    },
+    {
+      "bytes": 24373,
+      "path": "eweld/tests/forecast_spectral_k5_v1/test_k5_evaluation.py",
+      "sha256": "508348882d5e3030caa42eac6c2ea3b32c8b2b16df56c22d50dd09069f191ce5"
+    },
+    {
+      "bytes": 15832,
+      "path": "eweld/tests/forecast_spectral_k5_v1/test_k5_operations.py",
+      "sha256": "9c57218cb996d3ea6cd5aed9f72a6592a9e5f1a53f180da18f1087273085025c"
+    },
+    {
+      "bytes": 5987,
+      "path": "eweld/tests/forecast_spectral_k5_v1/test_k5_orchestration.py",
+      "sha256": "b40806d7d989d5191147cb7ab72d9af23ca4b7100be40e391f9608a0bf44bb13"
+    },
+    {
+      "bytes": 29776,
+      "path": "eweld/tests/test_cluster_compare.py",
+      "sha256": "2aac92b67721ae04dbba8c0e6c91dea10ac8dde31ea231e1ac2f0a7809595c39"
+    },
+    {
+      "bytes": 3317,
+      "path": "eweld/tests/test_common.py",
+      "sha256": "b4d61543529ec36f8eea8a8af6c8988f689b54d306deaec9a8174d5c9a50310d"
+    },
+    {
+      "bytes": 8935,
+      "path": "eweld/tests/test_diagnostic_compute.py",
+      "sha256": "728765f5d16ecaa3e952d894602a042f113502775a9bf1b38833b30aa3d6184f"
+    },
+    {
+      "bytes": 9719,
+      "path": "eweld/tests/test_diagnostic_k5_plan.py",
+      "sha256": "156ec2c8439e608842d3adfd9c8f5cd04474fceab914dc88e6f838ef9da9a01e"
+    },
+    {
+      "bytes": 16573,
+      "path": "eweld/tests/test_diagnostic_reader.py",
+      "sha256": "c81a35bef1d28c567e482071f88f14d6b3a5eb1251f70a0e6b67703302f017ea"
+    },
+    {
+      "bytes": 25722,
+      "path": "eweld/tests/test_diagnostic_runner.py",
+      "sha256": "47f11cd9c5f063a255570717dfdf369450a804420ccece123f9fb6436d5cb7f2"
+    },
+    {
+      "bytes": 8025,
+      "path": "eweld/tests/test_gpu_observer.py",
+      "sha256": "de3236823449a66d8143a63a767523eb052743eb2c94077df89fb8bb30a6bfd1"
+    },
+    {
+      "bytes": 8606,
+      "path": "eweld/tests/test_inputs_copy.py",
+      "sha256": "05e91be2dcb038e40461ad5e02d08dd52061bbd333ef25edff3cf6ab02e3d9b2"
+    },
+    {
+      "bytes": 16527,
+      "path": "eweld/tests/test_powershell_static.py",
+      "sha256": "5ea82e5a74859b6cc991dd32045b41b828fbd7caca3c68558e5d971adf25d237"
+    },
+    {
+      "bytes": 13702,
+      "path": "eweld/tests/test_raw.py",
+      "sha256": "40e12e16e277cda182063164fcc7ea1dfffd3313d6527061a1d78ee38e7b872c"
+    },
+    {
+      "bytes": 19367,
+      "path": "eweld/tests/test_transfer.py",
+      "sha256": "e4099a772f7b7c1fcb7aa3ea93ad2101a7230bc9d601e1da9a254fb88cbe94d2"
+    },
+    {
+      "bytes": 8453,
+      "path": "eweld/tests/test_workspace_v2.py",
+      "sha256": "c80367ef0c3a3c7030de45ab4fc20ff7c6ec8105f16068032809a0f1137d4416"
+    },
+    {
+      "bytes": 8,
+      "path": "tools/.gitattributes",
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    {
+      "bytes": 16202,
+      "path": "tools/COMMON.ps1",
+      "sha256": "62046ae887423da2e25e83e47ddfd9462fafb12b7cdf5ae3d3e08977fbc2d26a"
+    },
+    {
+      "bytes": 1479,
+      "path": "tools/ENVIRONMENT_PROBE.py",
+      "sha256": "0be955c592c9659ee8b047367052bd57ef07037111815f0817974a4edbd7462b"
+    },
+    {
+      "bytes": 4880,
+      "path": "tools/JEET.ps1",
+      "sha256": "98a66b4b4b26a099b1a21be6bab920f8fe611444c902ee313e711339f922d627"
+    },
+    {
+      "bytes": 87,
+      "path": "tools/github_archive_v1/.gitattributes",
+      "sha256": "302ec6e3795ed1f05878c0c00ff35137232b7f19837287f6d605cf8c19e09220"
+    },
+    {
+      "bytes": 903,
+      "path": "tools/github_archive_v1/00_ARCHIVE_AND_PUSH.ps1",
+      "sha256": "90f4340c0c2549f3ae5022e7ed53f3f09e11c4b6e9c7f7d8cf417e6f52e96782"
+    },
+    {
+      "bytes": 13029,
+      "path": "tools/github_archive_v1/00_READ_ME_FIRST_KO.md",
+      "sha256": "9640f6d472e8774d0d093e514687e23dc4bbbdc92cf93acc403728e81d0d81b2"
+    },
+    {
+      "bytes": 903,
+      "path": "tools/github_archive_v1/01_PREVIEW.ps1",
+      "sha256": "c8c7995f86be6a05d86841ccff732772b2a80b5c2079765214910b41d0e92e77"
+    },
+    {
+      "bytes": 903,
+      "path": "tools/github_archive_v1/02_PUSH_RETRY.ps1",
+      "sha256": "90f4340c0c2549f3ae5022e7ed53f3f09e11c4b6e9c7f7d8cf417e6f52e96782"
+    },
+    {
+      "bytes": 902,
+      "path": "tools/github_archive_v1/03_STATUS.ps1",
+      "sha256": "223f315d3edf06325e5e6651f9600cf7f1899602f9bba7ad6fae9c4654b648c3"
+    },
+    {
+      "bytes": 11622,
+      "path": "tools/github_archive_v1/GITHUB_ARCHIVE.ps1",
+      "sha256": "116563ef865e8c207dc42c40d829accc1c33089aebb6c3e543979da25fa4e13e"
+    },
+    {
+      "bytes": 4062,
+      "path": "tools/github_archive_v1/PACKAGE_MANIFEST.json",
+      "sha256": "e40f152859508c06cb96bb3cb040b3ed59f1e445ad5d6a18e5aad24b204d0806"
+    },
+    {
+      "bytes": 93,
+      "path": "tools/github_archive_v1/payload/jeet_git_archive/__init__.py",
+      "sha256": "bbbd3af4e60b5a0326710579085cf786d62b1d0013317f127cbdf4f3b4ddc2cd"
+    },
+    {
+      "bytes": 14210,
+      "path": "tools/github_archive_v1/payload/jeet_git_archive/cli.py",
+      "sha256": "8d61e4313af3895bbbcebb63a45849deffcddeaea81a5c6050419af53098667e"
+    },
+    {
+      "bytes": 44780,
+      "path": "tools/github_archive_v1/payload/jeet_git_archive/collector.py",
+      "sha256": "cab6d306e2a40b672a39dd2a17668ff375f76d0bd759b0900d3bba741f284ba0"
+    },
+    {
+      "bytes": 7326,
+      "path": "tools/github_archive_v1/payload/jeet_git_archive/common.py",
+      "sha256": "bf05306521f07bc31c893c3d76f78be9ab1379cf7ba3d2cb8a5b79bf524c47a5"
+    },
+    {
+      "bytes": 27413,
+      "path": "tools/github_archive_v1/payload/jeet_git_archive/publisher.py",
+      "sha256": "0448c3d7718b9b28abb106f57a86a6bc8e2b2b3b009c9c27c68b2cf353cfad8b"
+    },
+    {
+      "bytes": 15874,
+      "path": "tools/github_archive_v1/tests/test_cli_common.py",
+      "sha256": "07e624f98050c797e348cbafce2925c87021399ab60fe36a1c864fd063c4b5d4"
+    },
+    {
+      "bytes": 23935,
+      "path": "tools/github_archive_v1/tests/test_collector.py",
+      "sha256": "f46a183bb492d7d4f9f3aaf977e0ebe8136faaba08395b91fb509352d458e77b"
+    },
+    {
+      "bytes": 14182,
+      "path": "tools/github_archive_v1/tests/test_integration.py",
+      "sha256": "3fdd081e2d6d01323c3fff164a30d4a47ca204ec6b9abebe7d1172d51ef5737c"
+    },
+    {
+      "bytes": 5324,
+      "path": "tools/github_archive_v1/tests/test_powershell_static.py",
+      "sha256": "e98424019174fd7bef0f92cd891a0fd8ccb3ed8bf192ca3ff47d6ea8a1c7fc94"
+    },
+    {
+      "bytes": 13197,
+      "path": "tools/github_archive_v1/tests/test_publisher.py",
+      "sha256": "ae55092c12ca190506d9d73a529a17d828eb6039fd47c42ec7c18477ec3ed131"
+    },
+    {
+      "bytes": 1192,
+      "path": "tools/github_archive_v1/verification/BUILD_VERIFICATION.json",
+      "sha256": "6a6634fcc50c2677dbdf2eeaeb4989689225499c882a1d4a80943dc0bb12e592"
+    },
+    {
+      "bytes": 3715,
+      "path": "tools/github_archive_v1/verification/BUILD_VERIFICATION_KO.md",
+      "sha256": "03d8414d496c799f738716a903d9bd78e8edfee75c0fbcc6b2743f5f3e780665"
+    },
+    {
+      "bytes": 4648,
+      "path": "tools/github_archive_v1/verification/COLLECTOR_REVIEW.md",
+      "sha256": "dfd1f10f42cf26d2f727e2741aa6e36029e0aa2d05d616249eb17cf6fb27b044"
+    },
+    {
+      "bytes": 4791,
+      "path": "tools/github_archive_v1/verification/GIT_PUBLISH_REVIEW_KO.md",
+      "sha256": "a30bdd1df8a10ffa87f119c4d627b413f96eeae6b07c505a01672462a36b79e0"
+    },
+    {
+      "bytes": 2873,
+      "path": "tools/github_archive_v1/verification/POWERSHELL_REVIEW.md",
+      "sha256": "cd36c4d9c8fead45705d37066f6d28daba357274bc472de7bedea490268155be"
+    },
+    {
+      "bytes": 108765,
+      "path": "tools/github_archive_v1/verification/TEST_CONSOLE.txt",
+      "sha256": "6413b3247a2187194116e21e512e0c216cb9acfff63ff90502bc4106e1d05f2f"
+    }
+  ],
+  "git_head_or_commit_in_content_identity": false,
+  "schema": "JEET_EWELD_ARCHIVE_SOURCE_FILES_V1",
+  "source_fingerprint": "214cc1a95a0d100cbd3d9a5ba7b0523e01ac2b280d5844345d1a9a7bf58566eb",
+  "source_storage": "Normal repository paths in the same Git commit; source code is not duplicated in this snapshot.",
+  "status": "CURRENT_SOURCE_IDENTITIES_VERIFIED"
+}

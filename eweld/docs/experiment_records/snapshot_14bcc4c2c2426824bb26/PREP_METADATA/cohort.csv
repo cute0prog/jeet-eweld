@@ -1,0 +1,157 @@
+unique_id,division,presence_eligible,w168_eligible,train_presence_fraction,train_max_absent_gap_hours,dev_presence_fraction,dev_max_absent_gap_hours,w168_reason,dev_all_zero_of_released,test_all_zero_of_released_diagnostic_only,test_primary_windows_diagnostic_only,source_member
+U11,C10 Manufacture of food products,1,1,1.0,0,1.0,0,valid,0,0,365,C/C10 Manufacture of food products/U11.csv
+U13,C10 Manufacture of food products,1,1,1.0,0,1.0,0,valid,0,0,365,C/C10 Manufacture of food products/U13.csv
+U17,C10 Manufacture of food products,1,1,1.0,0,1.0,0,valid,0,0,365,C/C10 Manufacture of food products/U17.csv
+U19,C11 Manufacture of beverages,1,1,1.0,0,1.0,0,valid,0,0,365,C/C11 Manufacture of beverages/U19.csv
+U20,C11 Manufacture of beverages,1,1,1.0,0,1.0,0,valid,0,0,365,C/C11 Manufacture of beverages/U20.csv
+U22,C13 Manufacture of textiles,1,1,1.0,0,1.0,0,valid,0,0,365,C/C13 Manufacture of textiles/U22.csv
+U24,C13 Manufacture of textiles,1,1,1.0,0,1.0,0,valid,0,0,365,C/C13 Manufacture of textiles/U24.csv
+U25,C13 Manufacture of textiles,1,1,1.0,0,1.0,0,valid,0,0,365,C/C13 Manufacture of textiles/U25.csv
+U26,C13 Manufacture of textiles,1,1,1.0,0,1.0,0,valid,0,0,365,C/C13 Manufacture of textiles/U26.csv
+U27,C13 Manufacture of textiles,1,1,1.0,0,1.0,0,valid,0,0,269,C/C13 Manufacture of textiles/U27.csv
+U29,C13 Manufacture of textiles,1,1,1.0,0,1.0,0,valid,0,0,365,C/C13 Manufacture of textiles/U29.csv
+U30,C13 Manufacture of textiles,1,1,1.0,0,1.0,0,valid,0,0,365,C/C13 Manufacture of textiles/U30.csv
+U33,C13 Manufacture of textiles,1,1,0.9980593607305936,34,1.0,0,valid,0,0,365,C/C13 Manufacture of textiles/U33.csv
+U34,C13 Manufacture of textiles,1,1,1.0,0,1.0,0,valid,1,0,365,C/C13 Manufacture of textiles/U34.csv
+U35,C13 Manufacture of textiles,1,1,1.0,0,1.0,0,valid,0,0,365,C/C13 Manufacture of textiles/U35.csv
+U37,C13 Manufacture of textiles,1,1,1.0,0,1.0,0,valid,0,0,365,C/C13 Manufacture of textiles/U37.csv
+U38,C13 Manufacture of textiles,1,1,1.0,0,1.0,0,valid,1,0,365,C/C13 Manufacture of textiles/U38.csv
+U39,C13 Manufacture of textiles,1,1,1.0,0,1.0,0,valid,0,0,365,C/C13 Manufacture of textiles/U39.csv
+U40,C13 Manufacture of textiles,1,1,1.0,0,1.0,0,valid,0,0,365,C/C13 Manufacture of textiles/U40.csv
+U45,C14 Manufacture of wearing apparel,1,1,1.0,0,1.0,0,valid,1,0,365,C/C14 Manufacture of wearing apparel/U45.csv
+U47,C14 Manufacture of wearing apparel,1,1,1.0,0,1.0,0,valid,0,0,365,C/C14 Manufacture of wearing apparel/U47.csv
+U48,C14 Manufacture of wearing apparel,1,1,1.0,0,1.0,0,valid,0,0,111,C/C14 Manufacture of wearing apparel/U48.csv
+U49,C14 Manufacture of wearing apparel,1,1,1.0,0,1.0,0,valid,0,0,365,C/C14 Manufacture of wearing apparel/U49.csv
+U51,C15 Manufacture of leather and related products,1,1,1.0,0,1.0,0,valid,0,0,32,C/C15 Manufacture of leather and related products/U51.csv
+U52,"C16 Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",1,1,1.0,0,1.0,0,valid,0,0,365,"C/C16 Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials/U52.csv"
+U53,"C16 Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",1,1,1.0,0,1.0,0,valid,0,0,365,"C/C16 Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials/U53.csv"
+U54,C17 Manufacture of paper and paper products,1,1,1.0,0,1.0,0,valid,1,0,273,C/C17 Manufacture of paper and paper products/U54.csv
+U55,C17 Manufacture of paper and paper products,1,1,1.0,0,1.0,0,valid,0,0,365,C/C17 Manufacture of paper and paper products/U55.csv
+U56,C17 Manufacture of paper and paper products,1,1,1.0,0,1.0,0,valid,0,0,365,C/C17 Manufacture of paper and paper products/U56.csv
+U57,C17 Manufacture of paper and paper products,1,1,1.0,0,1.0,0,valid,1,0,365,C/C17 Manufacture of paper and paper products/U57.csv
+U59,C17 Manufacture of paper and paper products,1,1,1.0,0,1.0,0,valid,0,0,365,C/C17 Manufacture of paper and paper products/U59.csv
+U60,C17 Manufacture of paper and paper products,1,1,1.0,0,1.0,0,valid,1,0,365,C/C17 Manufacture of paper and paper products/U60.csv
+U62,C18 Printing and reproduction of recorded media,1,1,1.0,0,1.0,0,valid,0,0,365,C/C18 Printing and reproduction of recorded media/U62.csv
+U63,C18 Printing and reproduction of recorded media,1,1,1.0,0,1.0,0,valid,0,0,365,C/C18 Printing and reproduction of recorded media/U63.csv
+U64,C18 Printing and reproduction of recorded media,1,1,1.0,0,1.0,0,valid,0,0,365,C/C18 Printing and reproduction of recorded media/U64.csv
+U65,C18 Printing and reproduction of recorded media,1,1,1.0,0,1.0,0,valid,0,0,365,C/C18 Printing and reproduction of recorded media/U65.csv
+U66,C18 Printing and reproduction of recorded media,1,1,1.0,0,1.0,0,valid,0,0,365,C/C18 Printing and reproduction of recorded media/U66.csv
+U67,C20 Manufacture of chemicals and chemical products,1,1,1.0,0,1.0,0,valid,0,0,116,C/C20 Manufacture of chemicals and chemical products/U67.csv
+U68,"C21 Manufacture of pharmaceuticals, medicinal chemical and botanical products",1,1,1.0,0,1.0,0,valid,0,0,365,"C/C21 Manufacture of pharmaceuticals, medicinal chemical and botanical products/U68.csv"
+U69,C22 Manufacture of rubber and plastics products,1,1,1.0,0,1.0,0,valid,0,0,203,C/C22 Manufacture of rubber and plastics products/U69.csv
+U70,C22 Manufacture of rubber and plastics products,1,1,1.0,0,1.0,0,valid,0,0,365,C/C22 Manufacture of rubber and plastics products/U70.csv
+U71,C22 Manufacture of rubber and plastics products,1,1,1.0,0,1.0,0,valid,0,0,365,C/C22 Manufacture of rubber and plastics products/U71.csv
+U73,C22 Manufacture of rubber and plastics products,1,1,1.0,0,1.0,0,valid,0,0,365,C/C22 Manufacture of rubber and plastics products/U73.csv
+U74,C22 Manufacture of rubber and plastics products,1,1,1.0,0,1.0,0,valid,0,0,365,C/C22 Manufacture of rubber and plastics products/U74.csv
+U75,C22 Manufacture of rubber and plastics products,1,1,1.0,0,1.0,0,valid,0,0,365,C/C22 Manufacture of rubber and plastics products/U75.csv
+U79,C22 Manufacture of rubber and plastics products,1,1,1.0,0,1.0,0,valid,0,0,365,C/C22 Manufacture of rubber and plastics products/U79.csv
+U80,C22 Manufacture of rubber and plastics products,1,1,1.0,0,1.0,0,valid,0,0,365,C/C22 Manufacture of rubber and plastics products/U80.csv
+U84,C22 Manufacture of rubber and plastics products,1,1,1.0,0,1.0,0,valid,0,0,365,C/C22 Manufacture of rubber and plastics products/U84.csv
+U86,C22 Manufacture of rubber and plastics products,1,1,1.0,0,1.0,0,valid,1,0,365,C/C22 Manufacture of rubber and plastics products/U86.csv
+U87,C22 Manufacture of rubber and plastics products,1,1,1.0,0,1.0,0,valid,0,0,365,C/C22 Manufacture of rubber and plastics products/U87.csv
+U89,C22 Manufacture of rubber and plastics products,1,1,1.0,0,1.0,0,valid,0,1,365,C/C22 Manufacture of rubber and plastics products/U89.csv
+U92,C22 Manufacture of rubber and plastics products,1,1,1.0,0,1.0,0,valid,0,0,365,C/C22 Manufacture of rubber and plastics products/U92.csv
+U93,C22 Manufacture of rubber and plastics products,1,1,1.0,0,1.0,0,valid,0,0,365,C/C22 Manufacture of rubber and plastics products/U93.csv
+U94,C22 Manufacture of rubber and plastics products,1,1,1.0,0,1.0,0,valid,0,0,365,C/C22 Manufacture of rubber and plastics products/U94.csv
+U95,C22 Manufacture of rubber and plastics products,1,1,1.0,0,1.0,0,valid,0,0,365,C/C22 Manufacture of rubber and plastics products/U95.csv
+U97,C22 Manufacture of rubber and plastics products,1,1,1.0,0,1.0,0,valid,0,0,365,C/C22 Manufacture of rubber and plastics products/U97.csv
+U98,C22 Manufacture of rubber and plastics products,1,1,1.0,0,1.0,0,valid,1,0,365,C/C22 Manufacture of rubber and plastics products/U98.csv
+U99,C22 Manufacture of rubber and plastics products,1,1,1.0,0,1.0,0,valid,0,0,194,C/C22 Manufacture of rubber and plastics products/U99.csv
+U100,C23 Manufacture of other non-metallic mineral products,1,1,1.0,0,1.0,0,valid,0,0,345,C/C23 Manufacture of other non-metallic mineral products/U100.csv
+U101,C23 Manufacture of other non-metallic mineral products,1,1,1.0,0,1.0,0,valid,0,0,365,C/C23 Manufacture of other non-metallic mineral products/U101.csv
+U104,C23 Manufacture of other non-metallic mineral products,1,1,1.0,0,1.0,0,valid,0,0,365,C/C23 Manufacture of other non-metallic mineral products/U104.csv
+U105,C23 Manufacture of other non-metallic mineral products,1,1,1.0,0,1.0,0,valid,0,0,365,C/C23 Manufacture of other non-metallic mineral products/U105.csv
+U107,C23 Manufacture of other non-metallic mineral products,1,1,1.0,0,1.0,0,valid,0,0,365,C/C23 Manufacture of other non-metallic mineral products/U107.csv
+U109,C23 Manufacture of other non-metallic mineral products,1,1,1.0,0,1.0,0,valid,0,0,360,C/C23 Manufacture of other non-metallic mineral products/U109.csv
+U111,C23 Manufacture of other non-metallic mineral products,1,1,1.0,0,1.0,0,valid,0,0,365,C/C23 Manufacture of other non-metallic mineral products/U111.csv
+U114,C23 Manufacture of other non-metallic mineral products,1,1,1.0,0,1.0,0,valid,0,0,365,C/C23 Manufacture of other non-metallic mineral products/U114.csv
+U115,C23 Manufacture of other non-metallic mineral products,1,1,1.0,0,1.0,0,valid,0,0,365,C/C23 Manufacture of other non-metallic mineral products/U115.csv
+U117,C23 Manufacture of other non-metallic mineral products,1,1,1.0,0,1.0,0,valid,0,1,281,C/C23 Manufacture of other non-metallic mineral products/U117.csv
+U119,C23 Manufacture of other non-metallic mineral products,1,1,1.0,0,1.0,0,valid,0,0,365,C/C23 Manufacture of other non-metallic mineral products/U119.csv
+U121,C23 Manufacture of other non-metallic mineral products,1,1,1.0,0,1.0,0,valid,0,1,365,C/C23 Manufacture of other non-metallic mineral products/U121.csv
+U122,C23 Manufacture of other non-metallic mineral products,1,1,1.0,0,1.0,0,valid,0,0,130,C/C23 Manufacture of other non-metallic mineral products/U122.csv
+U123,C23 Manufacture of other non-metallic mineral products,1,1,1.0,0,0.9818989071038251,159,valid,0,0,0,C/C23 Manufacture of other non-metallic mineral products/U123.csv
+U125,C23 Manufacture of other non-metallic mineral products,1,1,1.0,0,1.0,0,valid,0,0,297,C/C23 Manufacture of other non-metallic mineral products/U125.csv
+U128,C23 Manufacture of other non-metallic mineral products,1,1,0.9980593607305936,34,1.0,0,valid,0,0,365,C/C23 Manufacture of other non-metallic mineral products/U128.csv
+U129,C23 Manufacture of other non-metallic mineral products,1,1,1.0,0,1.0,0,valid,0,0,365,C/C23 Manufacture of other non-metallic mineral products/U129.csv
+U130,C23 Manufacture of other non-metallic mineral products,1,1,1.0,0,1.0,0,valid,0,0,365,C/C23 Manufacture of other non-metallic mineral products/U130.csv
+U132,C23 Manufacture of other non-metallic mineral products,1,1,1.0,0,1.0,0,valid,0,0,365,C/C23 Manufacture of other non-metallic mineral products/U132.csv
+U134,C24 Manufacture of basic metals,1,1,1.0,0,0.9984061930783242,14,valid,0,0,0,C/C24 Manufacture of basic metals/U134.csv
+U135,C24 Manufacture of basic metals,1,1,1.0,0,1.0,0,valid,0,0,365,C/C24 Manufacture of basic metals/U135.csv
+U136,C24 Manufacture of basic metals,1,1,1.0,0,1.0,0,valid,0,0,220,C/C24 Manufacture of basic metals/U136.csv
+U137,C24 Manufacture of basic metals,1,1,1.0,0,1.0,0,valid,0,0,365,C/C24 Manufacture of basic metals/U137.csv
+U141,C24 Manufacture of basic metals,1,1,1.0,0,1.0,0,valid,0,0,365,C/C24 Manufacture of basic metals/U141.csv
+U142,C24 Manufacture of basic metals,1,1,1.0,0,1.0,0,valid,0,0,365,C/C24 Manufacture of basic metals/U142.csv
+U143,C24 Manufacture of basic metals,1,1,1.0,0,1.0,0,valid,0,0,365,C/C24 Manufacture of basic metals/U143.csv
+U144,C24 Manufacture of basic metals,1,1,1.0,0,1.0,0,valid,0,0,122,C/C24 Manufacture of basic metals/U144.csv
+U147,C24 Manufacture of basic metals,1,1,1.0,0,1.0,0,valid,0,0,297,C/C24 Manufacture of basic metals/U147.csv
+U148,C24 Manufacture of basic metals,1,1,1.0,0,1.0,0,valid,0,0,365,C/C24 Manufacture of basic metals/U148.csv
+U151,C24 Manufacture of basic metals,1,1,1.0,0,1.0,0,valid,0,0,297,C/C24 Manufacture of basic metals/U151.csv
+U155,C24 Manufacture of basic metals,1,1,1.0,0,1.0,0,valid,0,0,297,C/C24 Manufacture of basic metals/U155.csv
+U156,C24 Manufacture of basic metals,1,1,0.9980593607305936,34,1.0,0,valid,1,0,365,C/C24 Manufacture of basic metals/U156.csv
+U157,"C25 Manufacture of fabricated metal products, except machinery and equipment",1,1,0.9980593607305936,34,1.0,0,valid,0,0,297,"C/C25 Manufacture of fabricated metal products, except machinery and equipment/U157.csv"
+U158,"C25 Manufacture of fabricated metal products, except machinery and equipment",1,1,1.0,0,1.0,0,valid,0,0,365,"C/C25 Manufacture of fabricated metal products, except machinery and equipment/U158.csv"
+U159,"C25 Manufacture of fabricated metal products, except machinery and equipment",1,1,1.0,0,1.0,0,valid,0,0,365,"C/C25 Manufacture of fabricated metal products, except machinery and equipment/U159.csv"
+U161,"C25 Manufacture of fabricated metal products, except machinery and equipment",1,1,1.0,0,1.0,0,valid,0,0,365,"C/C25 Manufacture of fabricated metal products, except machinery and equipment/U161.csv"
+U163,"C25 Manufacture of fabricated metal products, except machinery and equipment",1,1,1.0,0,1.0,0,valid,0,0,365,"C/C25 Manufacture of fabricated metal products, except machinery and equipment/U163.csv"
+U164,"C25 Manufacture of fabricated metal products, except machinery and equipment",1,1,1.0,0,1.0,0,valid,0,0,365,"C/C25 Manufacture of fabricated metal products, except machinery and equipment/U164.csv"
+U165,"C25 Manufacture of fabricated metal products, except machinery and equipment",1,1,1.0,0,1.0,0,valid,0,0,365,"C/C25 Manufacture of fabricated metal products, except machinery and equipment/U165.csv"
+U167,"C25 Manufacture of fabricated metal products, except machinery and equipment",1,1,1.0,0,1.0,0,valid,0,0,365,"C/C25 Manufacture of fabricated metal products, except machinery and equipment/U167.csv"
+U168,"C25 Manufacture of fabricated metal products, except machinery and equipment",1,1,1.0,0,1.0,0,valid,0,0,231,"C/C25 Manufacture of fabricated metal products, except machinery and equipment/U168.csv"
+U169,"C25 Manufacture of fabricated metal products, except machinery and equipment",1,1,1.0,0,1.0,0,valid,0,0,365,"C/C25 Manufacture of fabricated metal products, except machinery and equipment/U169.csv"
+U170,"C25 Manufacture of fabricated metal products, except machinery and equipment",1,1,1.0,0,1.0,0,valid,0,0,365,"C/C25 Manufacture of fabricated metal products, except machinery and equipment/U170.csv"
+U173,"C25 Manufacture of fabricated metal products, except machinery and equipment",1,1,1.0,0,1.0,0,valid,0,0,365,"C/C25 Manufacture of fabricated metal products, except machinery and equipment/U173.csv"
+U175,"C25 Manufacture of fabricated metal products, except machinery and equipment",1,1,1.0,0,1.0,0,valid,1,0,365,"C/C25 Manufacture of fabricated metal products, except machinery and equipment/U175.csv"
+U177,"C25 Manufacture of fabricated metal products, except machinery and equipment",1,1,1.0,0,1.0,0,valid,0,0,365,"C/C25 Manufacture of fabricated metal products, except machinery and equipment/U177.csv"
+U179,"C25 Manufacture of fabricated metal products, except machinery and equipment",1,1,1.0,0,1.0,0,valid,0,0,365,"C/C25 Manufacture of fabricated metal products, except machinery and equipment/U179.csv"
+U180,"C25 Manufacture of fabricated metal products, except machinery and equipment",1,1,1.0,0,1.0,0,valid,0,0,147,"C/C25 Manufacture of fabricated metal products, except machinery and equipment/U180.csv"
+U181,"C25 Manufacture of fabricated metal products, except machinery and equipment",1,1,1.0,0,1.0,0,valid,0,0,180,"C/C25 Manufacture of fabricated metal products, except machinery and equipment/U181.csv"
+U182,"C25 Manufacture of fabricated metal products, except machinery and equipment",1,1,1.0,0,1.0,0,valid,1,0,365,"C/C25 Manufacture of fabricated metal products, except machinery and equipment/U182.csv"
+U183,"C25 Manufacture of fabricated metal products, except machinery and equipment",1,1,1.0,0,1.0,0,valid,0,0,179,"C/C25 Manufacture of fabricated metal products, except machinery and equipment/U183.csv"
+U184,"C25 Manufacture of fabricated metal products, except machinery and equipment",1,1,1.0,0,1.0,0,valid,0,0,365,"C/C25 Manufacture of fabricated metal products, except machinery and equipment/U184.csv"
+U191,"C25 Manufacture of fabricated metal products, except machinery and equipment",1,1,1.0,0,1.0,0,valid,0,0,365,"C/C25 Manufacture of fabricated metal products, except machinery and equipment/U191.csv"
+U192,"C25 Manufacture of fabricated metal products, except machinery and equipment",1,1,0.9980593607305936,34,1.0,0,valid,0,0,365,"C/C25 Manufacture of fabricated metal products, except machinery and equipment/U192.csv"
+U194,"C25 Manufacture of fabricated metal products, except machinery and equipment",1,1,1.0,0,1.0,0,valid,0,0,365,"C/C25 Manufacture of fabricated metal products, except machinery and equipment/U194.csv"
+U198,"C25 Manufacture of fabricated metal products, except machinery and equipment",1,1,1.0,0,1.0,0,valid,0,0,365,"C/C25 Manufacture of fabricated metal products, except machinery and equipment/U198.csv"
+U201,"C25 Manufacture of fabricated metal products, except machinery and equipment",1,1,1.0,0,1.0,0,valid,0,0,365,"C/C25 Manufacture of fabricated metal products, except machinery and equipment/U201.csv"
+U203,"C26 Manufacture of computer, electronic and optical products",1,1,1.0,0,1.0,0,valid,0,0,158,"C/C26 Manufacture of computer, electronic and optical products/U203.csv"
+U204,"C26 Manufacture of computer, electronic and optical products",1,1,1.0,0,1.0,0,valid,0,0,365,"C/C26 Manufacture of computer, electronic and optical products/U204.csv"
+U205,"C26 Manufacture of computer, electronic and optical products",1,1,1.0,0,1.0,0,valid,0,0,365,"C/C26 Manufacture of computer, electronic and optical products/U205.csv"
+U206,"C26 Manufacture of computer, electronic and optical products",1,1,1.0,0,1.0,0,valid,0,0,206,"C/C26 Manufacture of computer, electronic and optical products/U206.csv"
+U207,"C26 Manufacture of computer, electronic and optical products",1,1,1.0,0,1.0,0,valid,0,0,365,"C/C26 Manufacture of computer, electronic and optical products/U207.csv"
+U208,"C26 Manufacture of computer, electronic and optical products",1,1,1.0,0,1.0,0,valid,0,0,365,"C/C26 Manufacture of computer, electronic and optical products/U208.csv"
+U209,"C26 Manufacture of computer, electronic and optical products",1,1,1.0,0,1.0,0,valid,0,1,365,"C/C26 Manufacture of computer, electronic and optical products/U209.csv"
+U211,"C26 Manufacture of computer, electronic and optical products",1,1,1.0,0,1.0,0,valid,0,0,365,"C/C26 Manufacture of computer, electronic and optical products/U211.csv"
+U212,"C26 Manufacture of computer, electronic and optical products",1,1,1.0,0,1.0,0,valid,0,0,365,"C/C26 Manufacture of computer, electronic and optical products/U212.csv"
+U213,C27 Manufacture of electrical equipment,1,1,1.0,0,1.0,0,valid,0,0,365,C/C27 Manufacture of electrical equipment/U213.csv
+U216,C28 Manufacture of machinery and equipment n.e.c,1,1,1.0,0,1.0,0,valid,0,0,365,C/C28 Manufacture of machinery and equipment n.e.c/U216.csv
+U218,C28 Manufacture of machinery and equipment n.e.c,1,1,1.0,0,1.0,0,valid,0,0,365,C/C28 Manufacture of machinery and equipment n.e.c/U218.csv
+U220,C28 Manufacture of machinery and equipment n.e.c,1,1,1.0,0,1.0,0,valid,0,0,365,C/C28 Manufacture of machinery and equipment n.e.c/U220.csv
+U221,C28 Manufacture of machinery and equipment n.e.c,1,1,1.0,0,1.0,0,valid,0,0,179,C/C28 Manufacture of machinery and equipment n.e.c/U221.csv
+U222,C28 Manufacture of machinery and equipment n.e.c,1,1,1.0,0,1.0,0,valid,0,0,365,C/C28 Manufacture of machinery and equipment n.e.c/U222.csv
+U223,C28 Manufacture of machinery and equipment n.e.c,1,1,1.0,0,1.0,0,valid,0,0,365,C/C28 Manufacture of machinery and equipment n.e.c/U223.csv
+U226,"C29 Manufacture of motor vehicles, trailers and semi-trailers",1,1,1.0,0,1.0,0,valid,0,0,365,"C/C29 Manufacture of motor vehicles, trailers and semi-trailers/U226.csv"
+U227,"C29 Manufacture of motor vehicles, trailers and semi-trailers",1,1,1.0,0,1.0,0,valid,0,0,361,"C/C29 Manufacture of motor vehicles, trailers and semi-trailers/U227.csv"
+U228,"C29 Manufacture of motor vehicles, trailers and semi-trailers",1,1,1.0,0,1.0,0,valid,0,0,297,"C/C29 Manufacture of motor vehicles, trailers and semi-trailers/U228.csv"
+U229,"C29 Manufacture of motor vehicles, trailers and semi-trailers",1,1,1.0,0,1.0,0,valid,0,0,365,"C/C29 Manufacture of motor vehicles, trailers and semi-trailers/U229.csv"
+U231,C31 Manufacture of furniture,1,1,1.0,0,1.0,0,valid,0,0,365,C/C31 Manufacture of furniture/U231.csv
+U232,C31 Manufacture of furniture,1,1,1.0,0,1.0,0,valid,0,0,365,C/C31 Manufacture of furniture/U232.csv
+U233,C31 Manufacture of furniture,1,1,1.0,0,1.0,0,valid,0,0,126,C/C31 Manufacture of furniture/U233.csv
+U234,C31 Manufacture of furniture,1,1,1.0,0,1.0,0,valid,1,0,365,C/C31 Manufacture of furniture/U234.csv
+U235,C31 Manufacture of furniture,1,1,1.0,0,1.0,0,valid,0,0,365,C/C31 Manufacture of furniture/U235.csv
+U236,C31 Manufacture of furniture,1,1,1.0,0,1.0,0,valid,1,0,365,C/C31 Manufacture of furniture/U236.csv
+U237,C31 Manufacture of furniture,1,1,1.0,0,1.0,0,valid,0,0,365,C/C31 Manufacture of furniture/U237.csv
+U238,C31 Manufacture of furniture,1,1,1.0,0,1.0,0,valid,1,0,365,C/C31 Manufacture of furniture/U238.csv
+U239,C31 Manufacture of furniture,1,1,1.0,0,1.0,0,valid,0,0,365,C/C31 Manufacture of furniture/U239.csv
+U240,C31 Manufacture of furniture,1,1,1.0,0,1.0,0,valid,0,0,365,C/C31 Manufacture of furniture/U240.csv
+U242,C31 Manufacture of furniture,1,1,1.0,0,1.0,0,valid,0,0,365,C/C31 Manufacture of furniture/U242.csv
+U244,C31 Manufacture of furniture,1,1,1.0,0,1.0,0,valid,0,0,365,C/C31 Manufacture of furniture/U244.csv
+U245,C31 Manufacture of furniture,1,1,1.0,0,0.9956739526411658,38,valid,0,0,0,C/C31 Manufacture of furniture/U245.csv
+U246,C31 Manufacture of furniture,1,1,1.0,0,1.0,0,valid,0,0,67,C/C31 Manufacture of furniture/U246.csv
+U247,C31 Manufacture of furniture,1,1,1.0,0,1.0,0,valid,0,0,365,C/C31 Manufacture of furniture/U247.csv
+U249,C32 Other manufacturing,1,1,1.0,0,1.0,0,valid,1,0,365,C/C32 Other manufacturing/U249.csv
+U250,C32 Other manufacturing,1,1,1.0,0,1.0,0,valid,1,0,365,C/C32 Other manufacturing/U250.csv
+U251,C32 Other manufacturing,1,1,1.0,0,1.0,0,valid,0,0,365,C/C32 Other manufacturing/U251.csv
+U252,C32 Other manufacturing,1,1,1.0,0,1.0,0,valid,0,0,365,C/C32 Other manufacturing/U252.csv
+U253,C32 Other manufacturing,1,1,1.0,0,1.0,0,valid,0,0,193,C/C32 Other manufacturing/U253.csv
+U254,C32 Other manufacturing,1,1,1.0,0,1.0,0,valid,0,0,365,C/C32 Other manufacturing/U254.csv

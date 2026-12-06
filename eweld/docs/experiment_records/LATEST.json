@@ -1,0 +1,32 @@
+{
+  "content_id": "14bcc4c2c2426824bb26e29791a7df682be3d7d2f686687ef488a8871b41e2e7",
+  "manifest_sha256": "8fae8c5669fe950b9a0afaa6829b40cbc9b769ceda37dc09d297ce24c705f0c7",
+  "records": [
+    {
+      "experiment": "K3",
+      "recorded_status": "COMPLETE"
+    },
+    {
+      "experiment": "K5",
+      "recorded_status": "COMPLETE"
+    },
+    {
+      "experiment": "NOFIT_SIZE1",
+      "recorded_status": "COMPLETE"
+    },
+    {
+      "experiment": "SMAPE_DIAGNOSTIC",
+      "recorded_status": "DIAGNOSTIC_COMPLETE"
+    },
+    {
+      "experiment": "CLUSTER_COMPARE",
+      "recorded_status": "COMPARISON_COMPLETE_PENDING_MASTER_REVIEW"
+    },
+    {
+      "experiment": "PREPARATION",
+      "recorded_status": "PREPARATION_READY"
+    }
+  ],
+  "schema": "JEET_EWELD_IMPORTANT_RESULTS_LATEST_V1",
+  "snapshot_relative_path": "eweld/docs/experiment_records/snapshot_14bcc4c2c2426824bb26"
+}

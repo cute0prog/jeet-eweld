@@ -1,0 +1,53 @@
+{
+  "schema": "JEET_EWELD_K5_NOFIT_CONTRIBUTIONS_V1",
+  "status": "COMPLETE",
+  "original_customers": 153,
+  "declared_seeds": [
+    42,
+    123,
+    777
+  ],
+  "files": {
+    "TARGET_BIN_CONTRIBUTIONS.csv": {
+      "rows": 960,
+      "sha256": "5f921858e736601370be9531f530d86d44ec96a25ba2702b089dc42fd5800356",
+      "bytes": 203095
+    },
+    "NOFIT_RECONCILIATION.csv": {
+      "rows": 64,
+      "sha256": "d59a57f3f927e50d477e9439802a120dd051f7b4d5d8f28762528fb4fa34bf2b",
+      "bytes": 8362
+    },
+    "TRAIN_P10_THRESHOLDS.csv": {
+      "rows": 153,
+      "sha256": "5bd00ee96de01eb6a74533b3ad822e6ea3900a0bdc6b4314939ce086eda63fa3",
+      "bytes": 22890
+    },
+    "TEST_TARGET_FACTS.csv": {
+      "rows": 153,
+      "sha256": "72e0a2d2c2eac1b248e5757d0cd6f28beb3d96d49198633728cfe4b224fd6fa8",
+      "bytes": 19990
+    },
+    "TARGET_SUPPORT_COMPOSITION.csv": {
+      "rows": 4,
+      "sha256": "f51f14240edad486ba4971c20e2bfa52b0d2205955c805dd527c47da68a3b790",
+      "bytes": 271
+    },
+    "NOFIT_FAILURES.csv": {
+      "rows": 0,
+      "sha256": "845f8526eb1b99b597a31cb15f2ecd9377e6b73bf5bb40efa7a95131994d4e22",
+      "bytes": 11
+    }
+  },
+  "prediction_arrays_already_loaded_by_evaluation": true,
+  "training_or_prediction_calls": 0,
+  "threshold_values_from_TRAIN_only": true,
+  "test_selected_threshold": false,
+  "clipping_or_zero_substitution": false,
+  "customer_removal_or_support_reduction": false,
+  "metric_definition_changed": false,
+  "ci_or_p_values_computed": false,
+  "scope": "Post-hoc additive zero/negative/TRAIN-positive-P10/other-positive error contributions on original TEST support.",
+  "negative_prediction_and_zero_target_contributions_overlap": true,
+  "all_zero_customer_fact_scope": "approved_TEST_targets_only_not_full_calendar_year"
+}

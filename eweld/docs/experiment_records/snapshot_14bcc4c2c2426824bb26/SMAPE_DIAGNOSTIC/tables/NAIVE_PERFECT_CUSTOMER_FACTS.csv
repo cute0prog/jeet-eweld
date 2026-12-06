@@ -1,0 +1,5 @@
+﻿customer,target_count,target_zero_count,target_negative_count,target_positive_count,target_min,target_max,target_is_exact_constant,constant_target_value,target_characterization,contains_negative_and_positive,naive24_mae,naive24_exact_equal_target_count,naive24_exactly_matches_all_targets,fact_scope,cause_of_values,zero_or_negative_values_removed
+U89,8760,8760,0,0,0.0,0.0,True,0.0,ALL_ZERO,False,0.0,8760,True,frozen_eligible_TEST_target_values_only_not_all_calendar_hours,NOT_INFERRED,False
+U117,6744,6744,0,0,0.0,0.0,True,0.0,ALL_ZERO,False,0.0,6744,True,frozen_eligible_TEST_target_values_only_not_all_calendar_hours,NOT_INFERRED,False
+U121,8760,8760,0,0,0.0,0.0,True,0.0,ALL_ZERO,False,0.0,8760,True,frozen_eligible_TEST_target_values_only_not_all_calendar_hours,NOT_INFERRED,False
+U209,8760,8760,0,0,0.0,0.0,True,0.0,ALL_ZERO,False,0.0,8760,True,frozen_eligible_TEST_target_values_only_not_all_calendar_hours,NOT_INFERRED,False

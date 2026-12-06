@@ -1,0 +1,154 @@
+[B/EWELD 전담 — K5 완료 수용 후 단일 size-factor 무학습 절제]
+기준일: 2026-12-06, Asia/Seoul
+원고: JEET EETE-D-26-03518
+
+1. 목적과 단일 산출물
+
+Master는 EWELD K5 완료를 수용했다. K3는 주 외부 결과로 유지하고 K5는 사후 분할·군집 수 민감도로 보존한다.
+추가 GPU 학습·Resume는 필요하지 않다. 이번 후속은 군집 크기 항 n/(n+75)만 1로 두는 한 가지 무학습 절제다.
+K3/K5 × 8모델 × FullFT/L2-SP = 32계열, 기존 3seed를 모두 사용한다.
+원 고정 lambda·DEV gain·다른 Reliability 항을 유지한 상태에서 크기 항을 제거할 때 MAE/위험이 어떻게 바뀌는지 확인한다.
+결과가 유리하거나 불리해도 같은 범위로 보고한다. 최적 n0나 새 주방법을 선택하지 않는다.
+
+산출물은 JEET_R1_EWELD_SIZE_FACTOR_ABLATION_NOFIT_TOOLS_V1.zip 한 개다.
+설치/검사/Run/Resume/Collect/PackTransfer 및 필요한 최소 독립 도구를 포함한다.
+기존 완료 source·config·contract·prediction·official metric을 수정하지 않는다.
+Windows에서 실행하지 않은 검증은 완료했다고 말하지 않는다.
+
+2. 직접 첨부 패키지
+
+JEET_R1_EWELD_K5_MASTER_ACCEPTANCE_AND_NOFIT_HANDOFF_20261206_V1.zip을 먼저 읽는다.
+- 01_MASTER_REVIEW_KO.md / MASTER_DECISION_AND_NEXT_SCOPE.json
+- evidence/K5_*MASTER_REVIEW 및 K3_K5_MONTHLY_MASTER_REVIEW
+- evidence/K3_K5_SIZE_FACTOR_ONE_EXPECTED_COEFFICIENTS128.csv
+- evidence/K3_K5_SIZE_FACTOR_ONE_COEFFICIENT_PRECHECK.json
+- source_records/K3 및 K5의 원 contract/coefficients/summary
+- source_code_reference/K3 및 K5의 실제 원본 source snapshot
+
+이 파일은 full prediction/checkpoint 백업이 아니다. PC의 기존 K3/K5 저장 예측을 읽는다.
+프로젝트-only 채팅에서 Library 접근을 요구하지 않는다. 첨부에 있는 소스/계약을 먼저 사용하고 없을 때 필요한 특정 파일만 요청한다.
+
+3. 실제 실행과 보존 경로
+
+현재 완료 계약의 actual_host:
+D:\jeet_eweld\eweld\.venv_paper310\Scripts\python.exe
+
+저장소 기준 K3 run:
+eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021
+K3 fingerprint:
+826ed2c65a037a1f92bd70211f02b73f17e9a20931861410b53132cb3414fd94
+
+저장소 기준 K5 run:
+eweld/results/forecast_spectral_k5_v1/runs/main_v1_0afc08a3ce69144de1669435
+K5 fingerprint:
+0afc08a3ce69144de16694357dc78f89e4d88151c7a84fa4bd129beea39e00bb
+
+저장소 위치는 스크립트 위치 또는 명시적 Root 인자로 확인한다. D: 경로만 하드코딩해서 이동성을 막지 않는다.
+기존 K3/K5 production과 technical smoke 폴더를 혼동하지 않는다.
+신규 결과는 독립된 nofit_size_factor_v1 계열 namespace로 만들고 fingerprint와 원본 참조를 기록한다.
+기존 환경/런처를 재사용한다. 저장소 전체 재설치나 환경 업그레이드를 전제하지 않는다.
+
+4. 고정 범위
+
+K3 TRAIN 156, cluster 66/48/42. K5 TRAIN 156, cluster 41/41/36/18/20.
+K5 TEST 군집 수는 40/41/35/17/20이며 전체 TEST 153명이다.
+seed 42/123/777, 모델 DLinear/NLinear/TiDE/TSMixer/iTransformer/PatchTST/NBEATS/NHITS.
+TRAIN 2018–2019, MONITOR 2020 상반기, DEV 2020 하반기, TEST 2021.
+input 504h/horizon 24h/origin stride 24h, 현재 유효성 mask와 target 지원을 유지한다.
+MAE/RMSE 단위 kWh, sMAPE %, 고객별 3seed 지표 평균 후 고객 동일 가중.
+동일 seed의 예측을 먼저 평균하는 ensemble로 바꾸지 않는다.
+
+새 training/forward inference/클러스터링/seed/하이퍼파라미터 탐색/TEST 지원 변경은 없다.
+standalone B5 max_steps 실험은 보류를 유지한다. VEA S600의 범위를 변경하지 않는다.
+
+5. 정확한 단일 절제
+
+공식 현재식:
+lambda_H = round_grid(lambda_fixed * f_seed * size_factor * stability_factor)
+size_factor = n/(n+75)
+
+추가 비교식:
+lambda_size1 = round_grid(lambda_fixed * f_seed * 1 * stability_factor)
+
+같은 원 코드의 finite-gain 처리, clamp, 0.05 grid 및 Python nearest ties-to-even 반올림 규칙을 재사용한다.
+원 lambda_fixed, seed별 DEV gain, f_seed, stability와 0.10 안정화 항은 바꾸지 않는다.
+DEV의 fixed lambda를 다시 선택하지 않는다. n0=75가 기록된 공식 계약을 덮어쓰지 않는다.
+새 analysis_variant='size_factor_one'에 effective_size_factor=1만 명시한다.
+gain이 0이거나 fixed lambda가 0인 cell은 실제 원식에 따라 처리한다. 강제로 양수로 만들지 않는다.
+
+K3 48셀 + K5 80셀 = 128셀의 원식을 먼저 재구성해 official lambda와 대조한다.
+Master의 metadata 선검토에서는 K3 44셀/K5 78셀이 바뀌며 기대 범위는 K3 0–0.85/K5 0–0.90이다.
+이 기대 계수표는 원 prediction이나 성능 결과가 아니다. 실제 source precision과 기록으로 검증한다.
+차이가 있으면 반올림·precision·source identity 차이를 설명하고 공식 값을 임의로 맞추지 않는다.
+
+6. 기존 예측의 재혼합
+
+현재 혼합 방향을 원 소스에서 확인하고 다음 의미를 유지한다.
+yhat_size1 = yhat_global + lambda_size1 * (yhat_local_raw - yhat_global)
+
+FullFT는 해당 FullFT raw, L2-SP는 해당 L2-SP raw를 사용한다.
+이미 fixed/hierarchical 혼합된 예측을 다시 raw처럼 혼합하지 않는다.
+고객의 해당 partition membership에 맞는 cluster별 계수 하나를 같은 모델·seed에 적용한다.
+TSMixer EWELD K5는 구조적 fallback이 아니라 학습 완료 후 lambda=0이다. VEA fallback 정책을 가져오지 않는다.
+Global/local bank의 같은 customer/origin/horizon target, seed, model, run identity를 확인한다.
+같은 153명이라는 개수뿐 아니라 정확한 시간키·target을 맞춘다.
+현재 target, prediction dtype, 유효성 mask 및 평가식의 정밀도를 보존한다.
+
+재혼합에 필요한 원 pointwise prediction 또는 충분한 동일시점 raw/global 배열이 필요하다.
+연간·월별 요약 MAE만 선형 결합해 새 MAE를 만들어서는 안 된다.
+필수 캐시가 실제로 없으면 그 경로와 이유를 명시한다. 조용히 새 training/forward를 실행하지 않는다.
+모델/seed/군집 단위 순차 읽기 등으로 메모리를 제한하고 원본은 읽기 전용으로 사용한다.
+공식 lambda를 같은 캐시에 적용한 경로에서 기존 점수를 재구성하여 혼합 방향·support·집계의 의미 있는 오류를 점검한다.
+이미 검증된 전체 원본 audit를 불필요하게 반복할 필요는 없다.
+
+7. 점수와 반환 자료
+
+새 분석의 전체 결과는 32행, seed별 96행, 고객별 4896행, 고객×seed 14688행이 기본 기대 규모다.
+이는 2분할 × 8모델 × 2전이 방식의 추가 size1 출력이며, 기존 raw/fixed/official-H/Global은 별도 비교 열로 참조한다.
+K3/K5 간 방법 이름이나 분모가 달라지지 않게 정리한다.
+MAE/RMSE/sMAPE, 평균 고객 gain, 전체 MAE 감소율, negative gain<0, severe gain<=-5%, tie/active coverage를 산출한다.
+고객 gain 평균과 전체 평균 MAE의 비율을 혼동하지 않는다.
+작은 Global MAE의 상대 악화는 원 정의를 유지하면서 절대 MAE 증가도 함께 표시한다.
+
+다음 파일을 포함한다.
+- ANALYSIS_CONTRACT.json: 실제 원 run/예측/계수/source identity 및 사후 분석임을 명시
+- COEFFICIENTS128.csv: 원 계수·각 factor·새 계수·변경 여부·0의 이유
+- SIZE1_SUMMARY32.csv 및 대비표: officialH → size1, Fixed → size1의 정확도·위험 차이
+- SIZE1_SEED_SUMMARY96.csv / CUSTOMER.csv / CUSTOMER_SEED.csv
+- 군집별 요약 및 TSMixer lambda0/양수 계수·활성 고객 수
+- 월별 summary와 심한 악화 사례. 개별 seed×월은 소형 예외 요약으로 보존 가능
+- SUPPORT_AUDIT.json / SOURCE_MANIFEST.json / 실행 로그 / 실패·재개 기록 / 결과 MANIFEST
+
+월별 분모는 1–12월 153/153/152/151/149/145/141/137/135/133/126/126이다.
+월별 원점 지원에 따라 산출하고 153명을 모든 월의 분모로 고정하지 않는다.
+Master가 기존 K3/K5 official 월별 요약을 이미 회수했다. 그것을 다시 전달받기 위해 원 GPU 실험을 재개하지 않는다.
+0 target 제거·prediction clipping·epsilon 추가·비교 고객 선별은 하지 않는다.
+새 CI/p-value는 이번 범위에 추가하지 않는다. 원 A4/C2 통계를 복사하지 않는다.
+
+8. 실행·재개·수집
+
+PowerShell 진입점을 제공하고 현재 파일에서 검증한 실제 명령을 안내한다.
+예: Install/Check/Run/Resume/Collect/PackTransfer 역할을 제공하되 명칭은 구현한 실제 인터페이스와 일치시킨다.
+CPU의 저장 예측 재혼합·지표 계산으로 구현하고 GPU 점유·다른 프로젝트 mutex를 새 실행 차단 조건으로 넣지 않는다.
+동일 결과 폴더의 동시 쓰기와 원 결과 덮어쓰기는 방지한다.
+완료 단위는 검증 후 재사용하고 중단된 분석 단위는 독립적으로 재개할 수 있게 한다.
+필수 지표를 크기 제한으로 조용히 skip하지 않는다. gzip 또는 분할/sidecar+manifest로 전달한다.
+실패해도 완료 지표와 실패 원인을 회수할 수 있게 한다.
+실제 실행비용을 계측한다. 새 GPU fit 비용은 0이지만 I/O/혼합/평가 시간이 0이라고 쓰지 않는다.
+
+9. 해석과 일정
+
+본 분석은 이미 관찰한 2021 TEST에서 원예측을 고정한 단일 구성요소 절제다.
+각 K 내에서 크기 항 제거에 따른 효과는 비교할 수 있지만 K3 → K5 전체 차이의 유일 원인이나 n0=75 최적성을 증명하지 않는다.
+새 independent holdout, 선택 전 확증 실험, 새 주방법으로 표현하지 않는다.
+K3 주 결과/K5 민감도/공식 lambda와 원 표는 보존하고 size1을 별도 보충으로 추가한다.
+성능이 개선되면 위험 비용을, 악화되면 같은 범위의 결과를 함께 보고한다.
+추가 n0/rounding/fseed/stability 변형, 새 모델 또는 seed를 자동 확대하지 않는다.
+12월 9일 주요 계산/10일 통합/11일 1차 제출/14일 예비 제출 목표를 유지한다.
+
+10. 납품
+
+도구 ZIP 한 개에 실제 코드·PowerShell·README·입력 identity·기술 검증·manifest를 완성한다.
+현재 원 소스/정의와 연결한 작은 검증을 수행하되 Windows PC에서 확인하지 않은 실행은 명확히 구분한다.
+마지막에 사용자가 실행할 정확한 명령과 Master로 전달할 결과 파일 위치를 안내한다.
+이번 도구 작성으로 새 성능 평가가 완료됐다고 표시하지 않는다.

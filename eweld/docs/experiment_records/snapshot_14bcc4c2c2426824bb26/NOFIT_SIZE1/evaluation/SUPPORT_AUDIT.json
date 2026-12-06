@@ -1,0 +1,409 @@
+{
+  "actual_expected_customers_by_partition": {
+    "K3": 153,
+    "K5": 153
+  },
+  "committed_unit_support_checks_passed": true,
+  "committed_units_with_full_support_checked": 48,
+  "declared_seeds": [
+    42,
+    123,
+    777
+  ],
+  "exact_time_and_target_digest_checked": true,
+  "expected_units_with_full_support": 48,
+  "failures": [],
+  "monthly_counts": {
+    "K3": {
+      "2021-01": 153,
+      "2021-02": 153,
+      "2021-03": 152,
+      "2021-04": 151,
+      "2021-05": 149,
+      "2021-06": 145,
+      "2021-07": 141,
+      "2021-08": 137,
+      "2021-09": 135,
+      "2021-10": 133,
+      "2021-11": 126,
+      "2021-12": 126
+    },
+    "K5": {
+      "2021-01": 153,
+      "2021-02": 153,
+      "2021-03": 152,
+      "2021-04": 151,
+      "2021-05": 149,
+      "2021-06": 145,
+      "2021-07": 141,
+      "2021-08": 137,
+      "2021-09": 135,
+      "2021-10": 133,
+      "2021-11": 126,
+      "2021-12": 126
+    }
+  },
+  "official_reconstruction_groups": [
+    {
+      "clusters": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 21,
+        "status": "PASS"
+      },
+      "customer_month_seed_input_file_required": false,
+      "full_original_array_predictions_unchanged": true,
+      "model": "dlinear",
+      "monthly": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 84,
+        "status": "PASS"
+      },
+      "overall": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 7,
+        "status": "PASS"
+      },
+      "partition": "K3",
+      "status": "PASS"
+    },
+    {
+      "clusters": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 21,
+        "status": "PASS"
+      },
+      "customer_month_seed_input_file_required": false,
+      "full_original_array_predictions_unchanged": true,
+      "model": "nlinear",
+      "monthly": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 84,
+        "status": "PASS"
+      },
+      "overall": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 7,
+        "status": "PASS"
+      },
+      "partition": "K3",
+      "status": "PASS"
+    },
+    {
+      "clusters": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 21,
+        "status": "PASS"
+      },
+      "customer_month_seed_input_file_required": false,
+      "full_original_array_predictions_unchanged": true,
+      "model": "tide",
+      "monthly": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 84,
+        "status": "PASS"
+      },
+      "overall": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 7,
+        "status": "PASS"
+      },
+      "partition": "K3",
+      "status": "PASS"
+    },
+    {
+      "clusters": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 21,
+        "status": "PASS"
+      },
+      "customer_month_seed_input_file_required": false,
+      "full_original_array_predictions_unchanged": true,
+      "model": "tsmixer",
+      "monthly": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 84,
+        "status": "PASS"
+      },
+      "overall": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 7,
+        "status": "PASS"
+      },
+      "partition": "K3",
+      "status": "PASS"
+    },
+    {
+      "clusters": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 21,
+        "status": "PASS"
+      },
+      "customer_month_seed_input_file_required": false,
+      "full_original_array_predictions_unchanged": true,
+      "model": "itransformer",
+      "monthly": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 84,
+        "status": "PASS"
+      },
+      "overall": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 7,
+        "status": "PASS"
+      },
+      "partition": "K3",
+      "status": "PASS"
+    },
+    {
+      "clusters": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 21,
+        "status": "PASS"
+      },
+      "customer_month_seed_input_file_required": false,
+      "full_original_array_predictions_unchanged": true,
+      "model": "patchtst",
+      "monthly": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 84,
+        "status": "PASS"
+      },
+      "overall": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 7,
+        "status": "PASS"
+      },
+      "partition": "K3",
+      "status": "PASS"
+    },
+    {
+      "clusters": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 21,
+        "status": "PASS"
+      },
+      "customer_month_seed_input_file_required": false,
+      "full_original_array_predictions_unchanged": true,
+      "model": "nbeats",
+      "monthly": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 84,
+        "status": "PASS"
+      },
+      "overall": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 7,
+        "status": "PASS"
+      },
+      "partition": "K3",
+      "status": "PASS"
+    },
+    {
+      "clusters": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 21,
+        "status": "PASS"
+      },
+      "customer_month_seed_input_file_required": false,
+      "full_original_array_predictions_unchanged": true,
+      "model": "nhits",
+      "monthly": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 84,
+        "status": "PASS"
+      },
+      "overall": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 7,
+        "status": "PASS"
+      },
+      "partition": "K3",
+      "status": "PASS"
+    },
+    {
+      "clusters": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 35,
+        "status": "PASS"
+      },
+      "customer_month_seed_input_file_required": false,
+      "full_original_array_predictions_unchanged": true,
+      "model": "dlinear",
+      "monthly": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 84,
+        "status": "PASS"
+      },
+      "overall": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 7,
+        "status": "PASS"
+      },
+      "partition": "K5",
+      "status": "PASS"
+    },
+    {
+      "clusters": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 35,
+        "status": "PASS"
+      },
+      "customer_month_seed_input_file_required": false,
+      "full_original_array_predictions_unchanged": true,
+      "model": "nlinear",
+      "monthly": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 84,
+        "status": "PASS"
+      },
+      "overall": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 7,
+        "status": "PASS"
+      },
+      "partition": "K5",
+      "status": "PASS"
+    },
+    {
+      "clusters": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 35,
+        "status": "PASS"
+      },
+      "customer_month_seed_input_file_required": false,
+      "full_original_array_predictions_unchanged": true,
+      "model": "tide",
+      "monthly": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 84,
+        "status": "PASS"
+      },
+      "overall": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 7,
+        "status": "PASS"
+      },
+      "partition": "K5",
+      "status": "PASS"
+    },
+    {
+      "clusters": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 35,
+        "status": "PASS"
+      },
+      "customer_month_seed_input_file_required": false,
+      "full_original_array_predictions_unchanged": true,
+      "model": "tsmixer",
+      "monthly": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 84,
+        "status": "PASS"
+      },
+      "overall": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 7,
+        "status": "PASS"
+      },
+      "partition": "K5",
+      "status": "PASS"
+    },
+    {
+      "clusters": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 35,
+        "status": "PASS"
+      },
+      "customer_month_seed_input_file_required": false,
+      "full_original_array_predictions_unchanged": true,
+      "model": "itransformer",
+      "monthly": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 84,
+        "status": "PASS"
+      },
+      "overall": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 7,
+        "status": "PASS"
+      },
+      "partition": "K5",
+      "status": "PASS"
+    },
+    {
+      "clusters": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 35,
+        "status": "PASS"
+      },
+      "customer_month_seed_input_file_required": false,
+      "full_original_array_predictions_unchanged": true,
+      "model": "patchtst",
+      "monthly": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 84,
+        "status": "PASS"
+      },
+      "overall": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 7,
+        "status": "PASS"
+      },
+      "partition": "K5",
+      "status": "PASS"
+    },
+    {
+      "clusters": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 35,
+        "status": "PASS"
+      },
+      "customer_month_seed_input_file_required": false,
+      "full_original_array_predictions_unchanged": true,
+      "model": "nbeats",
+      "monthly": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 84,
+        "status": "PASS"
+      },
+      "overall": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 7,
+        "status": "PASS"
+      },
+      "partition": "K5",
+      "status": "PASS"
+    },
+    {
+      "clusters": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 35,
+        "status": "PASS"
+      },
+      "customer_month_seed_input_file_required": false,
+      "full_original_array_predictions_unchanged": true,
+      "model": "nhits",
+      "monthly": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 84,
+        "status": "PASS"
+      },
+      "overall": {
+        "maximum_absolute_difference": 0.0,
+        "rows": 7,
+        "status": "PASS"
+      },
+      "partition": "K5",
+      "status": "PASS"
+    }
+  ],
+  "original_customers": 153,
+  "original_keys_targets_and_dtypes_checked_in_consumption_evidence": true,
+  "prediction_clipping": false,
+  "same_count_only_check": false,
+  "schema": "JEET_SIZE1_SUPPORT_AUDIT_V1",
+  "status": "PASS",
+  "support_check_scope_on_partial": "Only committed units are verified; failed or absent units are not represented as checked.",
+  "support_reduced": false,
+  "zero_targets_removed": false
+}

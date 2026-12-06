@@ -1,0 +1,83 @@
+[JEET R1 / EWELD B 전담 후속 작업 / 2026-12-05]
+
+작업명: 완료 K3 결과의 무학습 오차 진단 및 Spectral K5 보충 비교 도구 준비
+단일 산출물: JEET_R1_EWELD_DIAGNOSTIC_AND_K5_SUPPLEMENT_TOOLS_V1.zip
+
+1. 현재 상태와 목적
+
+Master는 최종 K3 8모델·3 seed 실행 결과를 포함된 기록/수치표 범위에서 수용했다. 원 결과 ZIP은 74,487,768 bytes, SHA256 94bc9e05eec711ecba5ba460e2d9ab22f70df5fce40b463b3787e1a3594ab9fe, execution_fingerprint 826ed2c65a037a1f92bd70211f02b73f17e9a20931861410b53132cb3414fd94다. 240 fit/DEV 240/TEST 240/cal 48/평가 64가 완료됐고 강제 재학습을 요구할 오류는 없었다.
+
+사용자는 시간 여유가 있어 K5 또는 다른 군집 방법의 보충 비교를 검토 요청했다. Master의 첫 권고는 현재 K3 보존 + 기존 예측 오차 진단 + Spectral K5 보충이다. 이 프롬프트는 그 권고를 실행 가능한 도구로 준비하는 작업이다. 이 채팅에서 사용자 PC의 새 학습을 자동 실행하거나 K3 결과를 교체하지 않는다.
+
+최신 Master의 원고 구성 권고는 KEPCO 주 실험 유지 + 외부 검증 절 + 종합 토의다. 과거 첨부 파일의 “원고 구성 검토 보류” 문장을 최신 상태로 되돌리지 않는다.
+
+2. 입력과 현재 소스
+
+- 이번 Master 검토 패키지, 현재 최종 원 결과 ZIP, 최종 전담 검토 ZIP을 읽는다.
+- 기존 B 채팅의 실제 현행 소스/설치 도구와 사용자 PC 경로 D:\jeet_eweld, 가상환경 D:\jeet_eweld\eweld\.venv_paper310\Scripts\python.exe를 현재 기록과 대조한다. 과거 C:\Users 경로를 자동 강제하지 않는다.
+- 기존 동작하는 프로그램을 확장한다. compact 원 결과는 checkpoint·prediction arrays·전체 공통 소스를 포함하지 않으므로 그것만으로 완전한 재개 프로그램을 복원했다고 하지 않는다. 필수 실행 소스가 없을 때는 이미 검토 가능한 계획·입력 목록을 완성하고 정확히 없는 소스만 명시한다.
+- 저장 Spectral K5 군집 seed 42 배정은 156개, 41/41/36/18/20이다. 실제 배정 CSV와 preparation을 연결해 입력으로 사용한다. TEST 성능을 보고 새 K/seed를 탐색하지 않는다.
+
+3. 산출 도구 구조
+
+한 ZIP 안에 두 독립 작업을 제공한다.
+A) NOFIT_DIAGNOSTIC: 현재 K3의 기존 예측·target을 읽는 오차 진단.
+B) K5_SUPPLEMENT: 현재 K3와 공통 조건을 유지한 새 K5 run의 계획·학습·DEV 보정·평가·재개·취합.
+
+A와 B는 별개 명령으로 실행할 수 있어야 한다. 진단 작업 실행이 자동으로 학습을 시작해서는 안 된다. 진단에서 실제 데이터/평가 오류가 확인되면 영향 범위와 교정안을 먼저 보고한다. 오류가 없고 단순 성능 차이라면 현재 K3 수용을 취소하지 않는다. B의 필수 입력이 준비돼 있다면 진단 결과를 기다리는 새 중간 승인 절차를 만들 필요는 없다.
+
+PowerShell 진입점과 실제 명령을 제공한다. 기존 Preflight/Plan/Run/Resume/Collect 등의 정확한 이름을 현행 코드에서 확인해 문서화하고 없는 명령을 추정하지 않는다. 기존 GPU 병행 운영 승인과 동일 작업공간 중복 쓰기 보호를 보존한다. 타 프로젝트가 동시에 실행됐다는 사실은 실측 없이 주장하지 않는다.
+
+4. A: 무학습 진단의 정확한 범위
+
+- 현재 완료 run의 기존 prediction bank·target·24h/168h seasonal donor를 streaming/chunk 방식으로 읽는다. fit/predict 0, 원값 변경 0으로 기록한다. 원 배열이 없으면 정확히 필요한 캐시 경로를 보고하고 자동 재학습하지 않는다.
+- 신경망 64출력과 naive가 같은 key/support에서 정의됐는지 확인한다. 공식 metric은 고객별 seed 지표 평균 → 고객 동일 가중 평균이다.
+- sMAPE는 200*abs(y-yhat)/(abs(y)+abs(yhat)), 분모 0이면 0. 실제 코드와 일치 여부를 확인한다. clipping/epsilon 교체/고객 제거는 이번 범위 아니다.
+- target 구간은 정확한 0, 음수, 작은 양수, 그 외 양수로 한다. 작은 양수 기준은 각 고객 TRAIN 양수값의 P10으로 고정하고 기준을 저장한다. TRAIN 양수가 없으면 임계값 null과 해당 구간 N/A를 명시하고 TEST로 임계값을 만들지 않는다. 이 구간은 설명용이며 학습·평가 대상을 바꾸지 않는다.
+- 예측 부호(음수/0/양수)를 교차 분해한다. 제공 음수/0을 오류·휴업·계측 결손으로 임의 판정하지 않는다.
+- MAE와 sMAPE의 전체 지표에 대한 각 구간 기여를 원 고객·seed·target 수 분모로 계산해 합이 원 153고객 지표로 돌아오게 한다. 구간 내 평균과 전체 기여를 별도 열로 표기한다. RMSE의 구간별 제곱근을 합산해 원 RMSE라고 하지 않는다.
+- 24h naive MAE 0인 4개 고객(U89/U117/U121/U209)은 원 target 기록을 확인해 상수/0/기타를 사실대로 기술한다. Master 표의 단순 4고객 기여 분해를 원 target 확인과 혼동하지 않는다.
+- TSMixer의 실제 Global/Hierarchical 동일성, lambda 0, 전이 가능 numel 비율을 요약한다. 원인 증명 없이 부분 전이를 성능 저하의 유일 원인이라고 쓰지 않는다.
+- 월별 support 변화와 seed별 예외를 보존한다. 기존 월별 표를 재사용하고 이미 완료 집계의 전면 재감사를 새 선행조건으로 추가하지 않는다.
+
+반환 표 예: DIAGNOSTIC_TARGET_PREDICTION_BINS.csv, SMAPE_MAE_CONTRIBUTION.csv, NAIVE_PERFECT_CUSTOMER_FACTS.csv, TSMIXER_TRANSFER_AND_SHRINKAGE.csv, DIAGNOSTIC_REPORT_KO.md. 기존 고객 수와 예측을 바꾸지 않은 검산을 포함한다.
+
+5. B: Spectral K5 보충의 고정 계약
+
+- 기준 K3는 현재 완료 run으로 보존하고 별도 K5 runID/fingerprint를 발행한다. 원 payload·계수·상태를 수정하지 않는다.
+- 데이터: pretest 156, TRAIN 2018–2019, MONITOR 2020H1, DEV 2020H2, TEST 2021. H504/예측 24h/stride 24h, 기존 kWh 4구간 합, 95% history(479/504), 완전 target 24h, released-value mask, signed/zero 보존, masked_no_imputation을 그대로 사용한다.
+- 군집: 저장 Spectral K5 seed 42 배정 41/41/36/18/20. 최소 20은 warning이고 18개 자동 제외/자동 K3 복귀/추가 승인 조건을 만들지 않는다. 실제 창·형상·전이 호환성·유한 출력으로 실행 가능성을 판단한다.
+- 모델: DLinear/NLinear/TiDE/TSMixer/iTransformer/PatchTST/NBEATS/NHITS. 학습 seed 42/123/777.
+- 출력: Global, Scratch, FT raw/fixed/hier, L2-SP raw/fixed/hier. Fixed/Hier는 별도 신경망 fit 아니다.
+- 현재 K3 동결 모델별 cap/alpha/lr/batch/scaler/학습 샘플링/scheduler/val_check/patience/best checkpoint 정책을 유지한다. 과거 B3 batch는 현재 8모델 batch와 다르므로 B3 설정을 섞지 않는다.
+- 실제 K5 각 군집의 Scratch/FT/L2 local을 새로 학습한다. K3 local weight를 label만 바꿔 재사용하지 않는다.
+- 같은 모델 seed의 Global 24개는 TRAIN/MONITOR 값·mask·창·대상 순서·형상·scaler·모델/seed/학습 설정·best weight identity 및 예측 키가 호환되면 재사용한다. 전체 run fingerprint가 K 때문에 달라진다는 이유로 무조건 재학습하지 않고, 생성 계보와 재사용 의존성을 분리해 기록한다. 소스상 재사용이 불가하면 정확한 이유·추가 24 fit 비용을 밝힌다.
+- FT/L2는 각각 자신의 K5 DEV 예측으로 계수를 보정한다. K3 lambda 복사 금지. n0=75 등 현재 식을 유지하고 n은 실제 local 학습 대상 수 41/41/36/18/20이다. 시험 평가 고객 수/창 수로 바꾸지 않는다.
+- TSMixer의 새 local 형상과 전이 가능 numel 비율, 부분 초기화, 학습 완료를 기록한다. K3의 비율을 K5에 복사하지 않는다.
+- 동일 품질 규칙의 공통 153 TEST 대상/키를 기준으로 K3/K5를 비교한다. 새 모델 실패는 coverage/실패 행으로 보존하고 불리한 대상만 제외하지 않는다. 예상 적격 집합이 달라지면 값을 강제로 맞추지 말고 원인을 설명한다.
+- TEST 2021은 이미 봤으므로 사후 민감도다. K5의 좋고 나쁨에 따라 기존 K3 주 결과를 교체하지 않는다.
+
+6. 계산량과 운용 계획
+
+K5 총 384상태=Global 24+local 360. Global 재사용이 되면 새 학습 360개다. 기존 K3와 총 상태 차이 144개만 학습하면 된다고 하지 않는다. calibration은 8모델×2전이 방식×5군집=80셀, 최종 요약 64행, seed 요약 192행, 군집 요약 320행이 예상된다. 평가 유효 범위를 명시한다.
+
+현재 K3의 Global 학습 wall 1.131350 h/local 4.863055 h다. K5 local 단순 계획치는 8.105092 h지만 추론·보정·취합·export·대기·crash tail을 제외하고 군집/early stop/GPU 경쟁에 따라 달라진다. 대표 작업 실측으로 Plan을 갱신한다. 과거 B3의 시간이나 2,000 step 일괄 시간을 적용하지 않는다.
+
+3 seed는 reliability 비교를 위해 유지한다. 한 seed 기술 점검은 가능하지만 본 3 seed 결과로 표시하지 않는다. 자원상 모델 축소가 필요하면 수행 전 대상·선정 이유·제한을 정리하고 사례 분석으로 표시한다. TEST 성능 순서로 좋은 모델만 남기지 않는다.
+
+7. 수집 및 비교
+
+- SUMMARY64/CUSTOMER/CUSTOMER_SEED/SEED/CLUSTER/MONTH, 24h/168h naive, 계수 80셀, fit cost, best/end/cap, source/reuse/scope 기록을 수집한다.
+- K3/K5의 고객별 paired 평균 차이, relative gain, negative/severe/tie, 각 군집 n/size/λ, Raw→Fixed→Hier를 같은 정의로 비교한다. 평균 정확도와 위험의 기여를 구분한다.
+- 전체 K5 결과는 모두 보존한다. 이번 도구 제작에서 새 CI/p나 과거 B3 통계값 이식을 자동 추가하지 않는다. 통계적 유의성 문구를 쓰려면 별도 고정 분석 명세가 필요하다.
+- 결과 ZIP에 원본 대형 target/prediction을 전부 넣을 필요는 없지만, 포함/미포함 목록·완료 수·hash·동일 키 검산·명령 로그를 남긴다. 실행 package와 결과 package의 역할을 구분한다.
+
+8. 범위 제한과 다음 판단
+
+이번 첫 추가 축은 Spectral K5다. row-z K3와 모든 대체 기법 K5, cap/alpha/n0 grid는 자동 실행 범위가 아니다. 방법 의존성이 우선으로 변경되면 같은 K3에서 row-z K-means 한 개를 선택하는 별도 계약으로 분리할 수 있다. K와 방법 동시 변경을 한 요인 효과라고 하지 않는다.
+
+standalone B5는 보류 유지다. cap 도달을 현재 결과 무효 조건으로 삼지 않는다. 무학습 진단은 설명을 위한 것이고 성능을 유리하게 고치는 것이 아니다. 실제 오류 발견 시 그 영향 범위를 정확히 보고한다.
+
+9. 최종 반환
+
+도구 ZIP 하나만 생성한다. ZIP 안에 READ_ME_KO, 명령 참조, 사전 계획/재사용 정책, 두 작업의 별도 진입점, 설치/재개/취합 절차와 가벼운 의미 있는 검증을 포함한다. 실행하지 않은 실제 예측 결과는 완료라고 쓰지 않는다. 사용자가 누락 없이 복사·실행할 수 있도록 현재 원 작업폴더를 기준으로 명령을 정확히 제시한다.

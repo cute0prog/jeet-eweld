@@ -1,0 +1,44 @@
+{
+  "schema": "JEET_EWELD_MASTER_CLUSTER_DECISION_V1",
+  "decided_at_kst": "2026-12-05T09:37:16+09:00",
+  "status": "K3_CONFIRMED_NEXT_TOOL_PREPARATION_AUTHORIZED",
+  "selected_method": "spectral_nearest_neighbors",
+  "selected_partition": "existing_spectral_k3",
+  "selected_k": 3,
+  "representative_cluster_seed": 42,
+  "cluster_sizes_label_order": [
+    66,
+    48,
+    42
+  ],
+  "pretest_cohort_n": 156,
+  "selected_membership_sha256": "80a6c44cafee2a737a6a3ae3e768d1e382c28c8eada0c0e96850064faf6d0bec",
+  "partition_fingerprint": "6ed65f67cfbc79d0ee8390a20e1ffe3fa3816e077bc0433fce937af482f30d9c",
+  "minimum_cluster_policy": {
+    "warning_threshold": 20,
+    "hard_gate": false,
+    "selected_actual_minimum": 42,
+    "minimum18_exception_approval_required": false,
+    "new_universal_hard_floor": null
+  },
+  "reasons": [
+    "Existing balanced partition and adequate separation in the declared W168 geometry",
+    "Continuity with prior K3 pilot, without assuming automatic artifact reuse",
+    "No new evidence of K5 predictive benefit",
+    "Prioritize complete eight-model comparison under the available time budget"
+  ],
+  "not_claimed": [
+    "K3 is universally optimal",
+    "K5 n18 is infeasible",
+    "K3 forecasts outperform K5",
+    "Three clustering methods have demonstrated external forecasting robustness"
+  ],
+  "k5_role": "Retain structure comparison evidence; no mandatory K5 forecasting run in current extension",
+  "VEA_decision_preserved": "spectral_nn_k05 cluster seed42; existing S300/S600 policy unchanged",
+  "B5_standalone": "PAUSED_BY_USER; bounded budget diagnosis integrated into eight-model work",
+  "historical_files_unchanged": true,
+  "old_pending_and_hard20_rules_superseded_for_next_execution": true,
+  "partition_refit_or_activation_by_master": false,
+  "new_training_or_inference_by_master": false,
+  "manuscript_structure_decision": "DEFERRED_BY_USER_TO_LATER_MESSAGE"
+}

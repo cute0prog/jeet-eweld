@@ -1,0 +1,90 @@
+{
+  "scope": "Attached source identities; source bytes remain separately attached. Previous B3 native ID and original source identity are in evidence/B3_VS_CURRENT_DLINEAR_CONTEXT.json.",
+  "attachments": [
+    {
+      "file": "ARCHIVE_AUDIT.json",
+      "bytes": 37428,
+      "sha256": "1bd313bfe5fad0bbf61af7515bff18e085ead719b48d5aca23a76dfae0e9cadc"
+    },
+    {
+      "file": "ARCHIVE_AUDIT_KO.md",
+      "bytes": 8341,
+      "sha256": "3c72d2004453a058e8de91cbc5ff9790eda10f98b2512ee17df7d2503682dd94"
+    },
+    {
+      "file": "CALIBRATION_TEST_TRADEOFFS_16.csv",
+      "bytes": 7921,
+      "sha256": "904a41bae57cdcd34d2c5d90d7e258196eeaf85005d66e8fa6265b8478aa5093"
+    },
+    {
+      "file": "EWELD_K3_MASTER_REVIEW_KO (1).md",
+      "bytes": 13461,
+      "sha256": "3007256150fea58274948e4c218b65217ffc8a5e95e70b93de914fd23b5a0615"
+    },
+    {
+      "file": "EWELD_K3_MASTER_REVIEW_KO (2).md",
+      "bytes": 13461,
+      "sha256": "3007256150fea58274948e4c218b65217ffc8a5e95e70b93de914fd23b5a0615"
+    },
+    {
+      "file": "JEET_EWELD_K3_8MODEL_FINAL_REVIEW_20261205_V1(1).zip",
+      "bytes": 6488715,
+      "sha256": "cca276b83a86a93d06cb99d908e65c4f351cf99ec737e98525fe8f10f4291433"
+    },
+    {
+      "file": "JEET_EWELD_K3_8MODEL_FINAL_REVIEW_20261205_V1_MAIN_HANDOFF_KO(1).md",
+      "bytes": 34903,
+      "sha256": "9ea1abc01e0fe90c2fd12494e8beb4d54dc75f389305274dd02035e426e77142"
+    },
+    {
+      "file": "JEET_R1_EWELD_K3_8MODEL_RESULT_20261205T115643895227Z_2e4dd70f29(1).zip",
+      "bytes": 74487768,
+      "sha256": "94bc9e05eec711ecba5ba460e2d9ab22f70df5fce40b463b3787e1a3594ab9fe"
+    },
+    {
+      "file": "JEET_R1_EWELD_K3_8MODEL_RESULT_20261205T115643895227Z_2e4dd70f29.receipt(1).json",
+      "bytes": 2380,
+      "sha256": "0f55bbe0c91bf39ddf47b432365a68c8f78c78b3d0ce420ddef3f11af9429489"
+    },
+    {
+      "file": "JEET_R1_EWELD_K3_8MODEL_RESULT_20261205T115643895227Z_2e4dd70f29.zip(1).sha256",
+      "bytes": 135,
+      "sha256": "ee492de2eb36dba0b7259107d55df07035ac45022fbff3911053598880653b42"
+    },
+    {
+      "file": "MODEL_BUDGET_8_REVIEW.csv",
+      "bytes": 1182,
+      "sha256": "8a6e2a357d707bc2f58a90ccd8aab8d6ec8fe778ef3288b638eeb8c5ce92f51a"
+    },
+    {
+      "file": "MONTH_SUPPORT.csv",
+      "bytes": 240,
+      "sha256": "373ac20fbbf1105ec47f045cbd6cfce9ead268d0e7b779a7385bb606a4cf44a8"
+    },
+    {
+      "file": "NUMERIC_REVIEW.json",
+      "bytes": 13065,
+      "sha256": "488a3e5c152791db7e6acebf40e5823afd8a797354ac3c690183ad93be29aa62"
+    },
+    {
+      "file": "PAIRED_BASELINE_COMPARISON.csv",
+      "bytes": 24095,
+      "sha256": "b058a86448065d1627579134aa38c68c499f06183089b3593fac1ca79baa33b7"
+    },
+    {
+      "file": "REPORT_KO.md",
+      "bytes": 14080,
+      "sha256": "ea76f0830138711bb9c863571780c2b97d0f5a5bc572a68e593eacdeefa965a1"
+    },
+    {
+      "file": "RESULTS_64_WITH_AGGREGATE_MAE_REDUCTION.csv",
+      "bytes": 26916,
+      "sha256": "a9ddc85d5865f8880b04e73584b2f9f5cb0a516488302762d4eca3fa5057c672"
+    },
+    {
+      "file": "SEASONAL_SUMMARY.csv",
+      "bytes": 3796,
+      "sha256": "2e981183becb2009c2e1fa28e029f777d98db41fd4c14ad672e0204d362d3f34"
+    }
+  ]
+}

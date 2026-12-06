@@ -1,0 +1,616 @@
+{
+  "status": "CAPTURED",
+  "files": [
+    {
+      "path": ".local/CURRENT_PREPARATION.json",
+      "bytes": 4235,
+      "sha256": "020f941a2e480bcba8cadb01b36e0fa7d3a3f38965ab7967c38309fa0975b6e7"
+    },
+    {
+      "path": "eweld/code/jeet_cluster_review/__init__.py",
+      "bytes": 96,
+      "sha256": "a0fe4a5533c954a11d0e8f5e83698d48e43873ea970aff238466f52328ed37fc"
+    },
+    {
+      "path": "eweld/code/jeet_cluster_review/cli.py",
+      "bytes": 24133,
+      "sha256": "cbe751e4beff53751213e497c544317e17f618c538447a4f1aaba3395a0bfe99"
+    },
+    {
+      "path": "eweld/code/jeet_cluster_review/compute.py",
+      "bytes": 27799,
+      "sha256": "2e61d131b67e78c0e4df0f513b33e5e851bb443cf5ff8d6436d6ecb68e45b1ec"
+    },
+    {
+      "path": "eweld/code/jeet_cluster_review/inputs.py",
+      "bytes": 27000,
+      "sha256": "f4c3943d39393022e4434b6c4992d09e190a6437f46a1e0f941ea0e027ed0948"
+    },
+    {
+      "path": "eweld/code/jeet_cluster_review/reporting.py",
+      "bytes": 14705,
+      "sha256": "e718284d11546c25995203eb9a88b37d1cf2513e7d43159bb8c4e0691c5f50f0"
+    },
+    {
+      "path": "eweld/code/jeet_forecast_v1/__init__.py",
+      "bytes": 131,
+      "sha256": "fd86146691c9fb37aa8e5311cbb550b17accc262b6a780588b0e093624cdf7db"
+    },
+    {
+      "path": "eweld/code/jeet_forecast_v1/audit.py",
+      "bytes": 9745,
+      "sha256": "970aa1443ba8ef2bdbf49f67d683e55d69a136518bda5962d1339c95d8afc0de"
+    },
+    {
+      "path": "eweld/code/jeet_forecast_v1/cli.py",
+      "bytes": 8689,
+      "sha256": "5f0bfe63d32e8409de551248c5b81a84188c58d706f50693bf38d692803b1638"
+    },
+    {
+      "path": "eweld/code/jeet_forecast_v1/common.py",
+      "bytes": 4343,
+      "sha256": "20d49ba3c7fb38cbaf026e1323247c5fbd4408ea11985288e99f4bfcd0e68ac4"
+    },
+    {
+      "path": "eweld/code/jeet_forecast_v1/coordinator.py",
+      "bytes": 40780,
+      "sha256": "bed3217dc3574585b25288d75181a1d27770b36121fe4746346b4d6b5eafe421"
+    },
+    {
+      "path": "eweld/code/jeet_forecast_v1/data.py",
+      "bytes": 18567,
+      "sha256": "61bddd24c3d2a019ea308bdbb5d17b6cee17bfadcc6adafd3c69747fa89d333c"
+    },
+    {
+      "path": "eweld/code/jeet_forecast_v1/evaluation.py",
+      "bytes": 26050,
+      "sha256": "a8deb490718a6b71409bfc688d73b474b4a9c6a6aa135e3fdc0ea8a837292167"
+    },
+    {
+      "path": "eweld/code/jeet_forecast_v1/predictions.py",
+      "bytes": 6984,
+      "sha256": "21e889922f035dd1164271bb80899a2c7d2d22ed43498c2ef04ae3ea773df75d"
+    },
+    {
+      "path": "eweld/code/jeet_forecast_v1/protocol.py",
+      "bytes": 29779,
+      "sha256": "922ffb6e38d181da4c9bfce32cd7a051f51840f69bfa09359a5350de8a358579"
+    },
+    {
+      "path": "eweld/code/jeet_forecast_v1/reporting.py",
+      "bytes": 31921,
+      "sha256": "555b6de0260c4c51dc6d3933e67db034114627a33b9fab7a77ee9eeb8c31b197"
+    },
+    {
+      "path": "eweld/code/jeet_forecast_v1/reuse.py",
+      "bytes": 8333,
+      "sha256": "13a43797a24f7b514f9e0e4a4d74a5a098ee5a3fea05a202055fe4429dbf2572"
+    },
+    {
+      "path": "eweld/code/jeet_forecast_v1/runtime.py",
+      "bytes": 114854,
+      "sha256": "c27fe40fd5c668a33b556a0f2bd737f7cf6c84eec696fc87523fa9ec81cfc6d6"
+    },
+    {
+      "path": "eweld/code/jeet_forecast_v1/statistics.py",
+      "bytes": 46357,
+      "sha256": "e55a5600ea20e02c31d03678911ce5aaea6b28753279a5c777324a0b8a573f37"
+    },
+    {
+      "path": "eweld/code/jeet_forecast_v1/transfer.py",
+      "bytes": 43817,
+      "sha256": "7d2630bbdfc669c85c55f3c3205aef1257aec6c10122351917410ad095eb8750"
+    },
+    {
+      "path": "eweld/code/jeet_forecast_v1/vendor/jeet_original/config/stage07_adaptive_global.json",
+      "bytes": 4931,
+      "sha256": "edc8ec4008a89b41f7423ede8f563d84a3b815102c313054657290427afdbc86"
+    },
+    {
+      "path": "eweld/code/jeet_forecast_v1/vendor/jeet_original/config/stage08_adaptation_shrinkage.json",
+      "bytes": 18283,
+      "sha256": "e185c1e7bf8a2320decc8a209794d10ab5d55e4482a66bd2a986b54a23687353"
+    },
+    {
+      "path": "eweld/code/jeet_forecast_v1/vendor/jeet_original/src/jeet_final/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "eweld/code/jeet_forecast_v1/vendor/jeet_original/src/jeet_final/stage07_adaptive_global.py",
+      "bytes": 58768,
+      "sha256": "af3669c9fc5c708d0dd584da3f3ef13ea117b5abeea7f1addd71892857de8410"
+    },
+    {
+      "path": "eweld/code/jeet_forecast_v1/vendor/jeet_original/src/jeet_final/stage08_adaptation_shrinkage.py",
+      "bytes": 40016,
+      "sha256": "0b01be4c7db58511cbde739c893f12adfb9d3ddceecf699aedf3b0948601114d"
+    },
+    {
+      "path": "eweld/code/jeet_forecast_v1/vendor/jeet_original/stages/stage_08_training_worker.py",
+      "bytes": 56540,
+      "sha256": "a194e86c1663e3bb2dc9234006df78f25fe7e3ddfb08b3f27a7cbdb7b20d9f21"
+    },
+    {
+      "path": "eweld/code/jeet_forecast_v1/worker.py",
+      "bytes": 4713,
+      "sha256": "73d24203bd80afa15559ae919f644d4481551b54f8afbb4e2868e68420d6dd4b"
+    },
+    {
+      "path": "eweld/code/jeet_portable/common.py",
+      "bytes": 14544,
+      "sha256": "c482c7e957dd52cecc283ec6857327ad77f6d38cee083d6e17bdfc6ebf62056e"
+    },
+    {
+      "path": "eweld/code/jeet_portable/gpu_observer.py",
+      "bytes": 11728,
+      "sha256": "f6fb9f6d38409d83e517cc85d4e51031a4446fe581379a9f4db7759c05bdab8c"
+    },
+    {
+      "path": "eweld/code/vendor/jeet_stage06e/k5_partition_bank.py",
+      "bytes": 61076,
+      "sha256": "408a1572ade3a3909f169e8b08e6959ca429f2ce14b5b4d6e0dc9925ce3b2987"
+    },
+    {
+      "path": "eweld/configs/CLUSTER_COMPARE_V1.json",
+      "bytes": 3265,
+      "sha256": "1aa6cfe7df80193238922101a23dd6395f5d1e82d7ab465702042caf619e9e62"
+    },
+    {
+      "path": "eweld/configs/CLUSTER_COMPARE_V1_SOURCE_MANIFEST.json",
+      "bytes": 2218,
+      "sha256": "c6b880180e12610d6be9b9222440d796210c539a10720c62a1afb9af59f94e15"
+    },
+    {
+      "path": "eweld/configs/forecast_k3_8model_v1/EXECUTION_CONTRACT_TEMPLATE.json",
+      "bytes": 13290,
+      "sha256": "8e2720e1a05247faa6c3c498f90bdf72854e3d69438a03e7c108e56b2726017d"
+    },
+    {
+      "path": "eweld/configs/forecast_k3_8model_v1/ORIGINAL_SOURCE_MANIFEST.json",
+      "bytes": 1153,
+      "sha256": "f391357c7b8aa9bfe9abe2f420b306e104ba88b9eb4f64b42d48737a77a89120"
+    },
+    {
+      "path": "eweld/configs/forecast_k3_8model_v1/authority/EWELD_K3_8MODEL_EXPERIMENT_CONTRACT.json",
+      "bytes": 13470,
+      "sha256": "78d62751408cb0f4bbc9ec3923b680202e6e2caff607231c96cf52e05ef6137a"
+    },
+    {
+      "path": "eweld/configs/forecast_k3_8model_v1/authority/EWELD_K3_MASTER_DECISION.json",
+      "bytes": 1917,
+      "sha256": "bd5a6410af7b95c4dc4295a0901d2efaf41a40564f5c31bf0d5186b717910d8b"
+    },
+    {
+      "path": "eweld/configs/forecast_k3_8model_v1/authority/EWELD_K3_MASTER_REVIEW_KO.md",
+      "bytes": 13461,
+      "sha256": "3007256150fea58274948e4c218b65217ffc8a5e95e70b93de914fd23b5a0615"
+    },
+    {
+      "path": "eweld/configs/forecast_k3_8model_v1/authority/PROMPT_EWELD_8MODEL_K3_NEXT_TOOLS_20261205_V1.txt",
+      "bytes": 18076,
+      "sha256": "0686a5c90b6b81ccdc2031006aeebf8963d9dda8f9d648f7c38b89852619638a"
+    },
+    {
+      "path": "eweld/configs/forecast_k3_8model_v1/authority/SOURCE_IDENTITIES.json",
+      "bytes": 1486,
+      "sha256": "717436d483cef70bb42c07db44207a5f07ddf60199be9b39e2ce1d19467ae3e3"
+    },
+    {
+      "path": "eweld/configs/source_reference/stage06e_k5_partition_bank.json",
+      "bytes": 4378,
+      "sha256": "c9fb13fb67c9a69d49082b96a32b1e50a326db8c81778ef23ab857556a2c5479"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/EXECUTION_AUDIT.json",
+      "bytes": 80803,
+      "sha256": "56f7b05b26d4df551a74b8a40112cafa0426afb38109c4615e92e7230d0c3b9d"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/EXECUTION_CONTRACT.json",
+      "bytes": 77230,
+      "sha256": "22d8c8e6bcffc7c673477300ba08f049b87355118eb9866232e15ac80f1d3cd6"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/RUN_STATUS.json",
+      "bytes": 758,
+      "sha256": "2c2626bd399e2e7e2c619d6a1efea5512c39105314a00468eaa498db3ad5ba58"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/dlinear_seed123_global_all/FORECAST_JOB.json",
+      "bytes": 14856,
+      "sha256": "7b766e5d778ab4b19f619f1ebb4aa380c5d3b449973ab7050fa553ee620061a2"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/dlinear_seed123_global_all/best_state_identity.json",
+      "bytes": 280,
+      "sha256": "4986270533f43025da03556682c8b5e0cf69ebd1defede84cfd3b9e382cb85b6"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/dlinear_seed123_global_all/training_summary.json",
+      "bytes": 10975,
+      "sha256": "fad7c29fce80bdb4136ead538b82c8380b9b9a917df45d679f9fc45e600c6a1c"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/dlinear_seed42_global_all/FORECAST_JOB.json",
+      "bytes": 14854,
+      "sha256": "3f1f2d31a18fc32962ef0577fbd9a93bdaa0e2af56f4b4603d1d8f3144a5b71f"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/dlinear_seed42_global_all/best_state_identity.json",
+      "bytes": 281,
+      "sha256": "c9d990bff0b7d0ab2c64426c31afefd10921de94d089e3e1eb0676de11fda7bf"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/dlinear_seed42_global_all/training_summary.json",
+      "bytes": 10974,
+      "sha256": "512485fba68cabc072bf8dcc79cb8592ca3019aea8f9b6f47fa2a13060ae6b31"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/dlinear_seed777_global_all/FORECAST_JOB.json",
+      "bytes": 14856,
+      "sha256": "fcd3d1f4edfc8e2db6de27d02c648094bb41c62244a713ecfe068a65e7d6778a"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/dlinear_seed777_global_all/best_state_identity.json",
+      "bytes": 281,
+      "sha256": "26b4c8ee20661d223b129dd78b0150a5bb6f4b7b646f9576c89862fd735533c8"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/dlinear_seed777_global_all/training_summary.json",
+      "bytes": 10952,
+      "sha256": "9292b8e6b8902750f0d05b0d8d7b388d72d4a9fac7dc94150b58ff3847698356"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/itransformer_seed123_global_all/FORECAST_JOB.json",
+      "bytes": 15375,
+      "sha256": "48ee37fc552a3290b31a69d27a00d4e615f85e05b9f9164427dbbdfd14afa5b4"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/itransformer_seed123_global_all/best_state_identity.json",
+      "bytes": 280,
+      "sha256": "20d987cf5eea02b138d8d38b10daae573ced4a6a7adec23f90ded880c6ea2a60"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/itransformer_seed123_global_all/training_summary.json",
+      "bytes": 10998,
+      "sha256": "b3f083af0b7f5be08f48836fd74cac705dda705bc0ab1fbd066d9c736e099cb1"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/itransformer_seed42_global_all/FORECAST_JOB.json",
+      "bytes": 15373,
+      "sha256": "c2746fda08e3b36aec11a60035c55aa6a0a909702eeca564442fd8beeb0b0788"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/itransformer_seed42_global_all/best_state_identity.json",
+      "bytes": 281,
+      "sha256": "a14f147b4968f16d7af8aa1fe8e7af8f2e2c87ba648c6b6b1b3e8f727187e9d2"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/itransformer_seed42_global_all/training_summary.json",
+      "bytes": 10968,
+      "sha256": "a83665696db23ec616b2df5dd5d1d0c01d9530c8edcaf4a16a5cc78314a0eb18"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/itransformer_seed777_global_all/FORECAST_JOB.json",
+      "bytes": 15375,
+      "sha256": "28b324049ad5015fd28163ddf677a17e71f718225b7ea60a7d5b872d2ff98f92"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/itransformer_seed777_global_all/best_state_identity.json",
+      "bytes": 282,
+      "sha256": "df4b64400341179410c71d665623c282ba866e2af0a8ac21d50dad11eb8eae72"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/itransformer_seed777_global_all/training_summary.json",
+      "bytes": 10984,
+      "sha256": "46cf8323709d0dc076adbee42171cc71b4189e7f77c71b656295450148fc1a02"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/nbeats_seed123_global_all/FORECAST_JOB.json",
+      "bytes": 14853,
+      "sha256": "05aae996c0fce1729f744fef4da570e282caa984e3f8510aabc422470e1e8a1e"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/nbeats_seed123_global_all/best_state_identity.json",
+      "bytes": 281,
+      "sha256": "cbc7de3044ea92328a94f2cc3df50a515ad7d13ea38e478417e518874f316e46"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/nbeats_seed123_global_all/training_summary.json",
+      "bytes": 10972,
+      "sha256": "c463c3609b8f738d917a8e8d7c60b0cee435d693558e3a6d7bc283d4a301cc0f"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/nbeats_seed42_global_all/FORECAST_JOB.json",
+      "bytes": 14851,
+      "sha256": "10d24a0dc6074305546142df12a329219fd4927c82ad297cdb96f174a4e86c0e"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/nbeats_seed42_global_all/best_state_identity.json",
+      "bytes": 282,
+      "sha256": "e4a1ce9f414f3fa4bde96962c98a39e04b7daee101218800dd9c0069424137c2"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/nbeats_seed42_global_all/training_summary.json",
+      "bytes": 10977,
+      "sha256": "c0cfeb3c46cc9a957e99fcde98a06e8c9f15ee13efe22edb3a4ed5a4115d24e4"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/nbeats_seed777_global_all/FORECAST_JOB.json",
+      "bytes": 14853,
+      "sha256": "d9459ddf6c55d8efb8fe7e078c51e15c846fa5804025575704ffe7b2a32696a5"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/nbeats_seed777_global_all/best_state_identity.json",
+      "bytes": 281,
+      "sha256": "cfa8f301a5a41641de031f3cba24d6185a9bee901bd3b56a9eedacb065a4502d"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/nbeats_seed777_global_all/training_summary.json",
+      "bytes": 10966,
+      "sha256": "c200af43b9b7c209ee4041336c4ee39100bcd771254134c5781cb122a93295b6"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/nhits_seed123_global_all/FORECAST_JOB.json",
+      "bytes": 14851,
+      "sha256": "534e07291be9b537f66cfba1da10067a54fed02b2e34b65909e483f7608dfc7e"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/nhits_seed123_global_all/best_state_identity.json",
+      "bytes": 281,
+      "sha256": "5f78f9f1509f453458d77bd7a682db26b5394f2488615fc4d5247ce86188af69"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/nhits_seed123_global_all/training_summary.json",
+      "bytes": 10908,
+      "sha256": "b51f75974261f5f6f119edf93f44991347a5d40ab3814bd257d920463e17a835"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/nhits_seed42_global_all/FORECAST_JOB.json",
+      "bytes": 14849,
+      "sha256": "46fe3cb47788ec935c194058f72f82e9eb6c487f9a5e537967d5598351cadbfd"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/nhits_seed42_global_all/best_state_identity.json",
+      "bytes": 281,
+      "sha256": "910d289878aba0a076f9f1454ef2b0799d74ffc41ed03647a89099aab1952927"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/nhits_seed42_global_all/training_summary.json",
+      "bytes": 10972,
+      "sha256": "22cbb25dc07db60e06ca996e073d4cc4ae139e92df8136f518f4b103c7e405a6"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/nhits_seed777_global_all/FORECAST_JOB.json",
+      "bytes": 14851,
+      "sha256": "034b6c465a9d3adfb65390a012a796428baba997692ac52ba952e635620d89b2"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/nhits_seed777_global_all/best_state_identity.json",
+      "bytes": 281,
+      "sha256": "b01418b0d556473ec66cce94e4331a94b3f24b74fce15f7312f25cc832750b2c"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/nhits_seed777_global_all/training_summary.json",
+      "bytes": 10973,
+      "sha256": "69381e7cc2b3e314658eaf21031f656aeaa683adb4877e542a258a4b4052fee4"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/nlinear_seed123_global_all/FORECAST_JOB.json",
+      "bytes": 14856,
+      "sha256": "76f7520e1eb3ef78d8e1e4448eaa89add429eea0ced5f7d2fcaced8aed060e2b"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/nlinear_seed123_global_all/best_state_identity.json",
+      "bytes": 281,
+      "sha256": "bf93848fe3d1656a05959bdee1d38f1782c4b3eb97b9c354486704e9ff91e5c9"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/nlinear_seed123_global_all/training_summary.json",
+      "bytes": 10986,
+      "sha256": "1a1e605f5933884aaf91875ec7368fa625048ef012240bf47da8521b05b0f379"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/nlinear_seed42_global_all/FORECAST_JOB.json",
+      "bytes": 14854,
+      "sha256": "93f11a54999e0b2d6afff5deb71ceab451e0b2d4e7101927b1bcb53a8467af38"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/nlinear_seed42_global_all/best_state_identity.json",
+      "bytes": 281,
+      "sha256": "0e237d812dddd0d0df75c1190af19feaee253f46e421040664f54859f1c34887"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/nlinear_seed42_global_all/training_summary.json",
+      "bytes": 10941,
+      "sha256": "62ddc731933bb6e5d3316d03c6c6610d7b8330e5723384fe9436f475c4e02853"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/nlinear_seed777_global_all/FORECAST_JOB.json",
+      "bytes": 14856,
+      "sha256": "768ad461af8da9b427c847fb6b59c7b07bcea31aafa06806a19ce08b98bb4f5b"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/nlinear_seed777_global_all/best_state_identity.json",
+      "bytes": 282,
+      "sha256": "0755c7f840cb54cf429129dc43e63513cb63d82d5bdc9295033e00223a220eb0"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/nlinear_seed777_global_all/training_summary.json",
+      "bytes": 10957,
+      "sha256": "da48e89dacd275df9eec9e36928ed38b0f8d97a4d7591a096ca358f256caf242"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/patchtst_seed123_global_all/FORECAST_JOB.json",
+      "bytes": 14858,
+      "sha256": "efa5147d749ce127320b6ca26f8887ce3c4ae07e9bfc18828bea90199219c991"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/patchtst_seed123_global_all/best_state_identity.json",
+      "bytes": 281,
+      "sha256": "b3e51779a9a301d5308beaf83a371143c65732c8c6f1f4ab78bcb5d73d60a855"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/patchtst_seed123_global_all/training_summary.json",
+      "bytes": 10992,
+      "sha256": "2965a7d5eec22c92d469ed81f7288e28955f3cbf7f0cc6bd4d0313ff9df2ad08"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/patchtst_seed42_global_all/FORECAST_JOB.json",
+      "bytes": 14856,
+      "sha256": "eb89358d7f5ea16513541a76e673854befb9e2ec85769e91eea999e4b3760319"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/patchtst_seed42_global_all/best_state_identity.json",
+      "bytes": 281,
+      "sha256": "0f13d31cdcd21a1bfceea0735c627a25ab15908c671fff5a34260a3d4d55243b"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/patchtst_seed42_global_all/training_summary.json",
+      "bytes": 10998,
+      "sha256": "26f5aaab0d539cc838dd722693baa8bbecc7d2a67be59b8a444ab36f3ff65ca6"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/patchtst_seed777_global_all/FORECAST_JOB.json",
+      "bytes": 14858,
+      "sha256": "d6dc2e775630e77646f00d53dcd779ad70bbc9151a6bdf77420ed30c60e879da"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/patchtst_seed777_global_all/best_state_identity.json",
+      "bytes": 282,
+      "sha256": "b2317704f9f232c7a60ce2469356b86ee3d4b3367a6ddcf5f090469511e486a7"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/patchtst_seed777_global_all/training_summary.json",
+      "bytes": 10999,
+      "sha256": "81bfc0286405016134686a239f7a95c2257358fd545439d37d25c890d3480811"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/tide_seed123_global_all/FORECAST_JOB.json",
+      "bytes": 14850,
+      "sha256": "e074ff7176b40cb022a89e1f0b6b1e036e24955baddd43cec892efc3a2be1d6f"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/tide_seed123_global_all/best_state_identity.json",
+      "bytes": 282,
+      "sha256": "8ff787cd182dd44b6fe65cdfb74e6cf3e7a67d3772d9d8db834ae1a8acfb8288"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/tide_seed123_global_all/training_summary.json",
+      "bytes": 10985,
+      "sha256": "97e8805475249a1ccf67e7f526b31e36d86bd8d402ae1c5564c9d2be66fdbf55"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/tide_seed42_global_all/FORECAST_JOB.json",
+      "bytes": 14848,
+      "sha256": "bb5cf995644a20de47022d12a0ce3dc728f471f3164739f7d2ff7d3d56e3b04c"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/tide_seed42_global_all/best_state_identity.json",
+      "bytes": 282,
+      "sha256": "b131fc9a6166d38bdaa18d07e94183dec27ea77da880866883548b9d66a19275"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/tide_seed42_global_all/training_summary.json",
+      "bytes": 10984,
+      "sha256": "b74a50e2928029033ec4531b25a285ffbc9be263d041a444f053148b3bb951bd"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/tide_seed777_global_all/FORECAST_JOB.json",
+      "bytes": 14850,
+      "sha256": "0ba6a3defe91d9d31c8be1fe9f7ee7c3ef528af45b19bd081bcdb4cfa73c8857"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/tide_seed777_global_all/best_state_identity.json",
+      "bytes": 282,
+      "sha256": "154090fd8918dd808f14d28a4c770f0666a74095b1a000b8572013a845601722"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/tide_seed777_global_all/training_summary.json",
+      "bytes": 10964,
+      "sha256": "b1a20a72425434fd562f5af9a155b788e9d8f1921eb2cf2b242c4fdca638f256"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/tsmixer_seed123_global_all/FORECAST_JOB.json",
+      "bytes": 15365,
+      "sha256": "41f7a69855ade3c293adc2d6fa417546a9a0aad03164eb5d37a534d9b009b579"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/tsmixer_seed123_global_all/best_state_identity.json",
+      "bytes": 281,
+      "sha256": "622d3bddf73adc0ce22cd1df57b68ca376fa4b23d6097793e397a85a46c409c9"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/tsmixer_seed123_global_all/training_summary.json",
+      "bytes": 10931,
+      "sha256": "416d581885a264373cf661fa14e687482d578b9d95dcdec7da3b601c4ac74f48"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/tsmixer_seed42_global_all/FORECAST_JOB.json",
+      "bytes": 15363,
+      "sha256": "8db966f7d69ce8620a0e93bf5297a115ca0625769a852891f0895744978b35ae"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/tsmixer_seed42_global_all/best_state_identity.json",
+      "bytes": 280,
+      "sha256": "f514e8763b34279f626fdad188429b7b5bcea995e8d5fa462be5e87dfae27056"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/tsmixer_seed42_global_all/training_summary.json",
+      "bytes": 10945,
+      "sha256": "407f8b619100d0069a06825a7f8d87dcb62779b5f3f545371cd5ae020ba38c18"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/tsmixer_seed777_global_all/FORECAST_JOB.json",
+      "bytes": 15365,
+      "sha256": "3251ca3908a8b82dd8b7bcb5c88f9854e57b829925622beae37848246e9c5efc"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/tsmixer_seed777_global_all/best_state_identity.json",
+      "bytes": 280,
+      "sha256": "6baea7ee9e752e3cf13c094ccd53ba1c5b247f54a082bb4b711175381b5e580b"
+    },
+    {
+      "path": "eweld/results/forecast_k3_8model_v1/runs/main_v1_826ed2c65a037a1f92bd7021/jobs/tsmixer_seed777_global_all/training_summary.json",
+      "bytes": 10957,
+      "sha256": "b32a663fc63ef80499e16a6e94ea616c5cd6eceab2d44a1fa2809d678e9f569a"
+    },
+    {
+      "path": "eweld/scripts/14_CLUSTER_COMPARE.ps1",
+      "bytes": 6008,
+      "sha256": "93ec8ecc69f1be69223b02c5b2bfb932b8a2b31c12fcac2dbd01329198d1ed9a"
+    },
+    {
+      "path": "eweld/scripts/15_FORECAST_K3_8MODEL.ps1",
+      "bytes": 11754,
+      "sha256": "99f852a368fa7eb7d39f25bd9cb6dd422eb433b827770fdef5a98edfd628d395"
+    },
+    {
+      "path": "eweld/scripts/16_FORECAST_CONCURRENT.ps1",
+      "bytes": 13220,
+      "sha256": "fb08d0aaf8d771430fec2142efe680bb4f7f019aa905d225fa21200c0d829a0a"
+    },
+    {
+      "path": "eweld/scripts/FORECAST_CONCURRENT_V1.py",
+      "bytes": 5906,
+      "sha256": "e72e51ba9caf7e1bec11d9e0f74f7bf46195ed9c160a39be5447414541eeaf11"
+    },
+    {
+      "path": "tools/COMMON.ps1",
+      "bytes": 16202,
+      "sha256": "62046ae887423da2e25e83e47ddfd9462fafb12b7cdf5ae3d3e08977fbc2d26a"
+    },
+    {
+      "path": "tools/JEET.ps1",
+      "bytes": 4880,
+      "sha256": "98a66b4b4b26a099b1a21be6bab920f8fe611444c902ee313e711339f922d627"
+    }
+  ],
+  "missing_required": [],
+  "missing_optional_or_context": [],
+  "omitted": [],
+  "shared_common_matches_accepted_hash": true,
+  "read_scope": "Explicit source/config/script allowlist; no .env, git config, credentials, raw data, venv, checkpoints or prediction arrays",
+  "test_prediction_arrays_opened": false
+}

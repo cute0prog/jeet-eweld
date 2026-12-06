@@ -1,0 +1,262 @@
+{
+  "definitions": {
+    "seed": "ARI(full training W168 labels seed42, full training W168 labels alternate seed)",
+    "subsample_vs_base": "ARI on the selected 80%-floor customer subset, comparing base full-panel labels with a new fit on that subset",
+    "subsample_pairwise": "ARI between two subset fits restricted to their customer-ID intersection",
+    "subsampling_overlap_rule": "at least 2 common customers; overlap100 is not imposed",
+    "selection_role": "descriptive only; does not change chosen K or membership"
+  },
+  "seed_repeats": [
+    {
+      "seed": 123,
+      "common_customers": 156,
+      "ari_against_seed42": 1.0,
+      "k": 3,
+      "random_state": 123,
+      "cluster_sizes": {
+        "0": 66,
+        "1": 48,
+        "2": 42
+      },
+      "minimum_cluster_size": 42,
+      "maximum_cluster_size": 66,
+      "maximum_cluster_fraction": 0.4230769230769231,
+      "max_to_min_cluster_size_ratio": 1.5714285714285714,
+      "min_size_passed": true,
+      "euclidean_W168_silhouette": 0.261986396583215,
+      "graph_component_count": 1,
+      "graph_component_sizes": {
+        "0": 156
+      },
+      "graph_is_connected": true,
+      "warnings": [],
+      "wall_seconds": 0.08152520004659891
+    },
+    {
+      "seed": 777,
+      "common_customers": 156,
+      "ari_against_seed42": 1.0,
+      "k": 3,
+      "random_state": 777,
+      "cluster_sizes": {
+        "0": 66,
+        "1": 48,
+        "2": 42
+      },
+      "minimum_cluster_size": 42,
+      "maximum_cluster_size": 66,
+      "maximum_cluster_fraction": 0.4230769230769231,
+      "max_to_min_cluster_size_ratio": 1.5714285714285714,
+      "min_size_passed": true,
+      "euclidean_W168_silhouette": 0.261986396583215,
+      "graph_component_count": 1,
+      "graph_component_sizes": {
+        "0": 156
+      },
+      "graph_is_connected": true,
+      "warnings": [],
+      "wall_seconds": 0.08145139925181866
+    }
+  ],
+  "subsample_repeats": [
+    {
+      "seed": 42,
+      "subsample_size": 124,
+      "common_with_base": 124,
+      "ari_against_full_data_partition": 0.9270021077917643,
+      "diagnostic_min_size_only_not_gate": true,
+      "k": 3,
+      "random_state": 42,
+      "cluster_sizes": {
+        "0": 53,
+        "1": 42,
+        "2": 29
+      },
+      "minimum_cluster_size": 29,
+      "maximum_cluster_size": 53,
+      "maximum_cluster_fraction": 0.4274193548387097,
+      "max_to_min_cluster_size_ratio": 1.8275862068965518,
+      "min_size_passed": true,
+      "euclidean_W168_silhouette": 0.27785826021467563,
+      "graph_component_count": 1,
+      "graph_component_sizes": {
+        "0": 124
+      },
+      "graph_is_connected": true,
+      "warnings": [],
+      "wall_seconds": 0.07885279972106218
+    },
+    {
+      "seed": 123,
+      "subsample_size": 124,
+      "common_with_base": 124,
+      "ari_against_full_data_partition": 0.9471280798164355,
+      "diagnostic_min_size_only_not_gate": true,
+      "k": 3,
+      "random_state": 123,
+      "cluster_sizes": {
+        "0": 52,
+        "1": 41,
+        "2": 31
+      },
+      "minimum_cluster_size": 31,
+      "maximum_cluster_size": 52,
+      "maximum_cluster_fraction": 0.41935483870967744,
+      "max_to_min_cluster_size_ratio": 1.6774193548387097,
+      "min_size_passed": true,
+      "euclidean_W168_silhouette": 0.2850089076956585,
+      "graph_component_count": 1,
+      "graph_component_sizes": {
+        "0": 124
+      },
+      "graph_is_connected": true,
+      "warnings": [],
+      "wall_seconds": 0.07851049955934286
+    },
+    {
+      "seed": 777,
+      "subsample_size": 124,
+      "common_with_base": 124,
+      "ari_against_full_data_partition": 0.8762098059278394,
+      "diagnostic_min_size_only_not_gate": true,
+      "k": 3,
+      "random_state": 777,
+      "cluster_sizes": {
+        "0": 46,
+        "1": 41,
+        "2": 37
+      },
+      "minimum_cluster_size": 37,
+      "maximum_cluster_size": 46,
+      "maximum_cluster_fraction": 0.3709677419354839,
+      "max_to_min_cluster_size_ratio": 1.2432432432432432,
+      "min_size_passed": true,
+      "euclidean_W168_silhouette": 0.2603260099435078,
+      "graph_component_count": 1,
+      "graph_component_sizes": {
+        "0": 124
+      },
+      "graph_is_connected": true,
+      "warnings": [],
+      "wall_seconds": 0.08193559944629669
+    },
+    {
+      "seed": 2024,
+      "subsample_size": 124,
+      "common_with_base": 124,
+      "ari_against_full_data_partition": 0.8328727640204678,
+      "diagnostic_min_size_only_not_gate": true,
+      "k": 3,
+      "random_state": 2024,
+      "cluster_sizes": {
+        "0": 49,
+        "1": 36,
+        "2": 39
+      },
+      "minimum_cluster_size": 36,
+      "maximum_cluster_size": 49,
+      "maximum_cluster_fraction": 0.3951612903225806,
+      "max_to_min_cluster_size_ratio": 1.3611111111111112,
+      "min_size_passed": true,
+      "euclidean_W168_silhouette": 0.2504619038117249,
+      "graph_component_count": 1,
+      "graph_component_sizes": {
+        "0": 124
+      },
+      "graph_is_connected": true,
+      "warnings": [],
+      "wall_seconds": 0.08195259980857372
+    },
+    {
+      "seed": 2025,
+      "subsample_size": 124,
+      "common_with_base": 124,
+      "ari_against_full_data_partition": 0.8078733780448576,
+      "diagnostic_min_size_only_not_gate": true,
+      "k": 3,
+      "random_state": 2025,
+      "cluster_sizes": {
+        "0": 52,
+        "1": 40,
+        "2": 32
+      },
+      "minimum_cluster_size": 32,
+      "maximum_cluster_size": 52,
+      "maximum_cluster_fraction": 0.41935483870967744,
+      "max_to_min_cluster_size_ratio": 1.625,
+      "min_size_passed": true,
+      "euclidean_W168_silhouette": 0.2686266435059347,
+      "graph_component_count": 1,
+      "graph_component_sizes": {
+        "0": 124
+      },
+      "graph_is_connected": true,
+      "warnings": [],
+      "wall_seconds": 0.0806501004844904
+    }
+  ],
+  "subsample_pairwise": [
+    {
+      "seed_a": 42,
+      "seed_b": 123,
+      "common_customers": 96,
+      "ari_common_customers": 0.929426565402862
+    },
+    {
+      "seed_a": 42,
+      "seed_b": 777,
+      "common_customers": 93,
+      "ari_common_customers": 0.8326858121733978
+    },
+    {
+      "seed_a": 42,
+      "seed_b": 2024,
+      "common_customers": 100,
+      "ari_common_customers": 0.8562220182865288
+    },
+    {
+      "seed_a": 42,
+      "seed_b": 2025,
+      "common_customers": 99,
+      "ari_common_customers": 0.8464062792255841
+    },
+    {
+      "seed_a": 123,
+      "seed_b": 777,
+      "common_customers": 96,
+      "ari_common_customers": 0.9358768419993705
+    },
+    {
+      "seed_a": 123,
+      "seed_b": 2024,
+      "common_customers": 100,
+      "ari_common_customers": 0.883704139716961
+    },
+    {
+      "seed_a": 123,
+      "seed_b": 2025,
+      "common_customers": 96,
+      "ari_common_customers": 0.9061443343882519
+    },
+    {
+      "seed_a": 777,
+      "seed_b": 2024,
+      "common_customers": 97,
+      "ari_common_customers": 0.8190510258321827
+    },
+    {
+      "seed_a": 777,
+      "seed_b": 2025,
+      "common_customers": 99,
+      "ari_common_customers": 0.8516131531585265
+    },
+    {
+      "seed_a": 2024,
+      "seed_b": 2025,
+      "common_customers": 100,
+      "ari_common_customers": 0.7472094418262422
+    }
+  ],
+  "subsample_pairwise_ari_mean": 0.8608339612009909,
+  "subsample_pairwise_ari_min": 0.7472094418262422
+}

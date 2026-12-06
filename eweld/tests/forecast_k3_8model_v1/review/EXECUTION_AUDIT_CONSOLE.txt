@@ -1,0 +1,17 @@
+test_changed_best_state_hash_rejected (test_execution_audit.ExecutionAuditTests.test_changed_best_state_hash_rejected) ... ok
+test_changed_source_rejected (test_execution_audit.ExecutionAuditTests.test_changed_source_rejected) ... ok
+test_changed_table_bytes_rejected (test_execution_audit.ExecutionAuditTests.test_changed_table_bytes_rejected) ... ok
+test_false_fresh_holdout_claim_rejected (test_execution_audit.ExecutionAuditTests.test_false_fresh_holdout_claim_rejected) ... ok
+test_full240_and64_actual_schema_including_csv_row_metadata_passes (test_execution_audit.ExecutionAuditTests.test_full240_and64_actual_schema_including_csv_row_metadata_passes) ... ok
+test_label_COMPLETE_cannot_hide_missing_primary_metric (test_execution_audit.ExecutionAuditTests.test_label_COMPLETE_cannot_hide_missing_primary_metric) ... ok
+test_missing_seed_paths_are_incomplete (test_execution_audit.ExecutionAuditTests.test_missing_seed_paths_are_incomplete) ... ok
+test_missing_single_path_and_partial64_rows_do_not_pass (test_execution_audit.ExecutionAuditTests.test_missing_single_path_and_partial64_rows_do_not_pass) ... ok
+test_one_seed_or_duplicate_calibration_cells_not_three_seed_complete (test_execution_audit.ExecutionAuditTests.test_one_seed_or_duplicate_calibration_cells_not_three_seed_complete) ... ok
+test_pretest_TEST_payload_access_rejected_for_windows_separators (test_execution_audit.ExecutionAuditTests.test_pretest_TEST_payload_access_rejected_for_windows_separators) ... ok
+test_structural_fallback_counts_three_paths_but_zero_new_local_fits (test_execution_audit.ExecutionAuditTests.test_structural_fallback_counts_three_paths_but_zero_new_local_fits) ... ok
+test_weight_only_or_unqualified_resume_not_counted_complete (test_execution_audit.ExecutionAuditTests.test_weight_only_or_unqualified_resume_not_counted_complete) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.267s
+
+OK

@@ -1,0 +1,457 @@
+{
+  "schema": "JEET_EWELD_K5_EXECUTION_SETTINGS_V1",
+  "contract_version": "SPECTRAL_K5_8MODEL_V1",
+  "status": "TEMPLATE_PENDING_LOCAL_MEASUREMENT_AND_FREEZE",
+  "dataset": "EWELD",
+  "scope": "POST_HOC_EXTERNAL_EXTENSION_2021_ALREADY_OBSERVED_B3",
+  "history": 504,
+  "horizon": 24,
+  "origin_stride_hours": 24,
+  "cutoff_hour": 0,
+  "time_basis": "dataset_naive_interval_start",
+  "unit": "kWh",
+  "hourly_aggregation": "sum_exactly_four_unique_aligned_finite_quarters",
+  "primary_window_policy": "masked_no_imputation",
+  "history_presence_fraction": 0.95,
+  "target_presence_fraction": 1.0,
+  "mask_meaning": "published_released_value_exists_not_original_observation",
+  "negative_value_policy": "retain_finite_signed_values",
+  "zero_value_policy": "retain_observed_zero_no_future_zero_customer_exclusion",
+  "prediction_clipping": null,
+  "splits": {
+    "train": [
+      "2018-01-01",
+      "2020-01-01"
+    ],
+    "monitor": [
+      "2020-01-01",
+      "2020-07-01"
+    ],
+    "selection": [
+      "2020-07-01",
+      "2021-01-01"
+    ],
+    "test": [
+      "2021-01-01",
+      "2022-01-01"
+    ]
+  },
+  "models": {
+    "dlinear": {
+      "global_cap": 5000,
+      "local_cap": 2000,
+      "l2sp_alpha": 0.0001,
+      "base_learning_rate": 0.001,
+      "batch_profile": {
+        "batch_size": 64,
+        "valid_batch_size": 64,
+        "windows_batch_size": 128,
+        "inference_windows_batch_size": 128
+      },
+      "global_training": {
+        "val_check_steps": 200,
+        "early_stop_patience_steps": 6,
+        "checkpoint_interval_steps": 500
+      },
+      "local_training": {
+        "val_check_steps": 100,
+        "early_stop_patience_steps": 8,
+        "checkpoint_interval_steps": 250
+      }
+    },
+    "nlinear": {
+      "global_cap": 5000,
+      "local_cap": 2000,
+      "l2sp_alpha": 0.0001,
+      "base_learning_rate": 0.001,
+      "batch_profile": {
+        "batch_size": 64,
+        "valid_batch_size": 64,
+        "windows_batch_size": 128,
+        "inference_windows_batch_size": 128
+      },
+      "global_training": {
+        "val_check_steps": 200,
+        "early_stop_patience_steps": 6,
+        "checkpoint_interval_steps": 500
+      },
+      "local_training": {
+        "val_check_steps": 100,
+        "early_stop_patience_steps": 8,
+        "checkpoint_interval_steps": 250
+      }
+    },
+    "tide": {
+      "global_cap": 9000,
+      "local_cap": 3000,
+      "l2sp_alpha": 0.0001,
+      "base_learning_rate": 0.0005,
+      "batch_profile": {
+        "batch_size": 64,
+        "valid_batch_size": 64,
+        "windows_batch_size": 64,
+        "inference_windows_batch_size": 128
+      },
+      "global_training": {
+        "val_check_steps": 200,
+        "early_stop_patience_steps": 6,
+        "checkpoint_interval_steps": 500
+      },
+      "local_training": {
+        "val_check_steps": 100,
+        "early_stop_patience_steps": 8,
+        "checkpoint_interval_steps": 250
+      }
+    },
+    "tsmixer": {
+      "global_cap": 7000,
+      "local_cap": 3000,
+      "l2sp_alpha": 0.0001,
+      "base_learning_rate": 0.0005,
+      "batch_profile": {
+        "batch_size": 156,
+        "valid_batch_size": 156,
+        "windows_batch_size": 8,
+        "inference_windows_batch_size": 8
+      },
+      "global_training": {
+        "val_check_steps": 200,
+        "early_stop_patience_steps": 6,
+        "checkpoint_interval_steps": 500
+      },
+      "local_training": {
+        "val_check_steps": 100,
+        "early_stop_patience_steps": 8,
+        "checkpoint_interval_steps": 250
+      }
+    },
+    "itransformer": {
+      "global_cap": 5000,
+      "local_cap": 3000,
+      "l2sp_alpha": 0.0001,
+      "base_learning_rate": 0.0005,
+      "batch_profile": {
+        "batch_size": 156,
+        "valid_batch_size": 156,
+        "windows_batch_size": 4,
+        "inference_windows_batch_size": 4
+      },
+      "global_training": {
+        "val_check_steps": 200,
+        "early_stop_patience_steps": 6,
+        "checkpoint_interval_steps": 500
+      },
+      "local_training": {
+        "val_check_steps": 100,
+        "early_stop_patience_steps": 8,
+        "checkpoint_interval_steps": 250
+      }
+    },
+    "patchtst": {
+      "global_cap": 10000,
+      "local_cap": 4500,
+      "l2sp_alpha": 0.01,
+      "base_learning_rate": 0.0003,
+      "batch_profile": {
+        "batch_size": 32,
+        "valid_batch_size": 32,
+        "windows_batch_size": 32,
+        "inference_windows_batch_size": 64
+      },
+      "global_training": {
+        "val_check_steps": 200,
+        "early_stop_patience_steps": 6,
+        "checkpoint_interval_steps": 500
+      },
+      "local_training": {
+        "val_check_steps": 100,
+        "early_stop_patience_steps": 8,
+        "checkpoint_interval_steps": 250
+      }
+    },
+    "nbeats": {
+      "global_cap": 9000,
+      "local_cap": 4000,
+      "l2sp_alpha": 0.0001,
+      "base_learning_rate": 0.001,
+      "batch_profile": {
+        "batch_size": 64,
+        "valid_batch_size": 64,
+        "windows_batch_size": 64,
+        "inference_windows_batch_size": 128
+      },
+      "global_training": {
+        "val_check_steps": 200,
+        "early_stop_patience_steps": 6,
+        "checkpoint_interval_steps": 500
+      },
+      "local_training": {
+        "val_check_steps": 100,
+        "early_stop_patience_steps": 8,
+        "checkpoint_interval_steps": 250
+      }
+    },
+    "nhits": {
+      "global_cap": 9000,
+      "local_cap": 4000,
+      "l2sp_alpha": 0.1,
+      "base_learning_rate": 0.001,
+      "batch_profile": {
+        "batch_size": 64,
+        "valid_batch_size": 64,
+        "windows_batch_size": 64,
+        "inference_windows_batch_size": 128
+      },
+      "global_training": {
+        "val_check_steps": 200,
+        "early_stop_patience_steps": 6,
+        "checkpoint_interval_steps": 500
+      },
+      "local_training": {
+        "val_check_steps": 100,
+        "early_stop_patience_steps": 8,
+        "checkpoint_interval_steps": 250
+      }
+    }
+  },
+  "seeds": [
+    42,
+    123,
+    777
+  ],
+  "outputs": [
+    "global",
+    "scratch",
+    "full_ft_raw",
+    "full_ft_fixed",
+    "full_ft_hierarchical",
+    "l2sp_raw",
+    "l2sp_fixed",
+    "l2sp_hierarchical"
+  ],
+  "cohort_n": 156,
+  "cluster_seed": 42,
+  "cluster_sizes": [
+    41,
+    41,
+    36,
+    18,
+    20
+  ],
+  "partition_method": "stored_spectral_nn_k05_seed42",
+  "refit_clustering": false,
+  "minimum_cluster_policy": {
+    "warning_threshold": 20,
+    "hard_gate": false,
+    "new_hard_floor": null
+  },
+  "device": "auto",
+  "devices": 1,
+  "cpu_threads": 4,
+  "num_workers_loader": 0,
+  "scaler_type": "robust",
+  "precision": "32-true",
+  "fixed_lr_schedule": {
+    "kind": "step",
+    "step_size": 2500,
+    "gamma": 0.5
+  },
+  "lr_multipliers": {
+    "global": 1.0,
+    "scratch": 1.0,
+    "full_ft": 0.2,
+    "l2sp": 0.2
+  },
+  "tf32_policy": {
+    "float32_matmul_precision": "high",
+    "global_override": null,
+    "local_override": true,
+    "record_effective_backend_flags": true
+  },
+  "runtime_contract": {
+    "python_major_minor": "3.10",
+    "torch_base_version": "2.5.1",
+    "neuralforecast": "3.1.9",
+    "pytorch-lightning": "2.5.6",
+    "environment_relative_path": "eweld/.venv_paper310",
+    "native_private_api": "pinned_create_windows_normalization_parse_windows",
+    "no_package_installation_or_environment_replacement": true
+  },
+  "sampling_policy": {
+    "version": "SOURCE_COMPATIBLE_SERIES_EPOCH_AND_COUNTER_WINDOW_V2",
+    "counter_seed": [
+      "neural_seed",
+      "optimizer_global_step",
+      20261205
+    ],
+    "generator": "numpy.default_rng(numpy.random.SeedSequence(counter_seed))",
+    "univariate": "customer_permutation_without_replacement_per_epoch_including_final_smaller_batch_then_uniform_pooled_approved_windows",
+    "univariate_series_epoch_seed": [
+      "neural_seed",
+      "series_epoch",
+      126734
+    ],
+    "univariate_window_seed": [
+      "neural_seed",
+      "optimizer_global_step",
+      813417
+    ],
+    "series_count": "original_epoch_batch_including_final_smaller_batch",
+    "window_replacement": "only_when_pool_smaller_than_windows_batch_size",
+    "multivariate": "uniform_approved_union_origins_with_all_fixed_ordered_channels",
+    "multivariate_series_batch_size": "not_used_to_remove_or_reorder_channels",
+    "resume": "series_epoch_batch_offset_and_window_counter_reconstructed_from_restored_optimizer_global_step"
+  },
+  "multivariate_mask_adapter": {
+    "models": [
+      "tsmixer",
+      "itransformer"
+    ],
+    "channels": "full_fixed_job_membership_order",
+    "target_support": "union_of_origins_independent_approved_channel_target_mask",
+    "inactive_all_history_missing_channel": {
+      "normalizer_shift": 0.0,
+      "normalizer_scale": 1.0,
+      "normalized_history": 0.0,
+      "history_mask": 0,
+      "target_mask": 0
+    },
+    "active_channel": "native_robust_normalizer_and_forward_unchanged",
+    "target_values_used_by_prediction": false
+  },
+  "l2sp": {
+    "anchor": "same_model_same_seed_EWELD_Global_best_state",
+    "normalization": "mean_across_anchored_parameter_tensors_of_mean_squared_distance_divided_by_each_tensor_anchor_mean_squared_energy_plus_epsilon",
+    "epsilon": 1e-08,
+    "applied_parameters": "original_compatible_named_trainable_parameters",
+    "minimum_compatible_transfer_fraction": 0.5
+  },
+  "smoke": {
+    "technical_only": true,
+    "seed": 42,
+    "cluster": 0,
+    "global_max_steps": 50,
+    "local_max_steps": 20,
+    "selection_first_days": 7,
+    "checkpoint_interval_steps": 10,
+    "states_if_all_paths_missing": 32,
+    "cannot_satisfy_production_completion": true
+  },
+  "calibration": {
+    "role": "selection",
+    "separate_full_ft_and_l2sp": true,
+    "lambda_grid": [
+      0.0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.95,
+      1.0
+    ],
+    "objective": "O1_pooled_target_rows_MAE_per_seed_then_equal_seed_mean",
+    "tie_tolerance_multiplier": 1.001,
+    "tie_preference": "smallest_lambda",
+    "zero_optimum": "exact_zero_MAE_candidates_only",
+    "n0": 75,
+    "n": "actual_distinct_local_TRAIN_participants",
+    "stability_floor_gain_percentage_points": 0.1,
+    "round_step": 0.05,
+    "rounding": "Python_round_ties_to_even",
+    "sample_sd_ddof": 1,
+    "single_finite_gain_sd": 0.0,
+    "no_finite_seed_hierarchical_lambda": 0.0,
+    "gain_definition": "100*(global_MAE-selected_fixed_MAE)/global_MAE",
+    "global_MAE_zero_gain": null,
+    "primary_expected_seeds": [
+      42,
+      123,
+      777
+    ]
+  },
+  "metrics": {
+    "primary": "MAE",
+    "auxiliary": [
+      "RMSE",
+      "sMAPE"
+    ],
+    "aggregation": "customer_seed_metric_then_equal_same_3seed_mean_then_equal_customer_mean",
+    "ensemble_predictions": false,
+    "smape_zero_over_zero": 0.0,
+    "global_MAE_zero_relative_gain": null,
+    "relative_gain_epsilon": null,
+    "negative_gain_rule": "gain<0",
+    "severe_gain_rule": "gain<=-5_percentage_points",
+    "seasonal_lags_hours": [
+      24,
+      168
+    ],
+    "seasonal_missing_donor": "own_availability_mask_paired_subset_reported_primary_keys_preserved",
+    "CI_or_p_values_generated": false
+  },
+  "training_status_policy": {
+    "planned_neural_states_before_verified_reuse": 384,
+    "complete": [
+      "COMPLETE",
+      "REUSED_VERIFIED",
+      "IMPORTED_VERIFIED"
+    ],
+    "structural_global_fallback": {
+      "neural_fit_completed": false,
+      "actual_local_train_n": 0,
+      "not_a_new_training_failure": true
+    },
+    "failed_fit": "FAILED_or_MISSING_never_silent_Global_fallback",
+    "true_resume_requires": [
+      "optimizer",
+      "scheduler",
+      "RNG",
+      "global_step",
+      "sampler",
+      "early_stop",
+      "best_checkpoint"
+    ],
+    "weights_only_resume": "warm_restart_new_run_not_true_resume"
+  },
+  "initial_profile_provenance": {
+    "cap_alpha": "Master_confirmed_original_T02_Stage08_Stage11_starting_references_not_EWELD_optima",
+    "learning_rates": "original_Stage07_base_and_Stage08_local_multipliers",
+    "monitor_scheduler_checkpoint": "original_Stage07_Stage08_no_cap_dependent_LR_change",
+    "batch": "explicit_conservative_EWELD_execution_profile_same_within_model_Global_and_all_locals",
+    "threads": "explicit_four_thread_execution_default_not_original_eight_thread_setting",
+    "source_references": {
+      "master": "authority/EWELD_SPECTRAL_K5_EXPERIMENT_CONTRACT.json",
+      "instructions": "authority/PROMPT_B_K5_EXECUTION_TOOLS_V1.txt",
+      "global": "vendor/jeet_original/config/stage07_adaptive_global.json",
+      "local": "vendor/jeet_original/config/stage08_adaptation_shrinkage.json",
+      "original_hierarchy": "vendor/jeet_original/src/jeet_final/stage08_adaptation_shrinkage.py"
+    }
+  },
+  "budget_revision": null,
+  "revision_policy": {
+    "bounded_fields": [],
+    "phase": "FIXED_ACCEPTED_K3_MODEL_SETTINGS_NO_SEARCH",
+    "same_local_policy_across_methods": true,
+    "test_based_tuning": false,
+    "automatic_cap_increase": false,
+    "standalone_B5_required": false
+  },
+  "source_reference_differences": [],
+  "local_measurements": {
+    "status": "NOT_PERFORMED_IN_BUILD_ENVIRONMENT"
+  }
+}

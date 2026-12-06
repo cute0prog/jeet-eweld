@@ -1,0 +1,32 @@
+{
+  "schema": "JEET_EWELD_GITHUB_ARCHIVE_BUILD_VERIFICATION_V1",
+  "user_facing_date": "2026-12-06",
+  "user_facing_timezone": "Asia/Seoul",
+  "unittest_status": "PASS",
+  "tests_run": 68,
+  "test_wall_seconds": 13.043,
+  "categories": {
+    "collector": 21,
+    "publisher_native_git": 18,
+    "powershell_static": 9,
+    "cli_common": 18,
+    "full_integration_native_git": 2
+  },
+  "python_runtime": "3.12.16",
+  "platform": "Linux",
+  "git_version": "git version 2.56.1",
+  "python_310_syntax_status": "PASS",
+  "python_files_checked": 10,
+  "powershell_ascii_files_checked": 5,
+  "native_windows_powershell_executed": false,
+  "actual_user_workspace_accessed": false,
+  "actual_github_write_performed": false,
+  "new_experiment_or_metric_calculation_performed": false,
+  "local_git_fixture_remote": "isolated temporary bare repositories",
+  "integration_remote_url_validator_mocked_for_local_fixtures": true,
+  "production_remote_scope": "cute0prog/jeet-eweld",
+  "integration_preserved_original_scientific_files": true,
+  "same_input_same_snapshot_same_commit": "PASS",
+  "rejected_push_retry_reuses_commit": "PASS",
+  "post_verified_upload_reporting_error_keeps_remote_fact": "PASS"
+}

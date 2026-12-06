@@ -1,0 +1,244 @@
+{
+  "actual_rows": {
+    "activation": 32,
+    "cluster_summary": 128,
+    "comparisons": 64,
+    "customer": 4896,
+    "customer_month": 54432,
+    "customer_month_seed": 163296,
+    "customer_seed": 14688,
+    "month_summary": 384,
+    "monthly_comparisons": 768,
+    "monthly_severe_cases": 1557,
+    "seed_month_severe_cases": 7362,
+    "seed_summary": 96,
+    "severe_cases": 47,
+    "summary": 32
+  },
+  "analysis_fingerprint": "c6d0a0ca701f2b42d7ab1c95ee84cb3ee88de854e7908f443eac3f0390103f66",
+  "analysis_variant": "size_factor_one",
+  "at": "2026-12-06T06:24:39+00:00",
+  "completed_units": 48,
+  "expected_rows": {
+    "cluster_summary": 128,
+    "comparisons": 64,
+    "customer": 4896,
+    "customer_month": 54432,
+    "customer_month_seed": 163296,
+    "customer_seed": 14688,
+    "month_summary": 384,
+    "monthly_comparisons": 768,
+    "seed_summary": 96,
+    "summary": 32
+  },
+  "expected_units": 48,
+  "failures": [],
+  "group_completion": [
+    {
+      "all_required_summaries_complete": true,
+      "model": "dlinear",
+      "partition": "K3",
+      "status": "COMPLETE"
+    },
+    {
+      "all_required_summaries_complete": true,
+      "model": "nlinear",
+      "partition": "K3",
+      "status": "COMPLETE"
+    },
+    {
+      "all_required_summaries_complete": true,
+      "model": "tide",
+      "partition": "K3",
+      "status": "COMPLETE"
+    },
+    {
+      "all_required_summaries_complete": true,
+      "model": "tsmixer",
+      "partition": "K3",
+      "status": "COMPLETE"
+    },
+    {
+      "all_required_summaries_complete": true,
+      "model": "itransformer",
+      "partition": "K3",
+      "status": "COMPLETE"
+    },
+    {
+      "all_required_summaries_complete": true,
+      "model": "patchtst",
+      "partition": "K3",
+      "status": "COMPLETE"
+    },
+    {
+      "all_required_summaries_complete": true,
+      "model": "nbeats",
+      "partition": "K3",
+      "status": "COMPLETE"
+    },
+    {
+      "all_required_summaries_complete": true,
+      "model": "nhits",
+      "partition": "K3",
+      "status": "COMPLETE"
+    },
+    {
+      "all_required_summaries_complete": true,
+      "model": "dlinear",
+      "partition": "K5",
+      "status": "COMPLETE"
+    },
+    {
+      "all_required_summaries_complete": true,
+      "model": "nlinear",
+      "partition": "K5",
+      "status": "COMPLETE"
+    },
+    {
+      "all_required_summaries_complete": true,
+      "model": "tide",
+      "partition": "K5",
+      "status": "COMPLETE"
+    },
+    {
+      "all_required_summaries_complete": true,
+      "model": "tsmixer",
+      "partition": "K5",
+      "status": "COMPLETE"
+    },
+    {
+      "all_required_summaries_complete": true,
+      "model": "itransformer",
+      "partition": "K5",
+      "status": "COMPLETE"
+    },
+    {
+      "all_required_summaries_complete": true,
+      "model": "patchtst",
+      "partition": "K5",
+      "status": "COMPLETE"
+    },
+    {
+      "all_required_summaries_complete": true,
+      "model": "nbeats",
+      "partition": "K5",
+      "status": "COMPLETE"
+    },
+    {
+      "all_required_summaries_complete": true,
+      "model": "nhits",
+      "partition": "K5",
+      "status": "COMPLETE"
+    }
+  ],
+  "new_CI_or_p_values": false,
+  "new_forward_calls": 0,
+  "new_training_calls": 0,
+  "original_score_reconstruction_status": "PASS",
+  "schema": "JEET_SIZE1_EVALUATION_V1",
+  "status": "COMPLETE",
+  "summary_status_counts": {
+    "COMPLETE": 32
+  },
+  "tables": [
+    {
+      "bytes": 54811,
+      "path": "SIZE1_SUMMARY32.csv",
+      "row_count": 32,
+      "sha256": "06d4036d5daab3b51a6befb220f9c620601b9108dc8ebfbc89a04348aec79dbc",
+      "table": "summary"
+    },
+    {
+      "bytes": 156721,
+      "path": "SIZE1_SEED_SUMMARY96.csv",
+      "row_count": 96,
+      "sha256": "9b232e62aeb2c35f82018512b4335ba59fcecfc26e8b57eeab304dbc962924ce",
+      "table": "seed_summary"
+    },
+    {
+      "bytes": 1488759,
+      "path": "CUSTOMER.csv.gz",
+      "row_count": 4896,
+      "sha256": "d44348eef213b418c94d14130d29620767e18b4ade76c9326bcd87901962b476",
+      "table": "customer"
+    },
+    {
+      "bytes": 4335387,
+      "path": "CUSTOMER_SEED.csv.gz",
+      "row_count": 14688,
+      "sha256": "dab74b97c24a42d0a67cee5bc75a7304d21d7231c42bc066df942dceb90d0803",
+      "table": "customer_seed"
+    },
+    {
+      "bytes": 190969,
+      "path": "CLUSTER_SUMMARY128.csv",
+      "row_count": 128,
+      "sha256": "3b799c13b67caf332a31468f3b7a80e3d3fa4beb5b537a320aef3c658622a3f0",
+      "table": "cluster_summary"
+    },
+    {
+      "bytes": 633271,
+      "path": "MONTH_SUMMARY384.csv",
+      "row_count": 384,
+      "sha256": "9b4e2e2c17d93ebc87aafa81b21a3c5bbb30a4cb2c627d357b44ad9a1e7297fc",
+      "table": "month_summary"
+    },
+    {
+      "bytes": 15138634,
+      "path": "CUSTOMER_MONTH.csv.gz",
+      "row_count": 54432,
+      "sha256": "0eb6a7c022ec1ef5038389aa6e080dea713f1270f0e923d8c7543c0a92386456",
+      "table": "customer_month"
+    },
+    {
+      "bytes": 43846439,
+      "path": "CUSTOMER_MONTH_SEED.csv.gz",
+      "row_count": 163296,
+      "sha256": "1c1332361956ec8f129859194694fa3b0c4e7f866ca96a0bdbeb81748ec0ed6f",
+      "table": "customer_month_seed"
+    },
+    {
+      "bytes": 45398,
+      "path": "CONTRASTS64.csv",
+      "row_count": 64,
+      "sha256": "1925be5c9d4bab3b3894b9bffb48140ed0576710919e4c896e1c69d5aeccc230",
+      "table": "comparisons"
+    },
+    {
+      "bytes": 537657,
+      "path": "MONTHLY_CONTRASTS768.csv",
+      "row_count": 768,
+      "sha256": "726c861c94a83a99cca198bf731ab9ff936d9698e012dbbf2d5083320aaf0d0c",
+      "table": "monthly_comparisons"
+    },
+    {
+      "bytes": 12758,
+      "path": "SEVERE_CUSTOMERS.csv.gz",
+      "row_count": 47,
+      "sha256": "399933f543b20e4bbc6eb4d40c07841a8e0d4f3310166127c8bdd4a2258dbba9",
+      "table": "severe_cases"
+    },
+    {
+      "bytes": 327875,
+      "path": "MONTHLY_SEVERE_CASES.csv.gz",
+      "row_count": 1557,
+      "sha256": "1d03f1806343781ebbc389a4437adca7eaba61d31edcca1cae43030aa32aefd4",
+      "table": "monthly_severe_cases"
+    },
+    {
+      "bytes": 1632262,
+      "path": "SEED_MONTH_SEVERE_CASES.csv.gz",
+      "row_count": 7362,
+      "sha256": "4382a5a68c375cbc4e05ac5c9abd2f42cc1871e2229a0fb42056f6002cc0ecdf",
+      "table": "seed_month_severe_cases"
+    },
+    {
+      "bytes": 7314,
+      "path": "ACTIVATION.csv",
+      "row_count": 32,
+      "sha256": "89f68c679be3a31dfa623b53be31ced0d8dc4c2cada573e7bee8895b6e351f5a",
+      "table": "activation"
+    }
+  ],
+  "wall_seconds": 166.68402760010213
+}

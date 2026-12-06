@@ -1,0 +1,21 @@
+{
+  "schema": "JEET_EWELD_NOFIT_STATUS_V1",
+  "status": "DIAGNOSTIC_COMPLETE",
+  "at": "2026-12-05T13:29:36+00:00",
+  "diagnostic_fingerprint": "ac3b7172f07ad3226259674ec3864d420a1b85a4722582876c8d82f1fb702efd",
+  "expected_customers": 153,
+  "completed_customers_this_pass": 153,
+  "computed_customers_this_pass": 153,
+  "reused_customers_this_pass": 0,
+  "failures": [],
+  "fit_count": 0,
+  "model_predict_count": 0,
+  "source_values_modified": false,
+  "same_workspace_lock_used": true,
+  "other_GPU_process_check_performed": false,
+  "cross_project_GPU_mutex_used": false,
+  "K5_training_performed": false,
+  "snapshot_relative_path": "snapshots/20261205T132936040786Z_cea2fdac",
+  "diagnostic_audit_sha256": "a0dca1c11ff3ab4f79fa37d2332b08e208f5ade913356e53d6710bd5d873891b",
+  "audit": "PASS"
+}

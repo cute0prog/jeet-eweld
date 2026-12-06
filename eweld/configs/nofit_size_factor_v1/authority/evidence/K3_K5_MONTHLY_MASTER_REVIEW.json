@@ -1,0 +1,7876 @@
+{
+  "status": "PASS",
+  "checks_count": 1554,
+  "scope": "Reaggregate existing customer three-seed monthly means; no original predictions/checkpoints, no customer-month-seed file, no new fit/predict or CI/p.",
+  "source": "Restored original production K3 and finalK5 compact archives; separate extraction provenance records exact members.",
+  "monthly_customers": [
+    {
+      "period": "2021-01",
+      "complete_customers": 153
+    },
+    {
+      "period": "2021-02",
+      "complete_customers": 153
+    },
+    {
+      "period": "2021-03",
+      "complete_customers": 152
+    },
+    {
+      "period": "2021-04",
+      "complete_customers": 151
+    },
+    {
+      "period": "2021-05",
+      "complete_customers": 149
+    },
+    {
+      "period": "2021-06",
+      "complete_customers": 145
+    },
+    {
+      "period": "2021-07",
+      "complete_customers": 141
+    },
+    {
+      "period": "2021-08",
+      "complete_customers": 137
+    },
+    {
+      "period": "2021-09",
+      "complete_customers": 135
+    },
+    {
+      "period": "2021-10",
+      "complete_customers": 133
+    },
+    {
+      "period": "2021-11",
+      "complete_customers": 126
+    },
+    {
+      "period": "2021-12",
+      "complete_customers": 126
+    }
+  ],
+  "risk_summary": {
+    "K3": {
+      "full_ft_hierarchical": {
+        "severe_model_customer_month_cases": 77,
+        "unique_customers": 22,
+        "unique_model_customer_pairs": 23,
+        "models": [
+          "itransformer",
+          "nhits"
+        ]
+      },
+      "l2sp_hierarchical": {
+        "severe_model_customer_month_cases": 78,
+        "unique_customers": 24,
+        "unique_model_customer_pairs": 26,
+        "models": [
+          "itransformer",
+          "nbeats",
+          "nhits",
+          "tide"
+        ]
+      }
+    },
+    "K5": {
+      "full_ft_hierarchical": {
+        "severe_model_customer_month_cases": 72,
+        "unique_customers": 12,
+        "unique_model_customer_pairs": 16,
+        "models": [
+          "itransformer",
+          "nbeats",
+          "nhits",
+          "nlinear",
+          "tsmixer"
+        ]
+      },
+      "l2sp_hierarchical": {
+        "severe_model_customer_month_cases": 19,
+        "unique_customers": 9,
+        "unique_model_customer_pairs": 10,
+        "models": [
+          "itransformer",
+          "nhits",
+          "tsmixer"
+        ]
+      }
+    }
+  },
+  "checks": [
+    {
+      "check": "K3_customer_month_count",
+      "pass": true,
+      "detail": 108864
+    },
+    {
+      "check": "K3_summary_count",
+      "pass": true,
+      "detail": 768
+    },
+    {
+      "check": "K3_all_complete",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_no_duplicate_keys",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_finite_gains",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_gains",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_global_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_scratch_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_full_ft_raw_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_full_ft_fixed_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_full_ft_hierarchical_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_l2sp_raw_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_l2sp_fixed_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_l2sp_hierarchical_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_global_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_scratch_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_full_ft_raw_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_full_ft_fixed_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_full_ft_hierarchical_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_l2sp_raw_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_l2sp_fixed_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_l2sp_hierarchical_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_global_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_scratch_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_full_ft_raw_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_full_ft_fixed_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_full_ft_hierarchical_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_l2sp_raw_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_l2sp_fixed_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_l2sp_hierarchical_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_global_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_scratch_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_full_ft_raw_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_full_ft_fixed_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_full_ft_hierarchical_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_l2sp_raw_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_l2sp_fixed_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_l2sp_hierarchical_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_global_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_scratch_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_full_ft_raw_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_full_ft_fixed_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_full_ft_hierarchical_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_l2sp_raw_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_l2sp_fixed_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_l2sp_hierarchical_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_global_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_scratch_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_full_ft_raw_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_full_ft_fixed_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_full_ft_hierarchical_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_l2sp_raw_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_l2sp_fixed_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_l2sp_hierarchical_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_global_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_scratch_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_full_ft_raw_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_full_ft_fixed_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_full_ft_hierarchical_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_l2sp_raw_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_l2sp_fixed_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_l2sp_hierarchical_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_global_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_scratch_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_full_ft_raw_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_full_ft_fixed_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_full_ft_hierarchical_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_l2sp_raw_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_l2sp_fixed_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_l2sp_hierarchical_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_global_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_scratch_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_full_ft_raw_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_full_ft_fixed_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_full_ft_hierarchical_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_l2sp_raw_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_l2sp_fixed_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_l2sp_hierarchical_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_global_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_scratch_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_full_ft_raw_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_full_ft_fixed_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_full_ft_hierarchical_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_l2sp_raw_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_l2sp_fixed_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_l2sp_hierarchical_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_global_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_scratch_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_full_ft_raw_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_full_ft_fixed_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_full_ft_hierarchical_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_l2sp_raw_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_l2sp_fixed_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_l2sp_hierarchical_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_global_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_scratch_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_full_ft_raw_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_full_ft_fixed_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_full_ft_hierarchical_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_l2sp_raw_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_l2sp_fixed_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_l2sp_hierarchical_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_global_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_scratch_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_full_ft_raw_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_full_ft_fixed_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_full_ft_hierarchical_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_l2sp_raw_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_l2sp_fixed_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_l2sp_hierarchical_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_global_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_scratch_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_full_ft_raw_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_full_ft_fixed_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_full_ft_hierarchical_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_l2sp_raw_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_l2sp_fixed_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_l2sp_hierarchical_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_global_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_scratch_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_full_ft_raw_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_full_ft_fixed_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_full_ft_hierarchical_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_l2sp_raw_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_l2sp_fixed_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_l2sp_hierarchical_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_global_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_scratch_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_full_ft_raw_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_full_ft_fixed_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_full_ft_hierarchical_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_l2sp_raw_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_l2sp_fixed_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_l2sp_hierarchical_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_global_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_scratch_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_full_ft_raw_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_full_ft_fixed_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_full_ft_hierarchical_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_l2sp_raw_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_l2sp_fixed_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_l2sp_hierarchical_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_global_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_scratch_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_full_ft_raw_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_full_ft_fixed_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_full_ft_hierarchical_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_l2sp_raw_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_l2sp_fixed_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_l2sp_hierarchical_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_global_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_scratch_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_full_ft_raw_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_full_ft_fixed_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_full_ft_hierarchical_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_l2sp_raw_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_l2sp_fixed_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_l2sp_hierarchical_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_global_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_scratch_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_full_ft_raw_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_full_ft_fixed_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_full_ft_hierarchical_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_l2sp_raw_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_l2sp_fixed_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_l2sp_hierarchical_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_global_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_scratch_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_full_ft_raw_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_full_ft_fixed_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_full_ft_hierarchical_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_l2sp_raw_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_l2sp_fixed_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_l2sp_hierarchical_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_global_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_scratch_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_full_ft_raw_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_full_ft_fixed_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_full_ft_hierarchical_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_l2sp_raw_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_l2sp_fixed_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_l2sp_hierarchical_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_global_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_scratch_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_full_ft_raw_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_full_ft_fixed_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_full_ft_hierarchical_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_l2sp_raw_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_l2sp_fixed_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_l2sp_hierarchical_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_global_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_scratch_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_full_ft_raw_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_full_ft_fixed_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_full_ft_hierarchical_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_l2sp_raw_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_l2sp_fixed_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_l2sp_hierarchical_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_global_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_scratch_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_full_ft_raw_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_full_ft_fixed_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_full_ft_hierarchical_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_l2sp_raw_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_l2sp_fixed_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_l2sp_hierarchical_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_global_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_scratch_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_full_ft_raw_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_full_ft_fixed_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_full_ft_hierarchical_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_l2sp_raw_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_l2sp_fixed_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_l2sp_hierarchical_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_global_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_scratch_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_full_ft_raw_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_full_ft_fixed_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_full_ft_hierarchical_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_l2sp_raw_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_l2sp_fixed_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_l2sp_hierarchical_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_global_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_scratch_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_full_ft_raw_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_full_ft_fixed_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_full_ft_hierarchical_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_l2sp_raw_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_l2sp_fixed_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_l2sp_hierarchical_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_global_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_scratch_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_full_ft_raw_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_full_ft_fixed_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_full_ft_hierarchical_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_l2sp_raw_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_l2sp_fixed_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_l2sp_hierarchical_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_global_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_scratch_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_full_ft_raw_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_full_ft_fixed_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_full_ft_hierarchical_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_l2sp_raw_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_l2sp_fixed_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_l2sp_hierarchical_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_global_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_scratch_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_full_ft_raw_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_full_ft_fixed_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_full_ft_hierarchical_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_l2sp_raw_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_l2sp_fixed_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_l2sp_hierarchical_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_global_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_scratch_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_full_ft_raw_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_full_ft_fixed_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_full_ft_hierarchical_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_l2sp_raw_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_l2sp_fixed_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_l2sp_hierarchical_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_global_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_scratch_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_full_ft_raw_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_full_ft_fixed_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_full_ft_hierarchical_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_l2sp_raw_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_l2sp_fixed_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_l2sp_hierarchical_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_global_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_scratch_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_full_ft_raw_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_full_ft_fixed_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_full_ft_hierarchical_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_l2sp_raw_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_l2sp_fixed_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_l2sp_hierarchical_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_global_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_scratch_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_full_ft_raw_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_full_ft_fixed_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_full_ft_hierarchical_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_l2sp_raw_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_l2sp_fixed_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_l2sp_hierarchical_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_global_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_scratch_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_full_ft_raw_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_full_ft_fixed_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_full_ft_hierarchical_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_l2sp_raw_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_l2sp_fixed_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_l2sp_hierarchical_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_global_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_scratch_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_full_ft_raw_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_full_ft_fixed_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_full_ft_hierarchical_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_l2sp_raw_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_l2sp_fixed_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_l2sp_hierarchical_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_global_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_scratch_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_full_ft_raw_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_full_ft_fixed_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_full_ft_hierarchical_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_l2sp_raw_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_l2sp_fixed_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_l2sp_hierarchical_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_global_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_scratch_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_full_ft_raw_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_full_ft_fixed_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_full_ft_hierarchical_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_l2sp_raw_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_l2sp_fixed_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_l2sp_hierarchical_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_global_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_scratch_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_full_ft_raw_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_full_ft_fixed_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_full_ft_hierarchical_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_l2sp_raw_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_l2sp_fixed_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_l2sp_hierarchical_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_global_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_scratch_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_full_ft_raw_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_full_ft_fixed_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_full_ft_hierarchical_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_l2sp_raw_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_l2sp_fixed_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_l2sp_hierarchical_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_global_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_scratch_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_full_ft_raw_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_full_ft_fixed_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_full_ft_hierarchical_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_l2sp_raw_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_l2sp_fixed_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_l2sp_hierarchical_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_global_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_scratch_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_full_ft_raw_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_full_ft_fixed_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_full_ft_hierarchical_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_l2sp_raw_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_l2sp_fixed_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_l2sp_hierarchical_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_global_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_scratch_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_full_ft_raw_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_full_ft_fixed_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_full_ft_hierarchical_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_l2sp_raw_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_l2sp_fixed_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_l2sp_hierarchical_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_global_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_scratch_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_full_ft_raw_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_full_ft_fixed_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_full_ft_hierarchical_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_l2sp_raw_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_l2sp_fixed_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_l2sp_hierarchical_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_global_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_scratch_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_full_ft_raw_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_full_ft_fixed_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_full_ft_hierarchical_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_l2sp_raw_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_l2sp_fixed_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_l2sp_hierarchical_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_global_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_scratch_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_full_ft_raw_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_full_ft_fixed_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_full_ft_hierarchical_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_l2sp_raw_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_l2sp_fixed_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_l2sp_hierarchical_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_global_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_scratch_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_full_ft_raw_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_full_ft_fixed_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_full_ft_hierarchical_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_l2sp_raw_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_l2sp_fixed_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_l2sp_hierarchical_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_global_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_scratch_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_full_ft_raw_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_full_ft_fixed_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_full_ft_hierarchical_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_l2sp_raw_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_l2sp_fixed_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_l2sp_hierarchical_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_global_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_scratch_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_full_ft_raw_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_full_ft_fixed_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_full_ft_hierarchical_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_l2sp_raw_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_l2sp_fixed_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_l2sp_hierarchical_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_global_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_scratch_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_full_ft_raw_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_full_ft_fixed_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_full_ft_hierarchical_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_l2sp_raw_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_l2sp_fixed_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_l2sp_hierarchical_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_global_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_scratch_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_full_ft_raw_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_full_ft_fixed_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_full_ft_hierarchical_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_l2sp_raw_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_l2sp_fixed_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_l2sp_hierarchical_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_global_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_scratch_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_full_ft_raw_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_full_ft_fixed_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_full_ft_hierarchical_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_l2sp_raw_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_l2sp_fixed_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_l2sp_hierarchical_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_global_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_scratch_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_full_ft_raw_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_full_ft_fixed_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_full_ft_hierarchical_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_l2sp_raw_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_l2sp_fixed_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_l2sp_hierarchical_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_global_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_scratch_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_full_ft_raw_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_full_ft_fixed_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_full_ft_hierarchical_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_l2sp_raw_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_l2sp_fixed_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_l2sp_hierarchical_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_global_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_scratch_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_full_ft_raw_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_full_ft_fixed_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_full_ft_hierarchical_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_l2sp_raw_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_l2sp_fixed_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_l2sp_hierarchical_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_global_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_scratch_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_full_ft_raw_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_full_ft_fixed_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_full_ft_hierarchical_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_l2sp_raw_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_l2sp_fixed_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_l2sp_hierarchical_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_global_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_scratch_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_full_ft_raw_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_full_ft_fixed_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_full_ft_hierarchical_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_l2sp_raw_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_l2sp_fixed_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_l2sp_hierarchical_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_global_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_scratch_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_full_ft_raw_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_full_ft_fixed_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_full_ft_hierarchical_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_l2sp_raw_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_l2sp_fixed_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_l2sp_hierarchical_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_global_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_scratch_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_full_ft_raw_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_full_ft_fixed_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_full_ft_hierarchical_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_l2sp_raw_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_l2sp_fixed_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_l2sp_hierarchical_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_global_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_scratch_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_full_ft_raw_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_full_ft_fixed_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_full_ft_hierarchical_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_l2sp_raw_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_l2sp_fixed_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_l2sp_hierarchical_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_global_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_scratch_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_full_ft_raw_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_full_ft_fixed_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_full_ft_hierarchical_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_l2sp_raw_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_l2sp_fixed_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_l2sp_hierarchical_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_global_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_scratch_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_full_ft_raw_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_full_ft_fixed_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_full_ft_hierarchical_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_l2sp_raw_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_l2sp_fixed_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_l2sp_hierarchical_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_global_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_scratch_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_full_ft_raw_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_full_ft_fixed_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_full_ft_hierarchical_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_l2sp_raw_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_l2sp_fixed_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_l2sp_hierarchical_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_global_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_scratch_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_full_ft_raw_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_full_ft_fixed_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_full_ft_hierarchical_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_l2sp_raw_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_l2sp_fixed_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_l2sp_hierarchical_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_global_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_scratch_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_full_ft_raw_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_full_ft_fixed_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_full_ft_hierarchical_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_l2sp_raw_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_l2sp_fixed_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_l2sp_hierarchical_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_global_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_scratch_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_full_ft_raw_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_full_ft_fixed_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_full_ft_hierarchical_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_l2sp_raw_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_l2sp_fixed_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_l2sp_hierarchical_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_global_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_scratch_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_full_ft_raw_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_full_ft_fixed_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_full_ft_hierarchical_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_l2sp_raw_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_l2sp_fixed_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_l2sp_hierarchical_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_global_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_scratch_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_full_ft_raw_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_full_ft_fixed_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_full_ft_hierarchical_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_l2sp_raw_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_l2sp_fixed_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_l2sp_hierarchical_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_global_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_scratch_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_full_ft_raw_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_full_ft_fixed_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_full_ft_hierarchical_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_l2sp_raw_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_l2sp_fixed_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_l2sp_hierarchical_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_global_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_scratch_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_full_ft_raw_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_full_ft_fixed_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_full_ft_hierarchical_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_l2sp_raw_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_l2sp_fixed_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_l2sp_hierarchical_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_global_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_scratch_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_full_ft_raw_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_full_ft_fixed_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_full_ft_hierarchical_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_l2sp_raw_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_l2sp_fixed_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_l2sp_hierarchical_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_global_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_scratch_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_full_ft_raw_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_full_ft_fixed_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_full_ft_hierarchical_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_l2sp_raw_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_l2sp_fixed_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_l2sp_hierarchical_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_global_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_scratch_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_full_ft_raw_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_full_ft_fixed_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_full_ft_hierarchical_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_l2sp_raw_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_l2sp_fixed_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_l2sp_hierarchical_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_global_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_scratch_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_full_ft_raw_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_full_ft_fixed_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_full_ft_hierarchical_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_l2sp_raw_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_l2sp_fixed_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_l2sp_hierarchical_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_global_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_scratch_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_full_ft_raw_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_full_ft_fixed_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_full_ft_hierarchical_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_l2sp_raw_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_l2sp_fixed_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_l2sp_hierarchical_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_global_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_scratch_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_full_ft_raw_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_full_ft_fixed_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_full_ft_hierarchical_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_l2sp_raw_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_l2sp_fixed_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_l2sp_hierarchical_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_global_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_scratch_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_full_ft_raw_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_full_ft_fixed_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_full_ft_hierarchical_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_l2sp_raw_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_l2sp_fixed_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_l2sp_hierarchical_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_global_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_scratch_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_full_ft_raw_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_full_ft_fixed_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_full_ft_hierarchical_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_l2sp_raw_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_l2sp_fixed_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_l2sp_hierarchical_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_global_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_scratch_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_full_ft_raw_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_full_ft_fixed_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_full_ft_hierarchical_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_l2sp_raw_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_l2sp_fixed_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_l2sp_hierarchical_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_global_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_scratch_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_full_ft_raw_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_full_ft_fixed_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_full_ft_hierarchical_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_l2sp_raw_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_l2sp_fixed_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_l2sp_hierarchical_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_global_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_scratch_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_full_ft_raw_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_full_ft_fixed_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_full_ft_hierarchical_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_l2sp_raw_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_l2sp_fixed_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_l2sp_hierarchical_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_global_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_scratch_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_full_ft_raw_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_full_ft_fixed_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_full_ft_hierarchical_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_l2sp_raw_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_l2sp_fixed_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_l2sp_hierarchical_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_global_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_scratch_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_full_ft_raw_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_full_ft_fixed_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_full_ft_hierarchical_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_l2sp_raw_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_l2sp_fixed_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_l2sp_hierarchical_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_global_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_scratch_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_full_ft_raw_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_full_ft_fixed_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_full_ft_hierarchical_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_l2sp_raw_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_l2sp_fixed_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_l2sp_hierarchical_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_global_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_scratch_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_full_ft_raw_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_full_ft_fixed_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_full_ft_hierarchical_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_l2sp_raw_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_l2sp_fixed_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_l2sp_hierarchical_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_global_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_scratch_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_full_ft_raw_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_full_ft_fixed_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_full_ft_hierarchical_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_l2sp_raw_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_l2sp_fixed_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_l2sp_hierarchical_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_global_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_scratch_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_full_ft_raw_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_full_ft_fixed_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_full_ft_hierarchical_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_l2sp_raw_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_l2sp_fixed_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_l2sp_hierarchical_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_global_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_scratch_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_full_ft_raw_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_full_ft_fixed_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_full_ft_hierarchical_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_l2sp_raw_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_l2sp_fixed_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_dlinear_l2sp_hierarchical_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_global_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_scratch_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_full_ft_raw_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_full_ft_fixed_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_full_ft_hierarchical_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_l2sp_raw_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_l2sp_fixed_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nlinear_l2sp_hierarchical_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_global_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_scratch_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_full_ft_raw_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_full_ft_fixed_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_full_ft_hierarchical_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_l2sp_raw_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_l2sp_fixed_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tide_l2sp_hierarchical_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_global_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_scratch_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_full_ft_raw_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_full_ft_fixed_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_full_ft_hierarchical_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_l2sp_raw_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_l2sp_fixed_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_tsmixer_l2sp_hierarchical_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_global_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_scratch_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_full_ft_raw_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_full_ft_fixed_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_full_ft_hierarchical_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_l2sp_raw_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_l2sp_fixed_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_itransformer_l2sp_hierarchical_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_global_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_scratch_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_full_ft_raw_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_full_ft_fixed_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_full_ft_hierarchical_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_l2sp_raw_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_l2sp_fixed_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_patchtst_l2sp_hierarchical_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_global_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_scratch_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_full_ft_raw_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_full_ft_fixed_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_full_ft_hierarchical_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_l2sp_raw_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_l2sp_fixed_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nbeats_l2sp_hierarchical_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_global_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_scratch_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_full_ft_raw_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_full_ft_fixed_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_full_ft_hierarchical_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_l2sp_raw_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_l2sp_fixed_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K3_aggregate_nhits_l2sp_hierarchical_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_customer_month_count",
+      "pass": true,
+      "detail": 108864
+    },
+    {
+      "check": "K5_summary_count",
+      "pass": true,
+      "detail": 768
+    },
+    {
+      "check": "K5_all_complete",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_no_duplicate_keys",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_finite_gains",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_gains",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_global_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_scratch_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_full_ft_raw_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_full_ft_fixed_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_full_ft_hierarchical_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_l2sp_raw_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_l2sp_fixed_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_l2sp_hierarchical_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_global_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_scratch_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_full_ft_raw_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_full_ft_fixed_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_full_ft_hierarchical_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_l2sp_raw_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_l2sp_fixed_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_l2sp_hierarchical_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_global_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_scratch_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_full_ft_raw_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_full_ft_fixed_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_full_ft_hierarchical_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_l2sp_raw_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_l2sp_fixed_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_l2sp_hierarchical_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_global_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_scratch_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_full_ft_raw_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_full_ft_fixed_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_full_ft_hierarchical_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_l2sp_raw_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_l2sp_fixed_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_l2sp_hierarchical_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_global_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_scratch_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_full_ft_raw_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_full_ft_fixed_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_full_ft_hierarchical_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_l2sp_raw_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_l2sp_fixed_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_l2sp_hierarchical_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_global_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_scratch_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_full_ft_raw_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_full_ft_fixed_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_full_ft_hierarchical_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_l2sp_raw_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_l2sp_fixed_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_l2sp_hierarchical_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_global_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_scratch_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_full_ft_raw_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_full_ft_fixed_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_full_ft_hierarchical_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_l2sp_raw_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_l2sp_fixed_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_l2sp_hierarchical_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_global_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_scratch_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_full_ft_raw_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_full_ft_fixed_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_full_ft_hierarchical_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_l2sp_raw_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_l2sp_fixed_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_l2sp_hierarchical_2021-01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_global_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_scratch_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_full_ft_raw_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_full_ft_fixed_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_full_ft_hierarchical_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_l2sp_raw_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_l2sp_fixed_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_l2sp_hierarchical_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_global_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_scratch_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_full_ft_raw_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_full_ft_fixed_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_full_ft_hierarchical_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_l2sp_raw_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_l2sp_fixed_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_l2sp_hierarchical_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_global_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_scratch_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_full_ft_raw_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_full_ft_fixed_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_full_ft_hierarchical_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_l2sp_raw_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_l2sp_fixed_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_l2sp_hierarchical_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_global_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_scratch_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_full_ft_raw_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_full_ft_fixed_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_full_ft_hierarchical_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_l2sp_raw_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_l2sp_fixed_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_l2sp_hierarchical_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_global_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_scratch_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_full_ft_raw_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_full_ft_fixed_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_full_ft_hierarchical_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_l2sp_raw_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_l2sp_fixed_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_l2sp_hierarchical_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_global_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_scratch_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_full_ft_raw_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_full_ft_fixed_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_full_ft_hierarchical_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_l2sp_raw_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_l2sp_fixed_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_l2sp_hierarchical_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_global_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_scratch_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_full_ft_raw_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_full_ft_fixed_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_full_ft_hierarchical_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_l2sp_raw_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_l2sp_fixed_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_l2sp_hierarchical_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_global_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_scratch_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_full_ft_raw_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_full_ft_fixed_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_full_ft_hierarchical_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_l2sp_raw_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_l2sp_fixed_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_l2sp_hierarchical_2021-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_global_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_scratch_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_full_ft_raw_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_full_ft_fixed_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_full_ft_hierarchical_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_l2sp_raw_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_l2sp_fixed_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_l2sp_hierarchical_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_global_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_scratch_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_full_ft_raw_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_full_ft_fixed_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_full_ft_hierarchical_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_l2sp_raw_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_l2sp_fixed_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_l2sp_hierarchical_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_global_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_scratch_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_full_ft_raw_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_full_ft_fixed_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_full_ft_hierarchical_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_l2sp_raw_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_l2sp_fixed_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_l2sp_hierarchical_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_global_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_scratch_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_full_ft_raw_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_full_ft_fixed_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_full_ft_hierarchical_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_l2sp_raw_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_l2sp_fixed_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_l2sp_hierarchical_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_global_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_scratch_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_full_ft_raw_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_full_ft_fixed_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_full_ft_hierarchical_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_l2sp_raw_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_l2sp_fixed_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_l2sp_hierarchical_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_global_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_scratch_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_full_ft_raw_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_full_ft_fixed_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_full_ft_hierarchical_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_l2sp_raw_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_l2sp_fixed_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_l2sp_hierarchical_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_global_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_scratch_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_full_ft_raw_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_full_ft_fixed_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_full_ft_hierarchical_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_l2sp_raw_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_l2sp_fixed_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_l2sp_hierarchical_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_global_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_scratch_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_full_ft_raw_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_full_ft_fixed_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_full_ft_hierarchical_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_l2sp_raw_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_l2sp_fixed_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_l2sp_hierarchical_2021-03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_global_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_scratch_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_full_ft_raw_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_full_ft_fixed_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_full_ft_hierarchical_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_l2sp_raw_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_l2sp_fixed_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_l2sp_hierarchical_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_global_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_scratch_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_full_ft_raw_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_full_ft_fixed_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_full_ft_hierarchical_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_l2sp_raw_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_l2sp_fixed_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_l2sp_hierarchical_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_global_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_scratch_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_full_ft_raw_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_full_ft_fixed_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_full_ft_hierarchical_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_l2sp_raw_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_l2sp_fixed_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_l2sp_hierarchical_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_global_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_scratch_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_full_ft_raw_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_full_ft_fixed_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_full_ft_hierarchical_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_l2sp_raw_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_l2sp_fixed_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_l2sp_hierarchical_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_global_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_scratch_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_full_ft_raw_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_full_ft_fixed_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_full_ft_hierarchical_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_l2sp_raw_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_l2sp_fixed_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_l2sp_hierarchical_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_global_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_scratch_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_full_ft_raw_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_full_ft_fixed_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_full_ft_hierarchical_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_l2sp_raw_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_l2sp_fixed_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_l2sp_hierarchical_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_global_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_scratch_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_full_ft_raw_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_full_ft_fixed_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_full_ft_hierarchical_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_l2sp_raw_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_l2sp_fixed_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_l2sp_hierarchical_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_global_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_scratch_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_full_ft_raw_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_full_ft_fixed_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_full_ft_hierarchical_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_l2sp_raw_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_l2sp_fixed_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_l2sp_hierarchical_2021-04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_global_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_scratch_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_full_ft_raw_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_full_ft_fixed_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_full_ft_hierarchical_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_l2sp_raw_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_l2sp_fixed_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_l2sp_hierarchical_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_global_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_scratch_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_full_ft_raw_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_full_ft_fixed_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_full_ft_hierarchical_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_l2sp_raw_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_l2sp_fixed_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_l2sp_hierarchical_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_global_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_scratch_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_full_ft_raw_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_full_ft_fixed_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_full_ft_hierarchical_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_l2sp_raw_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_l2sp_fixed_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_l2sp_hierarchical_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_global_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_scratch_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_full_ft_raw_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_full_ft_fixed_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_full_ft_hierarchical_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_l2sp_raw_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_l2sp_fixed_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_l2sp_hierarchical_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_global_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_scratch_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_full_ft_raw_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_full_ft_fixed_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_full_ft_hierarchical_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_l2sp_raw_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_l2sp_fixed_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_l2sp_hierarchical_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_global_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_scratch_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_full_ft_raw_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_full_ft_fixed_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_full_ft_hierarchical_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_l2sp_raw_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_l2sp_fixed_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_l2sp_hierarchical_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_global_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_scratch_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_full_ft_raw_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_full_ft_fixed_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_full_ft_hierarchical_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_l2sp_raw_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_l2sp_fixed_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_l2sp_hierarchical_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_global_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_scratch_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_full_ft_raw_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_full_ft_fixed_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_full_ft_hierarchical_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_l2sp_raw_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_l2sp_fixed_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_l2sp_hierarchical_2021-05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_global_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_scratch_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_full_ft_raw_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_full_ft_fixed_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_full_ft_hierarchical_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_l2sp_raw_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_l2sp_fixed_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_l2sp_hierarchical_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_global_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_scratch_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_full_ft_raw_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_full_ft_fixed_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_full_ft_hierarchical_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_l2sp_raw_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_l2sp_fixed_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_l2sp_hierarchical_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_global_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_scratch_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_full_ft_raw_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_full_ft_fixed_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_full_ft_hierarchical_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_l2sp_raw_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_l2sp_fixed_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_l2sp_hierarchical_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_global_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_scratch_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_full_ft_raw_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_full_ft_fixed_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_full_ft_hierarchical_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_l2sp_raw_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_l2sp_fixed_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_l2sp_hierarchical_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_global_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_scratch_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_full_ft_raw_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_full_ft_fixed_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_full_ft_hierarchical_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_l2sp_raw_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_l2sp_fixed_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_l2sp_hierarchical_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_global_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_scratch_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_full_ft_raw_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_full_ft_fixed_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_full_ft_hierarchical_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_l2sp_raw_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_l2sp_fixed_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_l2sp_hierarchical_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_global_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_scratch_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_full_ft_raw_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_full_ft_fixed_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_full_ft_hierarchical_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_l2sp_raw_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_l2sp_fixed_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_l2sp_hierarchical_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_global_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_scratch_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_full_ft_raw_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_full_ft_fixed_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_full_ft_hierarchical_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_l2sp_raw_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_l2sp_fixed_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_l2sp_hierarchical_2021-06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_global_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_scratch_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_full_ft_raw_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_full_ft_fixed_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_full_ft_hierarchical_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_l2sp_raw_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_l2sp_fixed_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_l2sp_hierarchical_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_global_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_scratch_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_full_ft_raw_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_full_ft_fixed_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_full_ft_hierarchical_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_l2sp_raw_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_l2sp_fixed_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_l2sp_hierarchical_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_global_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_scratch_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_full_ft_raw_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_full_ft_fixed_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_full_ft_hierarchical_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_l2sp_raw_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_l2sp_fixed_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_l2sp_hierarchical_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_global_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_scratch_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_full_ft_raw_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_full_ft_fixed_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_full_ft_hierarchical_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_l2sp_raw_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_l2sp_fixed_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_l2sp_hierarchical_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_global_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_scratch_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_full_ft_raw_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_full_ft_fixed_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_full_ft_hierarchical_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_l2sp_raw_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_l2sp_fixed_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_l2sp_hierarchical_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_global_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_scratch_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_full_ft_raw_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_full_ft_fixed_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_full_ft_hierarchical_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_l2sp_raw_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_l2sp_fixed_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_l2sp_hierarchical_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_global_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_scratch_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_full_ft_raw_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_full_ft_fixed_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_full_ft_hierarchical_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_l2sp_raw_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_l2sp_fixed_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_l2sp_hierarchical_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_global_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_scratch_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_full_ft_raw_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_full_ft_fixed_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_full_ft_hierarchical_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_l2sp_raw_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_l2sp_fixed_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_l2sp_hierarchical_2021-07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_global_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_scratch_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_full_ft_raw_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_full_ft_fixed_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_full_ft_hierarchical_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_l2sp_raw_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_l2sp_fixed_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_l2sp_hierarchical_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_global_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_scratch_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_full_ft_raw_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_full_ft_fixed_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_full_ft_hierarchical_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_l2sp_raw_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_l2sp_fixed_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_l2sp_hierarchical_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_global_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_scratch_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_full_ft_raw_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_full_ft_fixed_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_full_ft_hierarchical_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_l2sp_raw_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_l2sp_fixed_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_l2sp_hierarchical_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_global_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_scratch_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_full_ft_raw_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_full_ft_fixed_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_full_ft_hierarchical_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_l2sp_raw_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_l2sp_fixed_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_l2sp_hierarchical_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_global_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_scratch_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_full_ft_raw_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_full_ft_fixed_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_full_ft_hierarchical_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_l2sp_raw_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_l2sp_fixed_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_l2sp_hierarchical_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_global_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_scratch_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_full_ft_raw_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_full_ft_fixed_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_full_ft_hierarchical_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_l2sp_raw_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_l2sp_fixed_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_l2sp_hierarchical_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_global_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_scratch_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_full_ft_raw_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_full_ft_fixed_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_full_ft_hierarchical_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_l2sp_raw_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_l2sp_fixed_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_l2sp_hierarchical_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_global_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_scratch_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_full_ft_raw_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_full_ft_fixed_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_full_ft_hierarchical_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_l2sp_raw_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_l2sp_fixed_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_l2sp_hierarchical_2021-08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_global_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_scratch_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_full_ft_raw_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_full_ft_fixed_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_full_ft_hierarchical_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_l2sp_raw_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_l2sp_fixed_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_l2sp_hierarchical_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_global_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_scratch_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_full_ft_raw_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_full_ft_fixed_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_full_ft_hierarchical_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_l2sp_raw_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_l2sp_fixed_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_l2sp_hierarchical_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_global_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_scratch_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_full_ft_raw_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_full_ft_fixed_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_full_ft_hierarchical_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_l2sp_raw_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_l2sp_fixed_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_l2sp_hierarchical_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_global_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_scratch_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_full_ft_raw_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_full_ft_fixed_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_full_ft_hierarchical_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_l2sp_raw_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_l2sp_fixed_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_l2sp_hierarchical_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_global_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_scratch_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_full_ft_raw_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_full_ft_fixed_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_full_ft_hierarchical_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_l2sp_raw_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_l2sp_fixed_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_l2sp_hierarchical_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_global_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_scratch_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_full_ft_raw_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_full_ft_fixed_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_full_ft_hierarchical_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_l2sp_raw_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_l2sp_fixed_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_l2sp_hierarchical_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_global_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_scratch_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_full_ft_raw_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_full_ft_fixed_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_full_ft_hierarchical_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_l2sp_raw_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_l2sp_fixed_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_l2sp_hierarchical_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_global_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_scratch_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_full_ft_raw_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_full_ft_fixed_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_full_ft_hierarchical_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_l2sp_raw_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_l2sp_fixed_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_l2sp_hierarchical_2021-09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_global_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_scratch_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_full_ft_raw_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_full_ft_fixed_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_full_ft_hierarchical_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_l2sp_raw_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_l2sp_fixed_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_l2sp_hierarchical_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_global_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_scratch_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_full_ft_raw_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_full_ft_fixed_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_full_ft_hierarchical_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_l2sp_raw_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_l2sp_fixed_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_l2sp_hierarchical_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_global_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_scratch_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_full_ft_raw_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_full_ft_fixed_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_full_ft_hierarchical_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_l2sp_raw_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_l2sp_fixed_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_l2sp_hierarchical_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_global_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_scratch_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_full_ft_raw_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_full_ft_fixed_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_full_ft_hierarchical_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_l2sp_raw_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_l2sp_fixed_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_l2sp_hierarchical_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_global_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_scratch_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_full_ft_raw_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_full_ft_fixed_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_full_ft_hierarchical_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_l2sp_raw_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_l2sp_fixed_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_l2sp_hierarchical_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_global_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_scratch_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_full_ft_raw_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_full_ft_fixed_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_full_ft_hierarchical_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_l2sp_raw_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_l2sp_fixed_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_l2sp_hierarchical_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_global_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_scratch_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_full_ft_raw_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_full_ft_fixed_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_full_ft_hierarchical_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_l2sp_raw_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_l2sp_fixed_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_l2sp_hierarchical_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_global_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_scratch_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_full_ft_raw_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_full_ft_fixed_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_full_ft_hierarchical_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_l2sp_raw_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_l2sp_fixed_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_l2sp_hierarchical_2021-10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_global_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_scratch_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_full_ft_raw_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_full_ft_fixed_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_full_ft_hierarchical_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_l2sp_raw_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_l2sp_fixed_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_l2sp_hierarchical_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_global_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_scratch_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_full_ft_raw_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_full_ft_fixed_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_full_ft_hierarchical_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_l2sp_raw_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_l2sp_fixed_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_l2sp_hierarchical_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_global_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_scratch_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_full_ft_raw_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_full_ft_fixed_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_full_ft_hierarchical_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_l2sp_raw_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_l2sp_fixed_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_l2sp_hierarchical_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_global_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_scratch_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_full_ft_raw_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_full_ft_fixed_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_full_ft_hierarchical_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_l2sp_raw_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_l2sp_fixed_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_l2sp_hierarchical_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_global_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_scratch_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_full_ft_raw_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_full_ft_fixed_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_full_ft_hierarchical_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_l2sp_raw_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_l2sp_fixed_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_l2sp_hierarchical_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_global_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_scratch_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_full_ft_raw_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_full_ft_fixed_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_full_ft_hierarchical_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_l2sp_raw_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_l2sp_fixed_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_l2sp_hierarchical_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_global_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_scratch_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_full_ft_raw_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_full_ft_fixed_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_full_ft_hierarchical_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_l2sp_raw_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_l2sp_fixed_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_l2sp_hierarchical_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_global_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_scratch_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_full_ft_raw_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_full_ft_fixed_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_full_ft_hierarchical_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_l2sp_raw_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_l2sp_fixed_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_l2sp_hierarchical_2021-11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_global_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_scratch_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_full_ft_raw_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_full_ft_fixed_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_full_ft_hierarchical_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_l2sp_raw_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_l2sp_fixed_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_dlinear_l2sp_hierarchical_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_global_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_scratch_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_full_ft_raw_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_full_ft_fixed_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_full_ft_hierarchical_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_l2sp_raw_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_l2sp_fixed_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nlinear_l2sp_hierarchical_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_global_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_scratch_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_full_ft_raw_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_full_ft_fixed_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_full_ft_hierarchical_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_l2sp_raw_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_l2sp_fixed_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tide_l2sp_hierarchical_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_global_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_scratch_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_full_ft_raw_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_full_ft_fixed_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_full_ft_hierarchical_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_l2sp_raw_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_l2sp_fixed_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_tsmixer_l2sp_hierarchical_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_global_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_scratch_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_full_ft_raw_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_full_ft_fixed_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_full_ft_hierarchical_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_l2sp_raw_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_l2sp_fixed_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_itransformer_l2sp_hierarchical_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_global_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_scratch_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_full_ft_raw_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_full_ft_fixed_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_full_ft_hierarchical_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_l2sp_raw_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_l2sp_fixed_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_patchtst_l2sp_hierarchical_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_global_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_scratch_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_full_ft_raw_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_full_ft_fixed_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_full_ft_hierarchical_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_l2sp_raw_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_l2sp_fixed_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nbeats_l2sp_hierarchical_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_global_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_scratch_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_full_ft_raw_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_full_ft_fixed_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_full_ft_hierarchical_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_l2sp_raw_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_l2sp_fixed_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "K5_aggregate_nhits_l2sp_hierarchical_2021-12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "paired_monthly_identical_keys",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "paired_monthly_target_count_per_seed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "paired_monthly_origin_count_per_seed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "paired_monthly_key_target_digest",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "paired_monthly_global_mae",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Global_monthly_metrics_identical",
+      "pass": true,
+      "detail": null
+    }
+  ]
+}

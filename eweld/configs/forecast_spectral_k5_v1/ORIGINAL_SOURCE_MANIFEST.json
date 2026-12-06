@@ -1,0 +1,35 @@
+{
+  "original_source_zip_sha256": "187a92e21b4d0b7a0fc7aa6a868a5d160f5eee20bba41a57c3e5aa418821fbfe",
+  "files": [
+    {
+      "path": "src/jeet_final/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "src/jeet_final/stage07_adaptive_global.py",
+      "sha256": "af3669c9fc5c708d0dd584da3f3ef13ea117b5abeea7f1addd71892857de8410",
+      "bytes": 58768
+    },
+    {
+      "path": "src/jeet_final/stage08_adaptation_shrinkage.py",
+      "sha256": "0b01be4c7db58511cbde739c893f12adfb9d3ddceecf699aedf3b0948601114d",
+      "bytes": 40016
+    },
+    {
+      "path": "stages/stage_08_training_worker.py",
+      "sha256": "a194e86c1663e3bb2dc9234006df78f25fe7e3ddfb08b3f27a7cbdb7b20d9f21",
+      "bytes": 56540
+    },
+    {
+      "path": "config/stage07_adaptive_global.json",
+      "sha256": "edc8ec4008a89b41f7423ede8f563d84a3b815102c313054657290427afdbc86",
+      "bytes": 4931
+    },
+    {
+      "path": "config/stage08_adaptation_shrinkage.json",
+      "sha256": "e185c1e7bf8a2320decc8a209794d10ab5d55e4482a66bd2a986b54a23687353",
+      "bytes": 18283
+    }
+  ]
+}
